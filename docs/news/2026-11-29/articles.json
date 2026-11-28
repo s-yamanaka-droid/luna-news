@@ -1,0 +1,567 @@
+[
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "YCC情報システム、NTTドコモビジネスの「AI SOC」を導入　ランサムウェア被害を受け、AIでログを分析し対処の約95%を自動化",
+    "category": "セキュリティ",
+    "source": "NTTドコモビジネス／YCC情報システム",
+    "published_at": "2026-11-26",
+    "lede": "NTTドコモビジネスとYCC情報システムは11月26日、YCC情報システムがAIによるログ分析とセキュリティアラートの自動対処を組み合わせた「AI SOC」を導入し、2026年11月から運用を始めたと発表した。同社は4月にランサムウェア攻撃を受けており、監視・対処体制の強化の一環としている。",
+    "links": [
+      "https://www.ntt.com/about-us/press-releases/news/article/2026/1126.html"
+    ],
+    "keypoints": [
+      "YCC情報システムは2026年4月2日、ファイルサーバーがランサムウェアで暗号化される被害を受けた",
+      "AI SOCは、ログ分析用AIエージェント「AI Advisor」と、Microsoft Sentinelを運用する「マネージドSOAR」の組み合わせ",
+      "人手で1〜2時間かかっていた相関分析を約10分で行えるとしている",
+      "マネージドSOARとの組み合わせで、アラート対処の約95%を自動化できる",
+      "専門家の支援も含め、24時間365日の監視・対応体制を整えた"
+    ],
+    "body": [
+      {
+        "heading": "被害を受けて監視体制を作り直す",
+        "paragraphs": [
+          "発表によると、YCC情報システムは2026年4月2日、内部ネットワークへの侵入によってファイルサーバーがランサムウェア攻撃を受け、ファイルが暗号化された。これを受けて監視・分析能力の向上と脅威検知後の迅速な対応を進め、その一環としてNTTドコモビジネスの「AI SOC」を導入し、11月から本格運用を始めた。",
+          "導入により、セキュリティ担当者の経験やスキルに過度に依存しない24時間365日の監視・対応体制を作ったとしている。分析・対処・通知を自動化・標準化し、属人化をなくす狙いもある。"
+        ]
+      },
+      {
+        "heading": "AIによる分析と自動対処",
+        "paragraphs": [
+          "AI SOCは、NTTドコモビジネスが独自開発したログ分析用AIエージェント「AI Advisor」が、エンドポイント、ネットワーク、認証などの大量のログを横断的に分析する。人手で1〜2時間かかっていた相関分析を約10分で行い、攻撃の全体像や影響範囲を特定できるという。",
+          "脅威を検知すると、Microsoft Sentinelの運用を代行する「マネージドSOAR」がPlaybookで自動対処し、アラート対処の約95%を自動化できるとしている。人手が必要な場合はNTTドコモビジネスの専門家が支援する。料金は発表文に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜被害の「後」に何を変えたかを学ぶ",
+        "paragraphs": [
+          "これは本誌の解釈だが、ランサムウェアの被害を公表したうえで、その後の対策まで具体的に示す事例はまだ少ない。同じ規模の企業にとって、どこに手を入れたかを知る参考になる。",
+          "「約95%を自動化」はサービス側の説明で、自社のアラートの種類によって割合は変わりうる。導入を考えるなら、残りの対処を誰が担うか、夜間の連絡体制まで決めておきたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社で集めているログ（端末・ネットワーク・認証）の種類と保存期間を確認する",
+      "アラートが出たとき、夜間・休日に誰が判断するかを決める",
+      "SOCサービスの比較で、自動対処の範囲と人の支援範囲を確認する"
+    ],
+    "service": "fde",
+    "pull": "1〜2時間の分析を約10分に。被害のあとの立て直し。",
+    "editorial_diagram": {
+      "kicker": "NTTドコモビジネスの発表 / AI SOC",
+      "title": "AI SOCの3つの役割",
+      "lead": "発表文から、分析・対処・支援の3つに分けて整理した。",
+      "examples": [
+        [
+          "分析",
+          "AI Advisorが端末・ネットワーク・認証のログを横断分析。1〜2時間を約10分に。"
+        ],
+        [
+          "対処",
+          "マネージドSOARがPlaybookで自動対処。アラート対処の約95%を自動化。"
+        ],
+        [
+          "支援",
+          "人手が必要な場合やAIの結果への疑問は、専門家がサポートする。"
+        ]
+      ],
+      "note": "NTTドコモビジネスの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1126.html",
+      "wide": "/assets/illustrations/2026-11-29-story-1-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-1-diagram-mobile.webp",
+      "alt": "分析：AI Advisorが端末・ネットワーク・認証のログを横断分析。1〜2時間を約10分に。、対処：マネージドSOARがPlaybookで自動対処。アラート対処の約95%を自動化。、支援：人手が必要な場合やAIの結果への疑問は、専門家がサポートする。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-1-cast.webp",
+    "hero_image_alt": "AIによる防御の図に驚くラッコと、手を上げて尋ねる茶トラ猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-1.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "ニヒンメディア、医師向け臨床支援AI「MedGen Japan」で5.2億円を調達　2,600万件超の診療ガイドラインや論文から出典付きで回答",
+    "category": "業界動向",
+    "source": "ニヒンメディア",
+    "published_at": "2026-11-26",
+    "lede": "医師向け臨床支援AI「MedGen Japan」を開発するニヒンメディアは11月26日、第三者割当増資で5.2億円を調達したと発表した。新たにデライト・ベンチャーズとSMBC Edgeが株主に加わり、資金はプロダクト開発と人材採用に充てる。",
+    "links": [
+      "https://prtimes.jp/main/html/rd/p/000000018.000129222.html",
+      "https://nihinmedia.jp"
+    ],
+    "keypoints": [
+      "第三者割当増資で5.2億円を調達。引受先としてデライト・ベンチャーズとSMBC Edgeが新たに参画",
+      "MedGen Japanは、2,600万件以上の国内外の診療ガイドライン、医学論文、国内の保険適用情報をもとに、約20秒で出典付きの回答を返す",
+      "全国82の大学病院すべてに利用者がおり、新規ユーザーの約90%が紹介経由で登録",
+      "資金はプロダクト開発と人材採用の強化に充てる",
+      "2027年中に利用医師10万人をめざす"
+    ],
+    "body": [
+      {
+        "heading": "日本の診療ガイドラインに沿って答える",
+        "paragraphs": [
+          "発表によると、MedGen Japanは医師向けの臨床支援AIで、2,600万件以上の国内外の診療ガイドライン、医学論文、国内の保険適用情報を参照し、約20秒で出典付きの回答を返す。同社は2024年からこの領域に注力している。",
+          "全国82の大学病院すべてに利用者がいるとし、新規ユーザーの約90%が紹介経由で登録している。1人の医師が1か月に800問以上質問した例もあるという。利用回数の総数や料金は発表文に記載がない（未確認）。"
+        ]
+      },
+      {
+        "heading": "資金の使い道と目標",
+        "paragraphs": [
+          "今回の調達は第三者割当増資で、デライト・ベンチャーズとSMBC Edgeが新たに引受先となった。ラウンド名や企業評価額は公表されていない。",
+          "資金はプロダクト開発と人材採用の強化に充て、投資家の知見やSMBCグループのネットワークも活用する。2027年中に利用医師10万人を目標に掲げる。SMBC Edgeは、日本の診療ガイドラインや医療制度に沿った根拠の提示が重要だとコメントしている。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜専門領域AIは「根拠を見せる」が前提になる",
+        "paragraphs": [
+          "これは本誌の解釈だが、汎用のチャットAIが広がるなかで、医療のような専門領域では「どの文献に基づく答えか」をすぐ確かめられることが選ばれる理由になっている。紹介経由の登録が約9割という数字は、現場の医師同士で信頼が広がっていることを示している。",
+          "医療以外でも、社内規程や業界ガイドラインを根拠に答えるAIを作るなら、同じ考え方が使える。回答に出典を付け、該当箇所を確認できる設計にしておくと、現場が安心して使い始めやすい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社で使うAIの回答に、根拠の文書名や該当箇所が示されるかを確認する",
+      "業界のガイドラインや社内規程など、回答の根拠にすべき文書を一覧にする",
+      "医療機関の場合、患者情報の扱いとサーバーの所在地をサービスごとに確かめる"
+    ],
+    "service": "fde",
+    "pull": "専門家に選ばれるAIは、根拠を先に見せる。",
+    "editorial_diagram": {
+      "kicker": "ニヒンメディアの発表 / MedGen Japan",
+      "title": "MedGen Japanの調達と現状",
+      "lead": "発表文から、仕組み・利用状況・今後の3点に分けて整理した。",
+      "examples": [
+        [
+          "仕組み",
+          "2,600万件以上の診療ガイドライン、論文、保険適用情報から、約20秒で出典付きの回答を返す。"
+        ],
+        [
+          "利用状況",
+          "全国82の大学病院すべてに利用者がいる。新規ユーザーの約90%が紹介経由。"
+        ],
+        [
+          "今後",
+          "5.2億円を開発と採用に充て、2027年中に利用医師10万人をめざす。"
+        ]
+      ],
+      "note": "ニヒンメディアの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000018.000129222.html",
+      "wide": "/assets/illustrations/2026-11-29-story-2-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-2-diagram-mobile.webp",
+      "alt": "仕組み：2,600万件以上の診療ガイドライン、論文、保険適用情報から、約20秒で出典付きの回答を返す。、利用状況：全国82の大学病院すべてに利用者がいる。新規ユーザーの約90%が紹介経由。、今後：5.2億円を開発と採用に充て、2027年中に利用医師10万人をめざす。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-2-cast.webp",
+    "hero_image_alt": "医療AIの資料を映すパソコンに驚くラッコと首をかしげる茶トラ猫、本を読むふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-2.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "NVIDIA、文書読み取りモデル「Nemotron 3.5 Parse」向けに合成データ約1,900万件と追加学習手順を公開　高速化用の下書きモデルで処理量6.86倍",
+    "category": "ツール更新",
+    "source": "NVIDIA（Hugging Face Blog）",
+    "published_at": "2026-11-26",
+    "lede": "NVIDIAは11月26日、ページ画像を構造化データに変える文書読み取りモデル「Nemotron 3.5 Parse」について、学習用の合成データセット3種、追加学習の手順、推論を速める下書きモデル「DFlash2」を公開した。H200 1基で、旧版Parse 2.0の6.86倍のページを処理できたとしている。",
+    "links": [
+      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
+    ],
+    "keypoints": [
+      "Nemotron 3.5 Parseは0.6Bパラメーターの小型モデル。読む順番、見出しや表などの種類、位置（バウンディングボックス）を出力する",
+      "公開データはグラフ998万件、表100万件、多言語OCR用790万件の3種類",
+      "NeMoによる教師あり学習（SFT）と強化学習（GRPO）の手順を公開。開発版で総合スコアが66.24から71.38に",
+      "下書きモデルDFlash2で、同時実行512のとき毎秒20.44ページ（Parse 2.0は2.98ページ）",
+      "ライセンス条件はブログに記載がない"
+    ],
+    "body": [
+      {
+        "heading": "文書を読む小型モデルを鍛える材料",
+        "paragraphs": [
+          "NVIDIAのブログによると、Nemotron 3.5 Parseはページ画像を、RAGやエージェントが使える構造化データに変える0.6Bパラメーターのモデル。内容を読む順番で出力し、見出し・段落・表・グラフなどの種類と位置を返す。",
+          "今回、グラフの画像と注釈998万件の「Synthetic Charts V1」、HTML表100万件の「Synthetic Tables V1」、多言語OCR用の合成ページ790万件の「OCR Synthetic Multilingual v2」を公開した。追加学習の手順は、データ作成、NeMo AutomodelでのSFT、NeMo RLでのGRPOをまとめたもので、開発版のチェックポイントでは総合スコアが66.24から71.38に上がった。歯科の問診票を使った例では、正答率が0%から、SFT後95.85%、強化学習後96.58%になった。"
+        ]
+      },
+      {
+        "heading": "下書きモデルで処理量を増やす",
+        "paragraphs": [
+          "あわせて、最大32トークン先まで下書きする投機的デコーディング用のモデル「DFlash2」を公開した。H200 1基・BF16で2,078ページを処理した計測では、同時実行512のとき、Parse 3.5単体で毎秒13.48ページ、DFlash2併用で毎秒20.44ページだった。旧版Parse 2.0（毎秒2.98ページ）のそれぞれ4.53倍、6.86倍にあたる。",
+          "同時実行1ではDFlash2の併用で処理量が7.62倍になった。モデル・データ・手順のライセンス条件はブログに記載がなく、各ページで確認が必要としている（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜帳票の読み取りを「自社向けに鍛える」道具",
+        "paragraphs": [
+          "これは本誌の解釈だが、問診票の例のように、そのままでは読めない自社の帳票も、少量のデータで追加学習すれば実用水準に届く可能性がある。紙やPDFの帳票が多い業務では、汎用の大型モデルより安く回せる選択肢になる。",
+          "ただし、合成データは英語中心の可能性があり、日本語の帳票でどこまで効くかは未確認。ライセンスを確かめたうえで、自社の代表的な帳票数十枚で精度を測るところから始めたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "読み取りたい帳票やPDFの種類と月間枚数を洗い出す",
+      "代表的な帳票でNemotron 3.5 Parseの出力を試し、表やグラフの崩れを確認する",
+      "モデルとデータセットのライセンス条件を、Hugging Faceのページで確認する"
+    ],
+    "service": "fde",
+    "pull": "帳票を読む小さなAIを、自社向けに鍛える材料。",
+    "editorial_diagram": {
+      "kicker": "NVIDIAの発表 / Nemotron 3.5 Parse",
+      "title": "今回公開された3つのもの",
+      "lead": "ブログから、データ・学習手順・高速化の3つに分けて整理した。",
+      "examples": [
+        [
+          "データ",
+          "グラフ998万件、表100万件、多言語OCR用790万件の合成データ。"
+        ],
+        [
+          "学習手順",
+          "NeMoでのSFTと強化学習（GRPO）。開発版で総合スコア66.24→71.38。"
+        ],
+        [
+          "高速化",
+          "下書きモデルDFlash2。H200 1基で毎秒20.44ページ、Parse 2.0の6.86倍。"
+        ]
+      ],
+      "note": "NVIDIAの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "wide": "/assets/illustrations/2026-11-29-story-3-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-3-diagram-mobile.webp",
+      "alt": "データ：グラフ998万件、表100万件、多言語OCR用790万件の合成データ。、学習手順：NeMoでのSFTと強化学習（GRPO）。開発版で総合スコア66.24→71.38。、高速化：下書きモデルDFlash2。H200 1基で毎秒20.44ページ、Parse 2.0の6.86倍。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-3-cast.webp",
+    "hero_image_alt": "文書処理の速さに驚く眼鏡のラッコと、紙を指して尋ねる茶トラ猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-3.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "Hugging Face、AWS Trainium3で音声付き動画を生成する手順を公開　LTX-2.5で10秒・2048×1024の動画を約22秒で出力",
+    "category": "研究",
+    "source": "Hugging Face",
+    "published_at": "2026-11-27",
+    "lede": "Hugging Faceは11月27日、AWSの独自AIチップTrainium3上で、Lightricksの動画生成モデルLTX-2.5を動かした検証結果をブログで公開した。最適化により、音声付きで10秒・2048×1024の動画を、モデル読み込み後は約22〜23秒で生成できたとしている。",
+    "links": [
+      "https://huggingface.co/blog/video-trainium3",
+      "https://github.com/dacorvo/video-generation"
+    ],
+    "keypoints": [
+      "使用したのはtrn3.48xlarge（NeuronCore 64基）。1本の動画に32コア（テンソル並列4×シーケンス並列8）を使った",
+      "最初の動作版は960×544・4コアで、10秒動画に5分20秒かかっていた",
+      "最適化後は2048×1024・音声付きの10秒動画を、モデル読み込み後22〜23秒で生成",
+      "動画デコードは357秒から1.6秒に、プロンプトのエンコードは約205秒から7.5秒に短縮（パディングを除く工夫でさらに3.4秒から1.4秒へ）",
+      "ショットの最初か最後のフレームでつなぐ映像制作の仕組み（約160行のPython）とコードを公開"
+    ],
+    "body": [
+      {
+        "heading": "Trainium3でLTX-2.5を動かす",
+        "paragraphs": [
+          "Hugging Faceのブログによると、執筆者らはtrn3.48xlarge（NeuronCore 64基）を約1か月使い、diffusers経由でLightricksのLTX-2.5（190億パラメーターのテキストから動画を作るモデル）を動かした。1本の動画には32コアを割り当て、テンソル並列4とシーケンス並列8を組み合わせた。",
+          "最初に動いた版は960×544・4コアで、10秒の動画に5分20秒かかった。最適化後は2048×1024・音声付きの10秒動画を、モデル読み込み後22〜23秒（NeuronCore上の処理は約15秒）で生成した。動画デコードは357秒から1.6秒、プロンプトのエンコードは約205秒から7.5秒（さらにパディングを除く工夫で3.4秒から1.4秒）、1コアあたりのメモリーは22.96GiBから10.2GiBに減った。モデルの読み込みには約3分、最初の1本には約80秒かかる。"
+        ]
+      },
+      {
+        "heading": "ショットをつなぐ映像制作とロボット映像",
+        "paragraphs": [
+          "ショットの最初か最後のフレームを次のショットにつなぐことで、カットをまたいで被写体の見た目をそろえる映像制作の仕組みを作った。この部分は約160行のPythonで、コードはGitHubで公開している。実際のロボットや車の映像の続きを生成する試みも行った。",
+          "比較として、LTXのオンラインAPIでは1080pの10秒動画が23.7秒とされているが、執筆者らはGPU（CUDA）環境での計測はしていない。1ショットは最長20秒で、新しいショットごとに何度か撮り直しが必要だったこと、音声はショットをまたいでつながらないことも制約として挙げている。利用料金は記事に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「GPU以外」で動画生成を回す選択肢",
+        "paragraphs": [
+          "これは本誌の解釈だが、動画生成はGPU不足と費用が導入の壁になりやすい。Trainium3でも実用的な速度に届いたという報告は、クラウドの選択肢が広がる材料になる。",
+          "ただし、今回の数字は特定のモデル・構成での検証結果で、GPUとの直接比較はしていない。自社で使う場合は、同じ動画の長さと解像度で費用と待ち時間を測ってから判断したい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内で作りたい動画の長さ・解像度・本数を書き出す",
+      "公開コードを使い、AWS環境で試験的に1本生成して時間を測る",
+      "Trainium3インスタンスの料金を、GPUインスタンスと同条件で比べる"
+    ],
+    "service": "fde",
+    "pull": "GPUでなくても、10秒の動画が20秒台で。",
+    "editorial_diagram": {
+      "kicker": "Hugging Faceの発表 / Trainium3×LTX-2.5",
+      "title": "Trainium3での動画生成の3つのポイント",
+      "lead": "ブログから、構成・速度・制約の3点に分けて整理した。",
+      "examples": [
+        [
+          "構成",
+          "trn3.48xlargeの64コアのうち32コアで1本を生成。テンソル並列4×シーケンス並列8。"
+        ],
+        [
+          "速度",
+          "2048×1024・音声付き10秒を約22〜23秒。最初の版は5分20秒だった。"
+        ],
+        [
+          "制約",
+          "1ショットは最長20秒。撮り直しが必要で、音声はショットをまたがない。"
+        ]
+      ],
+      "note": "Hugging Faceの発表（2026年11月27日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://huggingface.co/blog/video-trainium3",
+      "wide": "/assets/illustrations/2026-11-29-story-4-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-4-diagram-mobile.webp",
+      "alt": "構成：trn3.48xlargeの64コアのうち32コアで1本を生成。テンソル並列4×シーケンス並列8。、速度：2048×1024・音声付き10秒を約22〜23秒。最初の版は5分20秒だった。、制約：1ショットは最長20秒。撮り直しが必要で、音声はショットをまたがない。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-4-cast.webp",
+    "hero_image_alt": "音声付き動画の生成時間短縮を示す画面に驚くラッコと、首をかしげる猫、本を読みながら横目で見るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-4.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "Tencent、文章生成を速める補助モデル「DFly2」を全面公開　疎な注意機構のLLMで出力を最大3倍超に高速化",
+    "category": "研究",
+    "source": "Tencent（AngelSpec）",
+    "published_at": "2026-11-26",
+    "lede": "Tencentは11月26日、大規模言語モデルの文章生成を速める投機的デコーディング用の補助モデル「DFly2」を、重み・学習コード・技術レポートとともにGitHubで全面公開した。自社のHy4 flashでは、エージェント系の課題でデコードが3.41倍速くなったとしている。",
+    "links": [
+      "https://github.com/Tencent/AngelSpec"
+    ],
+    "keypoints": [
+      "投機的デコーディングの下書き用モデル（ドラフター）で、疎な注意機構（sparse attention）のモデル向け",
+      "11月26日に重み・学習コード・技術レポートを公開。DeepSeek-V4.1-FlashとGLM-5.3-Flash向けの学習にも対応",
+      "公開したドラフターはHy4-flash、DS-V4.1-Flash、GLM-5.3-Flash向けの3種類",
+      "Hy4 flashのエージェント系平均で、デコード3.41倍・エンドツーエンド1.67倍の高速化（従来手法DFlashは1.65倍・1.34倍）",
+      "速度は同時実行1・貪欲デコードでの計測"
+    ],
+    "body": [
+      {
+        "heading": "本体モデルと記憶を共有する下書き役",
+        "paragraphs": [
+          "AngelSpecのリポジトリによると、DFly2は本体モデルの代わりに先の数トークンを下書きし、本体がまとめて検証することで生成を速める仕組み。下書き用の各層が、本体の疎な注意層とKVキャッシュや参照先の選択を共有するため、下書き専用のKVキャッシュが要らず、下書きのコストは一定（1トークンあたり約2Kキー）に保てるという。",
+          "Hy4とHy4 flashには最初からDFly2が組み込まれている。11月26日の公開では、重み（Hugging Faceのコレクション）、学習コード、arXivの技術レポートを出し、DeepSeek-V4.1-FlashとGLM-5.3-Flash向けの学習と、MoE型のドラフターも加えた。"
+        ]
+      },
+      {
+        "heading": "公表された速度",
+        "paragraphs": [
+          "Hy4 flashでは、エージェント系の課題平均でデコード3.41倍・エンドツーエンド1.67倍、長文系の平均でデコード3.06倍・エンドツーエンド2.12倍の高速化だった。比較対象のDFlashは、それぞれ1.65倍・1.34倍、1.34倍・1.30倍。",
+          "DeepSeek-V4.1-Flashのエージェント系平均（温度0）では、1回の検証で受け入れられた下書きの平均長が4.06（DFlashは3.55）。いずれも同時実行1・貪欲デコードでの数字。ライセンスは独自の「AngelSpec License」で、商用利用の条件は確認できていない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜速さは「同時実行1」の条件つきで読む",
+        "paragraphs": [
+          "これは本誌の解釈だが、エージェントは何度もモデルを呼ぶため、1回の応答が速くなると体感の待ち時間が大きく縮む。オープンなモデルを自社運用している企業には試す価値がある。",
+          "一方で、公表値は同時実行1の条件で、多数のユーザーが同時に使う本番環境では伸びが小さくなりうる。自社の利用パターンで測り、ライセンス条件も確認してから採用したい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社で動かしているオープンモデルが対応3モデルに含まれるか確認する",
+      "本番に近い同時実行数で、導入前後の応答時間を測る",
+      "AngelSpec Licenseの商用利用条件を確認する"
+    ],
+    "service": "fde",
+    "pull": "下書きを先に書かせて、生成を3倍速に。",
+    "editorial_diagram": {
+      "kicker": "Tencentの発表 / DFly2",
+      "title": "DFly2が生成を速める流れ",
+      "lead": "リポジトリの説明から、下書き・共有・検証の3段階に分けて整理した。",
+      "examples": [
+        [
+          "下書き",
+          "小さなドラフターが、先の数トークンをまとめて予測する。"
+        ],
+        [
+          "共有",
+          "本体の疎な注意層とKVキャッシュや参照先を共有し、余分な記憶を持たない。"
+        ],
+        [
+          "検証",
+          "本体が下書きをまとめて確かめる。Hy4 flashでデコード最大3.41倍。"
+        ]
+      ],
+      "note": "Tencentの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://github.com/Tencent/AngelSpec",
+      "wide": "/assets/illustrations/2026-11-29-story-5-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-5-diagram-mobile.webp",
+      "alt": "下書き：小さなドラフターが、先の数トークンをまとめて予測する。、共有：本体の疎な注意層とKVキャッシュや参照先を共有し、余分な記憶を持たない。、検証：本体が下書きをまとめて確かめる。Hy4 flashでデコード最大3.41倍。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-5-cast.webp",
+    "hero_image_alt": "文章生成の高速化を示す画面に驚くラッコと、首をかしげて指さす猫、読書のふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-5.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "Obsidian、AIエージェントにVaultを扱わせる「Obsidian Connectors」を公開　ClaudeやChatGPTなどにスキル集を導入、対象はローカルのVault",
+    "category": "ツール更新",
+    "source": "Obsidian",
+    "published_at": "2026-11-26",
+    "lede": "メモアプリObsidianの開発チームは、AIエージェントにVault（ノートの保管庫）を扱わせるための「Obsidian Connectors」を公開した。オープンソースのスキル集を、Claude、ChatGPT、Antigravityなどのエージェントに導入して使う。",
+    "links": [
+      "https://obsidian.md/help/connectors",
+      "https://github.com/obsidianmd/obsidian-skills"
+    ],
+    "keypoints": [
+      "エージェントが、Obsidian形式のMarkdownでノートを書き、BasesやCanvasのファイルを作成・編集できるようにするスキル集",
+      "含まれるスキルはobsidian-markdown、obsidian-bases、json-canvas、obsidian-cli、obsidian-headless、defuddle（Webページからの本文抽出）、knapの7つ",
+      "対応先はClaude、ChatGPT、Antigravity、Cursor、GitHub Copilot、Grok Bot、Hermes、Kiro、Muse、OpenCodeなど",
+      "obsidian-cliスキルは、Obsidian CLIを有効にしたデスクトップアプリの起動が必要",
+      "公式ヘルプは、Connectors自体は何も送信しないが、エージェントが読んだノートは利用するAIモデルで処理されると注意している"
+    ],
+    "body": [
+      {
+        "heading": "Vaultを扱う手順をエージェントに教える",
+        "paragraphs": [
+          "公式ヘルプによると、Obsidian Connectorsは、データの所有権を利用者に残したままAIエージェントにVaultへのアクセスを与える仕組み。中身はスキル集で、Obsidian形式のMarkdownでノートを書く、BasesやCanvasを作成・編集する、Obsidian CLIで起動中のアプリのノートを検索・管理する、Obsidian HeadlessでVaultを同期・公開する、といった操作をエージェントに指示する。",
+          "スキル集はGitHubのobsidianmd/obsidian-skillsでMITライセンスのもと公開されている。Markdown、Bases、Canvasのスキルはファイル形式の説明なので、Vaultのファイルを読み書きできるエージェントならどれでも使える。Webページから本文を抜き出すdefuddleなど、別ツールが必要なスキルは、導入前に確認を求める。"
+        ]
+      },
+      {
+        "heading": "導入方法と注意点",
+        "paragraphs": [
+          "Claudeは公式プラグインディレクトリかClaude Code CLI、ChatGPTはプラグインディレクトリ（ChatGPT、Codex、Dotsで動作）、AntigravityやHermes、Kiroは各CLIから導入できる。GitHub CopilotやOpenCodeなどは、スキルのフォルダーをエージェントのスキル用フォルダーに置いて使う。料金はヘルプに記載がない（未確認）。",
+          "Metaのクラウドで動くMuseでは、obsidian-cliスキルは動かない。MuseでObsidian Headlessを使う場合は、Metaのクラウド上でサインインしてVaultを同期する必要がある。公式ヘルプは、機密性の高いノートを含むVaultをつなぐ前に、使うエージェントのプライバシーポリシーを確認するよう呼びかけている。なお、スキル集のリポジトリ自体は2026年1月から公開されており、今回は対応エージェントと導入手順をまとめて案内した形だ。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜手元のメモを、AIの作業場にする",
+        "paragraphs": [
+          "これは本誌の解釈だが、議事録や調査メモをObsidianにためている人にとっては、使い慣れたAIエージェントからそのままノートを整理・追記できるようになる点が大きい。ファイルは手元のまま残るので、ツールを乗り換えても資産が失われにくい。",
+          "一方で、エージェントが読んだノートはAIモデルに送られる。顧客情報や人事情報を含むVaultは、AI用とそれ以外に分けるなど、つなぐ範囲を先に決めておきたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "普段使っているAIエージェントが対応先に入っているかを、公式ヘルプで確認する",
+      "AIに読ませてよいノートと、読ませないノートでVaultやフォルダーを分ける",
+      "まずMarkdownのスキルだけを入れ、議事録の整理など小さな作業で試す"
+    ],
+    "service": "luna",
+    "pull": "手元のノートを、そのままAIの作業場に。",
+    "editorial_diagram": {
+      "kicker": "Obsidianの発表 / Obsidian Connectors",
+      "title": "Obsidian Connectorsでできること",
+      "lead": "公式ヘルプから、書く・操作する・取り込むの3点に分けて整理した。",
+      "examples": [
+        [
+          "書く",
+          "Obsidian形式のMarkdownでノートを作り、BasesやCanvasのファイルも作成・編集する。"
+        ],
+        [
+          "操作する",
+          "Obsidian CLIで、起動中のアプリのノートを検索・管理する。Headlessで同期や公開も。"
+        ],
+        [
+          "取り込む",
+          "defuddleでWebページから本文を抜き出し、Markdownとして扱う。"
+        ]
+      ],
+      "note": "Obsidianの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://obsidian.md/help/connectors",
+      "wide": "/assets/illustrations/2026-11-29-story-6-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-6-diagram-mobile.webp",
+      "alt": "書く：Obsidian形式のMarkdownでノートを作り、BasesやCanvasのファイルも作成・編集する。、操作する：Obsidian CLIで、起動中のアプリのノートを検索・管理する。Headlessで同期や公開も。、取り込む：defuddleでWebページから本文を抜き出し、Markdownとして扱う。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-6-cast.webp",
+    "hero_image_alt": "ノート保管箱とつながるパソコンに驚くラッコと、指をさして尋ねる猫、本を読みながら横目で見守るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-6.png"
+  },
+  {
+    "updated_at": "2026-11-29",
+    "verified_at": "2026-11-29",
+    "article_kind": "news",
+    "title": "ggml-org、AMDのPC向けGPUでのllama.cpp速度を比べる公開ダッシュボードを開始　Radeon 2機種で週1回計測",
+    "category": "ツール更新",
+    "source": "ggml-org（Hugging Face Blog）",
+    "published_at": "2026-11-26",
+    "lede": "ローカルでLLMを動かすソフトllama.cppの開発団体ggml-orgは11月26日、AMDのRyzenとRadeonでのllama.cppの処理速度を比べられる公開ダッシュボードを始めた。ビルド、モデル、量子化の違いごとに、入力処理と文章生成の速さを確認できる。",
+    "links": [
+      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "https://ggml-org-llamacpp-amd-bench.static.hf.space/index.html"
+    ],
+    "keypoints": [
+      "対象はRadeon 8060S（gfx1151）とRadeon AI Pro R9700S（gfx1201）",
+      "モデルはInkling 2 Mini、Qwen、Gemma、gpt-oss、LFMなど。Q4_K_M、Q8_0、BF16、F16などの形式を比較",
+      "指標は512トークンの入力処理（PP512）と128トークンの生成（TG128）の毎秒トークン数",
+      "各設定を10回実行し、Flash Attentionの有無で比べる。計測は週1回",
+      "計測データはHugging Face上で公開。AMDがテスト環境と検証で協力"
+    ],
+    "body": [
+      {
+        "heading": "何が比べられるか",
+        "paragraphs": [
+          "ggml-orgのブログによると、ダッシュボードは「概要」「ビルド履歴」「コンテキスト長ごとの変化」の3つのタブで、llama.cppのビルドやモデル、量子化の違いによる速度を比べられる。対象GPUは、Ryzen内蔵のRadeon 8060S（gfx1151）とRadeon AI Pro R9700S（gfx1201）の2機種。",
+          "モデルはInkling 2 Mini、Qwen、Gemma、gpt-oss、LFMで、密なモデルとMoE型の両方を含む。量子化はQ4_K_M、Q8_0などのほか、BF16とF16も対象にしている。"
+        ]
+      },
+      {
+        "heading": "計測の方法",
+        "paragraphs": [
+          "llama-install.shで入れたビルド済みのllama.cppを、llama-benchで計測する。512トークンの入力処理（PP512）と128トークンの生成（TG128）を、毎秒トークン数の平均で示す。各設定は10回実行し、Flash Attentionを有効・無効の両方で測る。",
+          "計測は週1回の定期実行で、元データは公開のデータバケットで確認できる。AMDのチームがテスト環境の提供と検証に協力した。追加してほしいモデルや用途の要望も受け付けるとしている。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「手元のPCでどこまで動くか」の目安に",
+        "paragraphs": [
+          "これは本誌の解釈だが、社外に出せないデータをAIで扱いたい企業にとって、ローカルでLLMを動かす選択肢は現実的になってきた。機種とモデルごとの速度が継続的に公開されることで、PC選びの判断材料が増える。",
+          "ただし対象はAMDの2機種に限られ、計測は単純な入出力の速度。社内の実際の使い方（長い文書の要約など）での速さは、同じ条件で自分たちで確かめたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内でローカルLLMを使いたい業務と、扱うデータの機密度を整理する",
+      "ダッシュボードで、候補のモデルと量子化形式の速度を確認する",
+      "購入候補のPCで、自社の文書を使って応答時間を測る"
+    ],
+    "service": "luna",
+    "pull": "手元のPCで、どのAIがどれだけ速く動くか。",
+    "editorial_diagram": {
+      "kicker": "ggml-orgの発表 / llama.cpp AMDベンチ",
+      "title": "ダッシュボードの3つの軸",
+      "lead": "ブログから、対象・指標・更新の3点に分けて整理した。",
+      "examples": [
+        [
+          "対象",
+          "Radeon 8060SとRadeon AI Pro R9700S。Qwen、Gemma、gpt-ossなどを複数の量子化で。"
+        ],
+        [
+          "指標",
+          "512トークンの入力処理と128トークンの生成を、毎秒トークン数で比べる。"
+        ],
+        [
+          "更新",
+          "週1回の定期計測。各設定10回、Flash Attentionの有無で測る。"
+        ]
+      ],
+      "note": "ggml-orgの発表（2026年11月26日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "wide": "/assets/illustrations/2026-11-29-story-7-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-11-29-story-7-diagram-mobile.webp",
+      "alt": "対象：Radeon 8060SとRadeon AI Pro R9700S。Qwen、Gemma、gpt-ossなどを複数の量子化で。、指標：512トークンの入力処理と128トークンの生成を、毎秒トークン数で比べる。、更新：週1回の定期計測。各設定10回、Flash Attentionの有無で測る。"
+    },
+    "hero_image": "/assets/illustrations/2026-11-29-story-7-cast.webp",
+    "hero_image_alt": "GPUの比較グラフに驚くラッコと指を向ける茶トラ猫の隣で、アザラシが読書のふりをして横目で様子をうかがう。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-11-29-story-7.png"
+  }
+]

@@ -7,6 +7,48 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>YCC情報システム、NTTドコモビジネスの「AI SOC」を導入　ランサムウェア被害を受け、AIでログを分析し対処の約95%を自動化</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-1/</guid>
+    <description>NTTドコモビジネスとYCC情報システムは11月26日、YCC情報システムがAIによるログ分析とセキュリティアラートの自動対処を組み合わせた「AI SOC」を導入し、2026年11月から運用を始めたと発表した。同社は4月にランサムウェア攻撃を受けており、監視・対処体制の強化の一環としている。</description>
+  </item>
+  <item>
+    <title>ニヒンメディア、医師向け臨床支援AI「MedGen Japan」で5.2億円を調達　2,600万件超の診療ガイドラインや論文から出典付きで回答</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-2/</guid>
+    <description>医師向け臨床支援AI「MedGen Japan」を開発するニヒンメディアは11月26日、第三者割当増資で5.2億円を調達したと発表した。新たにデライト・ベンチャーズとSMBC Edgeが株主に加わり、資金はプロダクト開発と人材採用に充てる。</description>
+  </item>
+  <item>
+    <title>NVIDIA、文書読み取りモデル「Nemotron 3.5 Parse」向けに合成データ約1,900万件と追加学習手順を公開　高速化用の下書きモデルで処理量6.86倍</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-3/</guid>
+    <description>NVIDIAは11月26日、ページ画像を構造化データに変える文書読み取りモデル「Nemotron 3.5 Parse」について、学習用の合成データセット3種、追加学習の手順、推論を速める下書きモデル「DFlash2」を公開した。H200 1基で、旧版Parse 2.0の6.86倍のページを処理できたとしている。</description>
+  </item>
+  <item>
+    <title>Hugging Face、AWS Trainium3で音声付き動画を生成する手順を公開　LTX-2.5で10秒・2048×1024の動画を約22秒で出力</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-4/</guid>
+    <description>Hugging Faceは11月27日、AWSの独自AIチップTrainium3上で、Lightricksの動画生成モデルLTX-2.5を動かした検証結果をブログで公開した。最適化により、音声付きで10秒・2048×1024の動画を、モデル読み込み後は約22〜23秒で生成できたとしている。</description>
+  </item>
+  <item>
+    <title>Tencent、文章生成を速める補助モデル「DFly2」を全面公開　疎な注意機構のLLMで出力を最大3倍超に高速化</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-5/</guid>
+    <description>Tencentは11月26日、大規模言語モデルの文章生成を速める投機的デコーディング用の補助モデル「DFly2」を、重み・学習コード・技術レポートとともにGitHubで全面公開した。自社のHy4 flashでは、エージェント系の課題でデコードが3.41倍速くなったとしている。</description>
+  </item>
+  <item>
+    <title>Obsidian、AIエージェントにVaultを扱わせる「Obsidian Connectors」を公開　ClaudeやChatGPTなどにスキル集を導入、対象はローカルのVault</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-6/</guid>
+    <description>メモアプリObsidianの開発チームは、AIエージェントにVault（ノートの保管庫）を扱わせるための「Obsidian Connectors」を公開した。オープンソースのスキル集を、Claude、ChatGPT、Antigravityなどのエージェントに導入して使う。</description>
+  </item>
+  <item>
+    <title>ggml-org、AMDのPC向けGPUでのllama.cpp速度を比べる公開ダッシュボードを開始　Radeon 2機種で週1回計測</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-29/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-7/</guid>
+    <description>ローカルでLLMを動かすソフトllama.cppの開発団体ggml-orgは11月26日、AMDのRyzenとRadeonでのllama.cppの処理速度を比べられる公開ダッシュボードを始めた。ビルド、モデル、量子化の違いごとに、入力処理と文章生成の速さを確認できる。</description>
+  </item>
+  <item>
     <title>Google、AIエージェントによるWorkspaceの直接API利用を2027年2月から制限　GmailやドライブへはMCPサーバーかCLI経由に、従来型アプリは対象外</title>
     <link>https://nowonair.vercel.app/articles/2026-11-28/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-1/</guid>
@@ -113,48 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-11-26/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-1/</guid>
     <description>Googleは11月24日、AIエージェントがGmailやドライブ、カレンダーなどを直接操作できる「Workspace MCPサーバー」と公式コマンドラインツール「gwscli」の一般提供を発表した。2週間かけて全ドメインへ順次展開する。</description>
-  </item>
-  <item>
-    <title>Anthropic、MCPサーバーから「使い方のスキル」も配れるように　ClaudeとClaude Codeでベータ提供、長時間の処理を裏で進める「Tasks」は一般提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-2/</guid>
-    <description>Anthropicは11月24日、MCPサーバーがツールと一緒に「スキル」（作業手順）を配れる「Skills over MCP」をClaudeとClaude Codeでパブリックベータとして提供開始した。長時間処理の「Tasks」と、途中で利用者に入力を求める「Elicitation」は一般提供となった。</description>
-  </item>
-  <item>
-    <title>Claude、作った「アーティファクト」をMacやWindowsのアプリとして入れられる機能をベータ提供　全プランで順次、権限は3段階</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-3/</guid>
-    <description>Anthropicは11月24日、Claudeで作ったアーティファクト（画面付きの成果物）を、MacやWindowsのデスクトップアプリとしてインストールできる「Install as app」を全プランでベータとして順次提供すると発表した。</description>
-  </item>
-  <item>
-    <title>Sakana AI、300億パラメータの思考モデル「Sakana Namazu Small」を発表　Web検索や長い文書の読解に強く、オンプレミス提供の詳細は12月前半</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-4/</guid>
-    <description>Sakana AIは11月25日、NVIDIAのオープンモデル「Nemotron 3 Nano」の事前学習済みモデルを土台に、自社で追加学習した300億パラメータの思考モデル「Sakana Namazu Small」を発表した。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、質量分析のデータから分子を特定する「Mass Spec Skills」を公開　専用の手順を与えると正答が約97%に、Antigravityで利用可能</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-5/</guid>
-    <description>Google DeepMindは11月25日、質量分析（MS/MS）のスペクトルから分子の構造を割り出すスキル群「Mass Spec Skills」を、エージェント開発環境「Google Antigravity」向けに公開した。</description>
-  </item>
-  <item>
-    <title>Sakana AI、現実の複雑なシステムをAIで解く「Applied Research Lab」を設立　第1弾は金融・経済、成果は顧客へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-6/</guid>
-    <description>Sakana AIは11月24日、自社の研究を市場や経済などの複雑な現実のシステムに応用し、成果を顧客に届ける社内組織「Sakana AI Applied Research Lab」を設立したと発表した。最初の取り組みは金融・経済分野となる。</description>
-  </item>
-  <item>
-    <title>軽井沢・プリンスショッピングプラザ、スマホで持ち歩ける4言語の「AI案内」を実証　12月1日から4か月、西武グループとkiwami</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-7/</guid>
-    <description>西武不動産プロパティマネジメント、西武ホールディングス、kiwamiの3社は11月25日、軽井沢・プリンスショッピングプラザで、アバターとAIを使った案内サービスの実証実験を12月1日から始めると発表した。</description>
-  </item>
-  <item>
-    <title>Anthropic、コードの取り込みまでを支える「Claude Ship」を発表　レビュー後の修正と承認をAIが手伝う、TeamとEnterprise向けにベータ提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-25/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-25/story-1/</guid>
-    <description>Anthropicは11月23日、GitHub上のコード変更をレビューから取り込みまで支援する「Claude Ship」を発表した。一般提供済みのCode Reviewに、修正を手伝う「PR Steward」と承認を手伝う「Claude Approvals」（いずれもベータ）を組み合わせる。</description>
   </item>
 </channel>
 </rss>
