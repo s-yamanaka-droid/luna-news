@@ -7,6 +7,36 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAI、Appleを反訴　共通の部品メーカーに圧力をかけ、元社員経由で端末開発の機密を得たと主張</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-30/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-1/</guid>
+    <description>OpenAIとハードウェア子会社のio Productsは11月27日、Appleから企業秘密の不正取得で訴えられている裁判で、Appleを相手取った反訴（カウンタークレーム）と答弁書を米カリフォルニア州北部地区連邦地裁に提出した。Appleが共通の部品メーカーに圧力をかけてOpenAIの端末づくりを妨げ、元社員を通じてOpenAIの機密も得たと主張している。</description>
+  </item>
+  <item>
+    <title>大光銀行、外部と通信しない生成AIチャットと面談記録AIを全職員に導入　Ippu Senkinが構築、従量課金なし</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-30/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-2/</guid>
+    <description>生成AI開発のIppu Senkinは11月27日、新潟県の第二地方銀行である大光銀行に、行内で動かすオンプレミス型の生成AIチャットと、面談記録・議事録を作るAIアプリを提供したと発表した。営業店を含む全職員が対象で、外部と通信しない閉域環境で動く。</description>
+  </item>
+  <item>
+    <title>DeNA、毎朝のSRE日次レポートをAmazon BedrockとLambdaでAIに任せる仕組みを公開　読み取り専用ツール3つで、費用は月20ドル弱</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-30/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-3/</guid>
+    <description>DeNAは11月27日、同社のエンジニアリングブログで、ライブ配信サービス「Pococha」関連サービスの毎朝の監視を、Amazon Bedrock上のClaudeとAWS Lambdaで自動化した事例を公開した。AIにはログやメトリクスを読み取り専用で調べさせ、結果を毎朝9時にSlackへ投稿する。判断と修正は人が行う。</description>
+  </item>
+  <item>
+    <title>AWS、AIエージェント向けの小さなグラフDB「Neptune Graph Sessions」を提供開始　使わない間は自動でゼロに縮み、次の問い合わせで数秒で再開</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-30/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-4/</guid>
+    <description>Amazon Web Services（AWS）は11月27日、グラフデータベース「Amazon Neptune」に、AIエージェント向けの新しい動作方式「Neptune Graph Sessions」を加えたと発表した。エージェントや利用者、タスクごとに専用の小さなグラフを持たせられ、使っていない間は自動で停止する。</description>
+  </item>
+  <item>
+    <title>日本品質保証機構（JQA）、AIマネジメントシステムの国際規格「ISO/IEC 42001」の認証機関として認定を取得　認定シンボル付きの登録証を発行可能に</title>
+    <link>https://nowonair.vercel.app/articles/2026-11-30/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-5/</guid>
+    <description>一般財団法人日本品質保証機構（JQA）は11月27日、AIマネジメントシステムの国際規格「ISO/IEC 42001」の認証機関として、情報マネジメントシステム認定センター（ISMS-AC）から認定を取得したと発表した。これにより、ISMS-ACの認定シンボルが付いた登録証を発行できるようになった。</description>
+  </item>
+  <item>
     <title>YCC情報システム、NTTドコモビジネスの「AI SOC」を導入　ランサムウェア被害を受け、AIでログを分析し対処の約95%を自動化</title>
     <link>https://nowonair.vercel.app/articles/2026-11-29/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-1/</guid>
@@ -125,36 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-11-27/story-3/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-3/</guid>
     <description>アマダと日立製作所は11月26日、AIエージェントによる生産計画の調整支援や設備トラブル対応の概念実証（PoC）で効果を確認したと発表した。今後はモデルユーザーの工場で実用化を進め、フィジカルAIで設備やロボットを制御する段階もめざす。</description>
-  </item>
-  <item>
-    <title>ソフトバンク、会話をレンズに文字で映すスマートグラスを聴覚障がいのある従業員132人に導入　文字起こしは端末内で完結、アプリは約2カ月で自社開発</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-4/</guid>
-    <description>ソフトバンクは11月26日、会話の内容をリアルタイムでレンズに表示するスマートグラスを、聴覚障がいのある従業員の情報保障として導入したと発表した。音声の文字起こしはスマートフォン内で完結し、外部のサーバーにデータを送らない。</description>
-  </item>
-  <item>
-    <title>Cloudflare、AIエージェント向けのサイト内検索「Search for Agents」を全顧客に提供　自社ドメインに検索窓口を置き、回答ではなく本文をMarkdownで返す</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-5/</guid>
-    <description>Cloudflareは11月25日、AIエージェントがWebサイトの中を検索できる窓口を自社ドメイン上に用意する「Search for Agents」を発表し、全顧客に提供を始めた。生成した回答ではなく、サイトの該当部分をMarkdown形式で返す。</description>
-  </item>
-  <item>
-    <title>ソニーネットワークコミュニケーションズ、GPUクラウドに参入　NVIDIA B300とAMD MI350Xをボード単位で無償トライアル、正式提供は2027年3月予定</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-6/</guid>
-    <description>ソニーネットワークコミュニケーションズは11月26日、GPUクラウド市場に参入すると発表し、GPUをボード単位で一定期間無償で使えるトライアルの受け付けを始めた。正式なサービス提供は2027年3月の予定。</description>
-  </item>
-  <item>
-    <title>Sakana AI、調査AI「Sakana Marlin」に新モード「Twilight 2.0」「Midnight 2.0」　参照する情報源は最大約7倍、スライド出力も刷新</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-7/</guid>
-    <description>Sakana AIは11月26日、調査レポートを作るAI「Sakana Marlin」を更新し、新しい調査モード「Twilight 2.0」と「Midnight 2.0」を追加した。PowerPointのスライド出力も作り直した。</description>
-  </item>
-  <item>
-    <title>Google、GmailやドライブをAIから操作する「Workspace MCPサーバー」と公式CLIを一般提供　8サービス対応、1日5,000リクエストまでの無料枠も</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-26/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-26/story-1/</guid>
-    <description>Googleは11月24日、AIエージェントがGmailやドライブ、カレンダーなどを直接操作できる「Workspace MCPサーバー」と公式コマンドラインツール「gwscli」の一般提供を発表した。2週間かけて全ドメインへ順次展開する。</description>
   </item>
 </channel>
 </rss>
