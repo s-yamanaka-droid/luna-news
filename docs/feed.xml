@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Anthropic、次世代モデルの事前学習を少なくとも6週間延期　アモデイCEOがエッセイで公表、安全対策へさらに100人超を移す</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-1/</guid>
+    <description>AnthropicのDario Amodei CEOは11月30日、自身のサイトで公開したエッセイ「We Must Pace the Frontier, Part 2」で、次のモデルの事前学習を11月から1月へ、少なくとも6週間遅らせたと明らかにした。あわせて、AI開発のペースを法律で管理するための5つの原則を提案した。</description>
+  </item>
+  <item>
+    <title>OpenAI、「人が未来の主導権を保つべき」と安全方針を公表　超知能の能力に段階的な上限、能力指標perplexityの推移も公開へ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-2/</guid>
+    <description>OpenAIは11月30日、Sam Altman氏とGreg Brockman氏の連名で「People must remain in control of the future」を公開し、超知能の能力に人間との比較で段階的な上限を設けるべきだとする考えを示した。人間の主導権を手放す形で超知能を作るくらいなら、作らない方がよいとしている。</description>
+  </item>
+  <item>
+    <title>AWS、AIエージェントと人が共同編集する文書・表計算・スライド「Quick Docs／Sheets／Slides」を発表　Docsは12月、SheetsとSlidesは2027年1月にプレビュー</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-3/</guid>
+    <description>AWSは11月30日、業務向けAIワークスペース「AWS Quick」に、文書作成の「Quick Docs」、表計算の「Quick Sheets」、プレゼン資料の「Quick Slides」を加えると発表した。人とAIエージェントがクラウド上で一緒に作業する前提で作られ、Quick Docsは12月、残る2つは2027年1月にプレビュー提供を始める。</description>
+  </item>
+  <item>
+    <title>Apple、Siri AIの回答にAP・CNN・BBCなど報道機関の記事を活用　回答に出典リンク、日本語にも対応</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-4/</guid>
+    <description>Appleは11月30日、AP通信、CNN、BBCなどの報道機関と商業的な提携を結び、Siri AIの回答に各社の記事を取り込むと発表した。過去の記事とリアルタイムの報道を、一般的な知識を答える機能に組み込み、回答には出典へのリンクを付ける。</description>
+  </item>
+  <item>
+    <title>Google、検索などの利用履歴を生成AIの学習に使わない設定を追加　履歴は残したまま学習だけ除外、数カ月かけて世界で提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-5/</guid>
+    <description>Googleは11月30日、「検索サービスの履歴（Search Services History）」に新しい設定を加えると発表した。履歴をオンにしたまま、Google検索・マップ・ショッピングでの今後の利用内容を生成AIモデルの学習に使わないよう選べる。</description>
+  </item>
+  <item>
+    <title>Salesforce、AWSのAI作業環境「AWS Quick」向けプラグインをベータ公開　TableauとInformaticaは一般提供、AWSのエージェントはSlackへ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-6/</guid>
+    <description>Salesforceは11月30日、AWSの年次イベントre:Inventに合わせ、AWSのAI作業環境「AWS Quick」からSalesforceのデータや操作を使えるプラグインをベータ版で公開したと発表した。あわせて、AWSの監視・FinOpsのエージェントとKiroをSlackで使える連携も一般提供した。</description>
+  </item>
+  <item>
+    <title>NVIDIA、画面操作エージェント向けにNemotron 3.5 Super VLを強化学習で追加学習する手順を公開　サポート業務のテスト用アプリで成功率50%→85%</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-7/</guid>
+    <description>NVIDIAは11月30日、開発者ブログで、マルチモーダルモデル「Nemotron 3.5 Super VL」を特定アプリの画面操作に特化させる追加学習の手順を公開した。NeMo GymとNeMo RLを使って強化学習を行い、検証用の20タスクで成功率が50%から85%に上がったとしている。</description>
+  </item>
+  <item>
+    <title>Ai2、小型ハイブリッド言語モデル「Olmicro」を公開　2.7億〜27億パラメータの5サイズ、学習データやチェックポイントも公開</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-8/</guid>
+    <description>米非営利研究機関のAi2は11月30日、小型の言語モデル群「Olmicro」を公開した。275M（2.75億）から2.7B（27億）パラメータまでの5サイズで、再帰型の層と注意（アテンション）層を組み合わせたハイブリッド構造をとり、重みに加えて学習データ、学習コード、途中のチェックポイントも公開している。</description>
+  </item>
+  <item>
+    <title>Microsoft Research、AIの「忘却」は攻撃的な質問で破れると報告　忘れたはずの情報が7〜8割の確率で漏れる</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-9/</guid>
+    <description>Microsoft Researchは11月30日、学習済みのAIモデルから特定のデータを消す「機械学習の忘却（アンラーニング）」を、攻撃的な質問で試した研究を公開した。通常の評価では忘れたように見えても、質問の仕方を工夫すると72.8〜84.3%の確率で情報が漏れたという。</description>
+  </item>
+  <item>
+    <title>Sakana AI、防衛・インテリジェンス専門の子会社「Sakana Defense」を設立　伊藤錬氏が社長、情報保全体制を整え主軸事業に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-01/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-10/</guid>
+    <description>AIスタートアップのSakana AIは11月30日、防衛・インテリジェンス（情報収集・分析）領域に特化した子会社「Sakana Defense株式会社」を11月27日付で設立したと発表した。この領域で求められる開発力と情報保全体制を整え、同社の主軸事業の一つとして強化する。</description>
+  </item>
+  <item>
     <title>OpenAI、Appleを反訴　共通の部品メーカーに圧力をかけ、元社員経由で端末開発の機密を得たと主張</title>
     <link>https://nowonair.vercel.app/articles/2026-11-30/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-11-28/story-3/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-3/</guid>
     <description>富士フイルムビジネスイノベーションは11月25日、子会社がロボティクスとAIで電子化・構造化した紙文書を、Microsoft Copilotで検索・要約できるようにすると発表した。2027年1月から提供を始め、2030年度までに新規導入300件をめざす。</description>
-  </item>
-  <item>
-    <title>DeNA、音声対話向けに追加学習した日本語音声認識3モデルを公開　相づちの取りこぼしと雑音での「幻聴」を減らす、一部の指標は悪化も</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-4/</guid>
-    <description>DeNAは11月26日、音声対話の入口となる日本語音声認識（ASR）について、追加学習を施した3つのモデルをHugging Faceで公開した。短い相づちの取りこぼしや、雑音だけの音声から言葉を書き起こしてしまう「幻聴」を減らした。</description>
-  </item>
-  <item>
-    <title>京セラ、5年で設備投資9,000億円の経営計画　AI周辺ネットワーク用部品の売上高を3,100億円へ、約3.6倍をめざす</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-5/</guid>
-    <description>京セラは11月26日の事業戦略説明会で、2031年3月期までの経営計画を示した。5年間で設備投資9,000億円、研究開発費6,500億円を投じ、AIデータセンターなどに使う「AI周辺ネットワーク用部品」の売上高を860億円から3,100億円に伸ばす計画だ。</description>
-  </item>
-  <item>
-    <title>KDDI、圏外の山間部でAIカメラがクマを識別し、常設ドローンが約15分で現場へ　北海道2町で実証、2027年度の提供開始をめざす</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-6/</guid>
-    <description>KDDIとKDDIスマートドローンは11月27日、衛星通信とAI画像判定、常設ドローンを組み合わせたクマ対策の実証結果を発表した。携帯電波の届かない北海道の山間部で、AIがクマを識別して自治体に通知し、ドローンが約15分で現場に着いた。</description>
-  </item>
-  <item>
-    <title>ecbeing、EC運営業務をAIが支援・代行する「ecbeing CommerceOS」を発表　12月から接客・問い合わせ・コンテンツの3つのAIを提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-7/</guid>
-    <description>ECサイト構築のecbeingは11月26日、EC運営の業務をAIが支援・代行する新基盤「ecbeing CommerceOS」を発表した。共通基盤と業務別の6つのAIで構成し、2026年12月から一部の提供を始める。</description>
-  </item>
-  <item>
-    <title>モニタス、約3,600万人のモニター網をAIインタビュー「Spark Research」と連携　数百人規模の定性調査を最短即日で</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-8/</guid>
-    <description>マクロミルグループのモニタスは11月26日、約3,600万人のアンケートモニター網を、スパークリサーチのAIインタビューサービス「Spark Research」と連携させたと発表した。AIが聞き手となり、数百人規模の定性調査を最短即日で終えられるとしている。</description>
-  </item>
-  <item>
-    <title>SmartHRの開発チーム、AIで会議を減らし開発時間は週69時間から93時間に　ただし時間あたりの完了量は横ばい、「速くなったとは言い切れない」</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-9/</guid>
-    <description>SmartHRの開発チームは11月25日、Claude CodeとAIコードレビューを使って開発プロセスを見直した結果を技術ブログで公開した。チームの開発に使える時間は週約69時間から約93時間に増えたが、時間あたりの完了量は変わらなかった。</description>
-  </item>
-  <item>
-    <title>AI・生成AIリスクの監査を「実施済み」は5.7％　アビタスが内部監査担当者158人に調査、専門人材の不足は72.2％</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-10/</guid>
-    <description>資格講座のアビタスは11月25日、企業の内部監査・内部統制の担当者を対象にした調査結果を公表した。AI・生成AIのリスクを監査で取り上げたのは5.7％にとどまり、AI監査の専門人材が足りないという回答は72.2％だった。</description>
-  </item>
-  <item>
-    <title>Anthropic、裏で作業を続けるエージェント「Claude Duet」の研究プレビューを日本にも拡大　Pro・Max・Ultraが対象、未使用の上限リセットは12月15日に失効</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-1/</guid>
-    <description>Anthropicは、裏で作業を続けるエージェント「Claude Duet」の研究プレビューの提供地域を広げ、米国に加えて日本、インド、インドネシア、ブラジルを対象にした。対象はPro・Max・Ultraプランで、ウェイトリストの登録者に順番に招待を送る。</description>
-  </item>
-  <item>
-    <title>DeepL、音声翻訳モデル「Aure v2」を発表　翻訳遅延の中央値を半減、日本語など6言語で会議向け製品に自動適用</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-2/</guid>
-    <description>DeepLは11月26日、東京で開いた初の「Unmute Summit」で、音声翻訳モデル「Aure v2」を発表した。翻訳遅延の中央値を前モデル「Aure」から50％減らし、日本語を含む6言語で同社の音声翻訳製品に自動で適用する。</description>
-  </item>
-  <item>
-    <title>アマダと日立、AIエージェントで工場運営と保守を支える実証で効果を確認　次はフィジカルAIで設備やロボットの自律制御をめざす</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-27/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-27/story-3/</guid>
-    <description>アマダと日立製作所は11月26日、AIエージェントによる生産計画の調整支援や設備トラブル対応の概念実証（PoC）で効果を確認したと発表した。今後はモデルユーザーの工場で実用化を進め、フィジカルAIで設備やロボットを制御する段階もめざす。</description>
   </item>
 </channel>
 </rss>
