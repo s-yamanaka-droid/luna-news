@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>AWS、オープンウェイトの推論モデル「Amazon Ergo」を一般提供　ソフトウェア開発とAIエージェント向け、Bedrockで出力100万トークン3ドル</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-1/</guid>
+    <description>AWSは12月1日、ソフトウェア開発やAIエージェントの作業向けに作った自社の推論モデル「Amazon Ergo」を発表した。重み（学習済みのモデルデータ）を公開するオープンウェイト型で、Amazon Bedrockでは一般提供を始めた。Bedrockでの料金は入力100万トークンあたり1ドル、出力は3ドル。</description>
+  </item>
+  <item>
+    <title>OpenAI、AWSとの提携を拡大　サイバー防御向けモデルをBedrockで提供、重要インフラ業種の企業に1社5万ドルのクレジット</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-2/</guid>
+    <description>OpenAIは12月1日、AWSとの協業を広げると発表した。サイバー防御向けのモデルをAmazon Bedrockで提供し、重要インフラなど「エッセンシャルサービス」業種の対象企業に総額最大2,500万ドルのAWSクレジットを用意する。両社の技術者が顧客の現場に入って導入を支援する取り組みも始める。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、細胞が薬などにどう反応するかを予測するオープンモデル「CellGemma」を公開　Gemma 4ベース、Apache 2.0で重みも配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-3/</guid>
+    <description>Google DeepMindは12月1日、候補となる治療に対してヒトの細胞がどう反応するかを予測するオープンな基盤モデル「CellGemma」を公開した。Gemma 4 E4Bの構造をもとに5億6400万を超える細胞の状態で学習し、Apache 2.0ライセンスでHugging Faceなどから重みを入手できる。</description>
+  </item>
+  <item>
+    <title>Cursor、「Grok Build」に名称を統一　SpaceX傘下で開発ツールを一本化、エージェント管理画面は作り直してオープンベータ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-4/</guid>
+    <description>SpaceX傘下のSpaceX Super Intelligence（SpaceXSI）は11月30日、AIコーディングツール「Cursor」と自社の「Grok Build」を、Grok Buildの名前に統一すると発表した。CursorはGrok Buildのデスクトップアプリになり、IDEやエージェントのセッション、他社モデルの利用はこれまでどおり使えるという。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、Antigravityに論文のデータ抽出と引用確認のエージェント機能を追加　「Dataset Curator」と「Citation Checker」を公開</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-5/</guid>
+    <description>Google DeepMindは12月1日、エージェント型の開発環境「Google Antigravity」向けの「Scientific Literature」プラグインとして、論文からデータを集めて表にする「Dataset Curator」と、参考文献や引用の正しさを確かめる「Citation Checker」を公開した。オープンアクセスの論文本文を取ってくる「Paper Finder」スキルもあわせて提供する。</description>
+  </item>
+  <item>
+    <title>AWS、AIで脆弱性の発見から修正まで担う「AWS Continuum」を拡張　社内外のAIエージェントを洗い出す機能や、エージェント向けWAFルールも</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-6/</guid>
+    <description>AWSは12月1日、AIでセキュリティ作業を自動で進めるサービス「AWS Continuum」の対象を広げると発表した。悪意あるパッケージの混入を防ぐ機能や、AWS・Azure・Google Cloudで動くAIエージェントを見つけ出す機能を加え、エージェントを守るWAFのルールや、監査用の証拠を集める「AWS Assurance」も一般提供した。</description>
+  </item>
+  <item>
+    <title>SHIFT、AIが警告を一次分析する次世代SOCサービス「SOC-AQ」を開始　影響範囲の把握や対応依頼まで支援を広げる</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-7/</guid>
+    <description>SHIFTは12月1日、AIとセキュリティの専門家が協力して企業のセキュリティ運用を支える次世代SOCサービス「SOC-AQ」の提供を始めたと発表した。AIが警告（アラート）を一次分析して対応の要否を見分け、監視・分析・通知にとどまらず、影響範囲の把握や対応の支援までを担うとしている。</description>
+  </item>
+  <item>
+    <title>AWS、AIエージェントにできることを規則で縛る「AWS Greenlight」をプレビュー提供　エージェントごとのIAMや、モデルを自動で選ぶBedrockのルーティングも</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-8/</guid>
+    <description>AWSは12月1日、社内の方針や手順をAIエージェントが守るべき規則に変え、エージェントの外側からその規則を強制する「AWS Greenlight」をプレビュー提供すると発表した。エージェント1つずつに身元を持たせる「IAM for agents」や、依頼ごとに使うモデルを選ぶAmazon Bedrockの新機能もあわせて示した。</description>
+  </item>
+  <item>
+    <title>IBM、文書の画像を構造化データに変える小型モデル「Granite Docling V2」を公開　2Bと500Mの2種類、Apache 2.0</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-9/</guid>
+    <description>IBMのDoclingチームは11月30日、文書のページ画像を1回の処理で構造化された文書に変換する小型の視覚言語モデル「Granite Docling V2」を公開した。精度重視の2Bと、より速い500Mの2種類で、Apache 2.0ライセンスでHugging Faceから入手できる。</description>
+  </item>
+  <item>
+    <title>リクルート、好みの画像を選ぶと住まいのプランをAIで作る無料アプリ「おうちメーカー by SUUMO」を提供開始　外観・内観・間取りを生成、iOS向け</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-02/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-10/</guid>
+    <description>リクルートは11月30日、注文住宅を検討する人向けに、好みの外観や内観の写真を選ぶだけで生成AIが住まいのプランを作る無料アプリ「おうちメーカー by SUUMO」の提供を始めた。外観・内観・間取りのイメージを作り、変えたい点を言葉で伝えて描き直せる。iOS向けで、画像生成にはGoogle Cloudの「Gemini 3.1 Flash Image（Nano Banana 2）」を使う。</description>
+  </item>
+  <item>
     <title>Anthropic、次世代モデルの事前学習を少なくとも6週間延期　アモデイCEOがエッセイで公表、安全対策へさらに100人超を移す</title>
     <link>https://nowonair.vercel.app/articles/2026-12-01/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-11-30/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-5/</guid>
     <description>一般財団法人日本品質保証機構（JQA）は11月27日、AIマネジメントシステムの国際規格「ISO/IEC 42001」の認証機関として、情報マネジメントシステム認定センター（ISMS-AC）から認定を取得したと発表した。これにより、ISMS-ACの認定シンボルが付いた登録証を発行できるようになった。</description>
-  </item>
-  <item>
-    <title>YCC情報システム、NTTドコモビジネスの「AI SOC」を導入　ランサムウェア被害を受け、AIでログを分析し対処の約95%を自動化</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-1/</guid>
-    <description>NTTドコモビジネスとYCC情報システムは11月26日、YCC情報システムがAIによるログ分析とセキュリティアラートの自動対処を組み合わせた「AI SOC」を導入し、2026年11月から運用を始めたと発表した。同社は4月にランサムウェア攻撃を受けており、監視・対処体制の強化の一環としている。</description>
-  </item>
-  <item>
-    <title>ニヒンメディア、医師向け臨床支援AI「MedGen Japan」で5.2億円を調達　2,600万件超の診療ガイドラインや論文から出典付きで回答</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-2/</guid>
-    <description>医師向け臨床支援AI「MedGen Japan」を開発するニヒンメディアは11月26日、第三者割当増資で5.2億円を調達したと発表した。新たにデライト・ベンチャーズとSMBC Edgeが株主に加わり、資金はプロダクト開発と人材採用に充てる。</description>
-  </item>
-  <item>
-    <title>NVIDIA、文書読み取りモデル「Nemotron 3.5 Parse」向けに合成データ約1,900万件と追加学習手順を公開　高速化用の下書きモデルで処理量6.86倍</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-3/</guid>
-    <description>NVIDIAは11月26日、ページ画像を構造化データに変える文書読み取りモデル「Nemotron 3.5 Parse」について、学習用の合成データセット3種、追加学習の手順、推論を速める下書きモデル「DFlash2」を公開した。H200 1基で、旧版Parse 2.0の6.86倍のページを処理できたとしている。</description>
-  </item>
-  <item>
-    <title>Hugging Face、AWS Trainium3で音声付き動画を生成する手順を公開　LTX-2.5で10秒・2048×1024の動画を約22秒で出力</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-4/</guid>
-    <description>Hugging Faceは11月27日、AWSの独自AIチップTrainium3上で、Lightricksの動画生成モデルLTX-2.5を動かした検証結果をブログで公開した。最適化により、音声付きで10秒・2048×1024の動画を、モデル読み込み後は約22〜23秒で生成できたとしている。</description>
-  </item>
-  <item>
-    <title>Tencent、文章生成を速める補助モデル「DFly2」を全面公開　疎な注意機構のLLMで出力を最大3倍超に高速化</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-5/</guid>
-    <description>Tencentは11月26日、大規模言語モデルの文章生成を速める投機的デコーディング用の補助モデル「DFly2」を、重み・学習コード・技術レポートとともにGitHubで全面公開した。自社のHy4 flashでは、エージェント系の課題でデコードが3.41倍速くなったとしている。</description>
-  </item>
-  <item>
-    <title>Obsidian、AIエージェントにVaultを扱わせる「Obsidian Connectors」を公開　ClaudeやChatGPTなどにスキル集を導入、対象はローカルのVault</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-6/</guid>
-    <description>メモアプリObsidianの開発チームは、AIエージェントにVault（ノートの保管庫）を扱わせるための「Obsidian Connectors」を公開した。オープンソースのスキル集を、Claude、ChatGPT、Antigravityなどのエージェントに導入して使う。</description>
-  </item>
-  <item>
-    <title>ggml-org、AMDのPC向けGPUでのllama.cpp速度を比べる公開ダッシュボードを開始　Radeon 2機種で週1回計測</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-29/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-29/story-7/</guid>
-    <description>ローカルでLLMを動かすソフトllama.cppの開発団体ggml-orgは11月26日、AMDのRyzenとRadeonでのllama.cppの処理速度を比べられる公開ダッシュボードを始めた。ビルド、モデル、量子化の違いごとに、入力処理と文章生成の速さを確認できる。</description>
-  </item>
-  <item>
-    <title>Google、AIエージェントによるWorkspaceの直接API利用を2027年2月から制限　GmailやドライブへはMCPサーバーかCLI経由に、従来型アプリは対象外</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-1/</guid>
-    <description>Googleは、新しい「Workspace AI Tools Addendum」で、AIエージェントがGmailやドライブなどのデータに触れる経路を、Workspace MCPサーバーと公式CLIに限ると発表した。技術的な強制は2027年2月1日に始まり、既存のREST APIを直接呼ぶエージェントは移行が必要になる。</description>
-  </item>
-  <item>
-    <title>SB OAI Japan、OpenAIの技術で外から侵入できるかを確かめる「侵入可否診断」を提供開始　公開中のWebアプリやVPN装置が対象、10営業日以内に報告</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-2/</guid>
-    <description>ソフトバンクグループとOpenAIの合弁会社SB OAI Japanは11月25日、インターネットに公開している資産に外部から初期侵入できるかを検証する「侵入可否診断」の提供を始めた。OpenAIのサイバーセキュリティ技術を使って侵入経路を検討する。</description>
-  </item>
-  <item>
-    <title>富士フイルムBI、ロボットで電子化した大量の紙文書をMicrosoft Copilotで検索・要約　2027年1月から提供、根拠のファイル名と場所も示す</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-28/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-28/story-3/</guid>
-    <description>富士フイルムビジネスイノベーションは11月25日、子会社がロボティクスとAIで電子化・構造化した紙文書を、Microsoft Copilotで検索・要約できるようにすると発表した。2027年1月から提供を始め、2030年度までに新規導入300件をめざす。</description>
   </item>
 </channel>
 </rss>

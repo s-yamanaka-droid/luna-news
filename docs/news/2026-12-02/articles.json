@@ -1,0 +1,811 @@
+[
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "AWS、オープンウェイトの推論モデル「Amazon Ergo」を一般提供　ソフトウェア開発とAIエージェント向け、Bedrockで出力100万トークン3ドル",
+    "category": "新モデル発表",
+    "source": "AWS（AWS News Blog／Hugging Face）",
+    "published_at": "2026-12-01",
+    "lede": "AWSは12月1日、ソフトウェア開発やAIエージェントの作業向けに作った自社の推論モデル「Amazon Ergo」を発表した。重み（学習済みのモデルデータ）を公開するオープンウェイト型で、Amazon Bedrockでは一般提供を始めた。Bedrockでの料金は入力100万トークンあたり1ドル、出力は3ドル。",
+    "links": [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "https://huggingface.co/Amazon-FMR/Ergo",
+      "https://www.aboutamazon.com/amazon-ergo"
+    ],
+    "keypoints": [
+      "Amazon Ergoはソフトウェア開発とエージェント型の作業向けのオープンウェイトモデルで、Amazon Bedrockで一般提供を開始した",
+      "Bedrockでは毎秒400トークン超を出力し、料金は入力100万トークンあたり1ドル、出力3ドル",
+      "高速版の「Turboモード」は毎秒2,200トークン。限定プレビューで、料金は後日発表",
+      "Hugging Faceのモデル説明では、総パラメータ1.1兆（1トークンあたり550億が稼働）、文脈長100万トークン、入力はテキストのみ",
+      "AWS自身の評価では、Kimi K3.1 Proより50%速く10%安く、Opus 5.5の3.5倍の速さを10分の1の費用で作業を終えたという"
+    ],
+    "body": [
+      {
+        "heading": "開発とエージェント作業に絞った自社モデル",
+        "paragraphs": [
+          "AWSのブログ記事によると、Amazon Ergoは「ソフトウェア開発とエージェント型ワークフロー向けの、速くて費用効率の高いフロンティア級オープンウェイトモデル」で、Amazon Bedrockで一般提供を始めた。開発はAmazonの研究組織Amazon Frontier Model Research（FMR）。重みが公開されているため、自社の設備で動かしたり、Amazon SageMaker AIで追加学習したりできる。",
+          "Hugging Faceのモデル説明では、総パラメータ1.1兆、1トークンあたり550億が動く「専門家混合（MoE）」型で、文脈長は100万トークン、最大出力は12万8,000トークン。入力はテキストのみで、常に推論を行う設計のため、一般知識や科学的推論の得点は低めになると明記している。ライセンスは独自の「Amazon Ergo Open-Weights License」で無料、商用製品での利用や再配布も利用規定の範囲で認める。"
+        ]
+      },
+      {
+        "heading": "速度と料金、評価結果",
+        "paragraphs": [
+          "Bedrockでは毎秒400トークンを超える速さで出力し、料金は入力100万トークンあたり1ドル、出力100万トークンあたり3ドル。毎秒2,200トークンを出す「Turboモード」は限定プレビューで、料金は後日発表とした。",
+          "AWSは、小売から半導体設計までの社内業務から作った評価（学習には使っていないという）で、Kimi K3.1 Proより作業を50%速く、10%安く終えたとする。Opus 5.5との比較では3.5倍の速さで費用は10分の1だった。一方、公開ベンチマークのDeepSWEではErgoが74.2で、Kimi K3.1 Proの77.9を下回る。比較はいずれもAWS自身の測定で、第三者による検証は未確認。提供リージョンも発表に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「1件あたりいくらで終わるか」で比べる時代に",
+        "paragraphs": [
+          "これは本誌の解釈だが、AWSが性能の高さよりも「作業1件を何分・いくらで終えたか」を前面に出した点が今回の特徴だ。エージェントは1つの依頼で何百回もモデルを呼ぶため、単価と速度の差がそのまま業務コストの差になる。",
+          "ただし数字はAWS自身の測定で、得意分野も開発とエージェント作業に絞られている。自社の実際の開発課題で、既存のモデルと「正答率・所要時間・費用・手直しの量」を並べて比べてから判断したい。重みが公開されているとはいえ、1.1兆パラメータを自前で動かすには大きな設備が要る点にも注意が必要だ。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社でAIに任せている開発・定型作業を1〜2個選び、Ergoと現行モデルで所要時間と費用を比べる",
+      "Bedrockの提供リージョンとデータの扱いを公式ドキュメントで確認する",
+      "自前運用を考える場合は、ライセンスの利用規定と必要な設備を先に確認する"
+    ],
+    "service": "fde",
+    "pull": "比べるべきは賢さより「1件いくら、何分で終わるか」。",
+    "editorial_diagram": {
+      "kicker": "AWSの発表 / Amazon Ergo",
+      "title": "Amazon Ergoの提供形態と主な数字",
+      "lead": "AWSのブログとHugging Faceのモデル説明から、提供形態と数字を整理した。",
+      "examples": [
+        [
+          "Bedrockで一般提供",
+          "毎秒400トークン超。入力100万トークン1ドル、出力3ドル。"
+        ],
+        [
+          "Turboモード",
+          "毎秒2,200トークン。限定プレビューで、料金は後日発表。"
+        ],
+        [
+          "重みを公開",
+          "総パラメータ1.1兆（稼働550億）、文脈長100万トークン。無料のAmazon Ergo Open-Weights License。"
+        ]
+      ],
+      "note": "AWSの発表（2026年12月1日）とHugging Faceのモデル説明から編集部が図にしたもの。性能比較はAWS自身の測定。図は模式表現です。",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "wide": "/assets/illustrations/2026-12-02-story-1-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-1-diagram-mobile.webp",
+      "alt": "Bedrockで一般提供：毎秒400トークン超。入力100万トークン1ドル、出力3ドル。、Turboモード：毎秒2,200トークン。限定プレビューで、料金は後日発表。、重みを公開：総パラメータ1.1兆（稼働550億）、文脈長100万トークン。無料のAmazon Ergo Open-Weights License。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-1-cast.webp",
+    "hero_image_alt": "AIモデルを示す図形のパソコンに驚くラッコと、首をかしげて指す茶トラ猫、読書しながら横目でうかがうアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-1.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "OpenAI、AWSとの提携を拡大　サイバー防御向けモデルをBedrockで提供、重要インフラ業種の企業に1社5万ドルのクレジット",
+    "category": "業界動向",
+    "source": "OpenAI",
+    "published_at": "2026-12-01",
+    "lede": "OpenAIは12月1日、AWSとの協業を広げると発表した。サイバー防御向けのモデルをAmazon Bedrockで提供し、重要インフラなど「エッセンシャルサービス」業種の対象企業に総額最大2,500万ドルのAWSクレジットを用意する。両社の技術者が顧客の現場に入って導入を支援する取り組みも始める。",
+    "links": [
+      "https://openai.com/index/openai-aws-reinvent-2026",
+      "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+    ],
+    "keypoints": [
+      "対象のAWS顧客は、サイバー防御向けの「GPT-6 Cyber」などを、OpenAIのセキュリティ向け枠組み「Daybreak」経由でBedrock上で使える",
+      "エッセンシャルサービス業種の対象企業に、OpenAI負担のAWSクレジットを総額最大2,500万ドル、1社5万ドル提供。期限は2027年3月31日",
+      "AWSの脆弱性調査サービス「AWS Continuum」の結果をDaybreak経由でCodexに渡し、修正案を作って検証できる",
+      "AWSとOpenAIの技術者が顧客の環境に入る「フォワードデプロイドエンジニア（FDE）」の共同支援を始める",
+      "Bedrock Managed Agents for OpenAIは公開プレビュー。クレジットの詳しい対象条件は記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "サイバー防御向けモデルとクレジット",
+        "paragraphs": [
+          "OpenAIの発表によると、対象のAWS顧客は「Daybreak Red」経由でGPT-6 Cyberを、「Daybreak Blue」経由でGPT-6 SolとGPT-6 Lunaを、Amazon Bedrock上で使える。用途として、アプリの悪用可能な欠陥を見つけることや防御の試験を挙げ、JPMorgan Chaseがレッドチーム演習や侵入テストに使っている例を紹介した。サイバー作業の性能を高めたGPT-6.2 Cyberも「近く」Bedrockに来るとしている。",
+          "あわせて、エッセンシャルサービス業種の対象企業に、OpenAIが費用を持つAWSクレジットを総額最大2,500万ドル用意する。1社あたり5万ドルで、Bedrock上の対象Daybreakモデルに使え、期限は2027年3月31日。どの業種・企業が対象になるかの詳しい条件は発表に書かれていない（未確認）。"
+        ]
+      },
+      {
+        "heading": "脆弱性の発見から修正までをつなぐ",
+        "paragraphs": [
+          "AWSの脆弱性調査サービス「AWS Continuum」はDaybreakと連携する。Continuumは顧客のAWS環境のネットワーク経路やアクセス権限を根拠に、どの脆弱性が実際に悪用できるかを判断して優先順位を付ける。開発者はその結果と根拠をDaybreak経由でCodexに持ち込み、修正案を手直しし、想定どおりの動作を壊さずに穴がふさがるかを試せる。AWSは同日のブログで、この連携を一般提供としている。",
+          "このほか、OpenAIのモデルはBedrockで提供開始から6カ月足らずで、どの提供元よりも速く利用が伸びたという。長い作業でも文脈を保つエージェントを作る「Amazon Bedrock Managed Agents for OpenAI」は公開プレビュー。両社とOpenAI Deployment Companyの技術者が顧客の環境に入り、顧客のデータやシステムを使って課題に取り組む共同支援も始める。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「見つける」から「直して確かめる」までをAIに",
+        "paragraphs": [
+          "これは本誌の解釈だが、要点はモデルの提供先が増えたことよりも、脆弱性の発見（AWS）と修正（OpenAIのCodex）が一続きの流れとしてつながった点にある。セキュリティの現場で時間がかかるのは、見つかった問題が本当に危ないかの判断と、直した後の確認だった。",
+          "一方で、高性能なサイバー向けモデルは「対象顧客」に限られ、クレジットの条件も公表されていない。自社が対象かどうかはAWSの担当者に確認する必要がある。まずは既存の脆弱性診断の結果を、誰がどの順で直しているかを整理しておくと、こうした道具を入れるときの判断がしやすい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社が「エッセンシャルサービス」業種のクレジット対象に当たるか、AWSの担当者に確認する",
+      "既存の脆弱性診断の結果を、優先度の決め方と修正担当まで含めて棚卸しする",
+      "AIが作った修正案を誰がどう検証してから本番に入れるか、手順を決めておく"
+    ],
+    "service": "fde",
+    "pull": "脆弱性の発見と修正が、AWSとOpenAIの間で一続きに。",
+    "editorial_diagram": {
+      "kicker": "OpenAIの発表 / AWSとの提携拡大",
+      "title": "OpenAIとAWSの協業、3つの柱",
+      "lead": "OpenAIの発表から、今回広がった協業の中身を整理した。",
+      "examples": [
+        [
+          "サイバー防御向けモデル",
+          "対象顧客はDaybreak経由でGPT-6 CyberなどをBedrockで利用できる。GPT-6.2 Cyberも近く提供。"
+        ],
+        [
+          "AWSクレジット",
+          "エッセンシャルサービス業種の対象企業に総額最大2,500万ドル、1社5万ドル。期限は2027年3月31日。"
+        ],
+        [
+          "共同の導入支援",
+          "AWSとOpenAIの技術者が顧客の環境に入って支援する。ContinuumとCodexの連携も始まった。"
+        ]
+      ],
+      "note": "OpenAIの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "wide": "/assets/illustrations/2026-12-02-story-2-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-2-diagram-mobile.webp",
+      "alt": "サイバー防御向けモデル：対象顧客はDaybreak経由でGPT-6 CyberなどをBedrockで利用できる。GPT-6.2 Cyberも近く提供。、AWSクレジット：エッセンシャルサービス業種の対象企業に総額最大2,500万ドル、1社5万ドル。期限は2027年3月31日。、共同の導入支援：AWSとOpenAIの技術者が顧客の環境に入って支援する。ContinuumとCodexの連携も始まった。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-2-cast.webp",
+    "hero_image_alt": "クラウドと重要インフラを守る盾の図に驚くラッコと、首をかしげる猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-2.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "Google DeepMind、細胞が薬などにどう反応するかを予測するオープンモデル「CellGemma」を公開　Gemma 4ベース、Apache 2.0で重みも配布",
+    "category": "新モデル発表",
+    "source": "Google DeepMind（Google公式ブログ）",
+    "published_at": "2026-12-01",
+    "lede": "Google DeepMindは12月1日、候補となる治療に対してヒトの細胞がどう反応するかを予測するオープンな基盤モデル「CellGemma」を公開した。Gemma 4 E4Bの構造をもとに5億6400万を超える細胞の状態で学習し、Apache 2.0ライセンスでHugging Faceなどから重みを入手できる。",
+    "links": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    ],
+    "keypoints": [
+      "薬やサイトカイン、遺伝子操作（CRISPR）などを加えたとき、細胞の遺伝子の働きがどう変わるかを予測するオープンモデル",
+      "Gemma 4 E4Bの構造をもとに、4種類の介入をカバーする5億6400万超の細胞状態で学習した",
+      "ヒトの遺伝子1つを1トークンとして扱う、約2万の遺伝子専用トークンを持つ",
+      "32の評価すべてで「集団の平均」という単純な基準を上回った唯一のモデルだったという",
+      "Apache 2.0で、Hugging Face（重みとデモ）、Google Colab、Google AI Studioで提供。パラメータ数は発表に明記がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "細胞の反応を予測する基盤モデル",
+        "paragraphs": [
+          "Googleの発表によると、CellGemmaは候補となる治療に対する細胞の反応を予測する、Google DeepMindの次世代のオープン基盤モデルだ。Gemma 4 E4Bの構造をもとに作られ、低分子の薬、サイトカイン、CRISPRによる遺伝子操作、患者の腫瘍データにある実際の治療という4種類の介入を含む、5億6400万を超える細胞の状態で学習した。ヒトの遺伝子をそれぞれ1トークンで表す約2万の専用トークンを持ち、薬なら分子構造、遺伝子やサイトカインの標的ならタンパク質のネットワークといった生物学的な文脈を細胞の情報と組み合わせて扱う。",
+          "大きさについては、前年に公開した27Bのモデルの「6分の1」とだけ説明しており、具体的なパラメータ数は書かれていない（未確認）。性能面では、単純な統計上の平均と比べて約50％多く本当の生物学的なシグナルをとらえ、研究で比べたモデルの中で32の評価すべてにおいて集団の平均を上回った唯一のモデルだったとしている。いずれもGoogle側の評価による数字だ。"
+        ]
+      },
+      {
+        "heading": "がん研究での検証と提供方法",
+        "paragraphs": [
+          "発表では、がん細胞の表面に出るタンパク質GPNMBを増やす方法を探す例を示した。100万回を超える仮想のシミュレーションで約2万の遺伝子と1万5000の薬を調べ、GPNMBが少ない甲状腺がんの細胞株で、優先候補とした薬のいくつかがGPNMBのタンパク質を増やしたという。前処理したがん細胞はGPNMBを狙うCAR-T細胞で除去され、CAR-T細胞だけでは除去できなかったとしている。これは1種類のがん、1つの標的、特定の細胞株での概念実証という位置づけで、協力した学術機関の名前は明かされていない。",
+          "モデルはApache 2.0ライセンスで公開され、Hugging Faceで重みとデモ、Google ColabやGoogle AI Studioでも使える。研究チーム向けには共同研究の希望を受け付けるフォームも用意した。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「実験の前に絞り込む」AIがオープンで手に入る",
+        "paragraphs": [
+          "これは本誌の解釈だが、CellGemmaの意味は性能の数字以上に、創薬の初期段階で「どの候補から実験するか」を絞り込む道具が、商用利用しやすいライセンスで公開された点にある。大きな研究所でなくても、手元の候補リストを試しに並べ替えてみる入り口ができた。",
+          "ただし、示された成果はGoogle自身の評価と、1つの標的での概念実証にとどまる。予測は遺伝子の働きの変化であって、薬の効果や安全性そのものではない。使う側は、予測結果を実験計画の優先順位づけに使い、判断は実験データで確かめるという線引きを最初に決めておくとよい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社や取引先の研究で、実験前に候補を絞り込みたい工程があるかを洗い出す",
+      "Hugging FaceやColabのデモで、既知の結果がある薬や遺伝子を入れて予測の傾向を確かめる",
+      "予測を「優先順位づけ」に限って使い、結論は実験で確認するという社内ルールを決める"
+    ],
+    "service": "fde",
+    "pull": "候補を絞るのはAI。効くかどうかを決めるのは実験。",
+    "editorial_diagram": {
+      "kicker": "Google DeepMindの発表 / CellGemma",
+      "title": "CellGemmaの学習と公開の要点",
+      "lead": "発表文から、学習データ・性能・提供方法を整理した。",
+      "examples": [
+        [
+          "学習データ",
+          "5億6400万超の細胞状態。薬、サイトカイン、CRISPR、患者の腫瘍データの4種類の介入を含む。"
+        ],
+        [
+          "性能（Google評価）",
+          "単純な平均より約50％多く生物学的シグナルをとらえ、32の評価すべてで平均を上回った。"
+        ],
+        [
+          "提供方法",
+          "Apache 2.0。Hugging Face（重み・デモ）、Google Colab、Google AI Studioで利用できる。"
+        ]
+      ],
+      "note": "Googleの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "wide": "/assets/illustrations/2026-12-02-story-3-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-3-diagram-mobile.webp",
+      "alt": "学習データ：5億6400万超の細胞状態。薬、サイトカイン、CRISPR、患者の腫瘍データの4種類の介入を含む。、性能（Google評価）：単純な平均より約50％多く生物学的シグナルをとらえ、32の評価すべてで平均を上回った。、提供方法：Apache 2.0。Hugging Face（重み・デモ）、Google Colab、Google AI Studioで利用できる。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-3-cast.webp",
+    "hero_image_alt": "細胞の反応予測図に驚くラッコと指をさす茶トラ猫、本を読みながら横目で見るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-3.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "Cursor、「Grok Build」に名称を統一　SpaceX傘下で開発ツールを一本化、エージェント管理画面は作り直してオープンベータ",
+    "category": "ツール更新",
+    "source": "Grok（SpaceX Super Intelligence）",
+    "published_at": "2026-11-30",
+    "lede": "SpaceX傘下のSpaceX Super Intelligence（SpaceXSI）は11月30日、AIコーディングツール「Cursor」と自社の「Grok Build」を、Grok Buildの名前に統一すると発表した。CursorはGrok Buildのデスクトップアプリになり、IDEやエージェントのセッション、他社モデルの利用はこれまでどおり使えるという。",
+    "links": [
+      "https://grok.com/news/cursor-is-now-grok-build",
+      "https://grok.com/product/build",
+      "https://www.itmedia.co.jp/news/article/2612/01/2000003606/"
+    ],
+    "keypoints": [
+      "CursorはGrok Buildのデスクトップアプリに、従来のGrok Build（ターミナル版）は「Grok Build TUI」になる",
+      "IDE、エージェントのセッション、他社モデルの利用は「これまでどおり」と説明",
+      "エージェントを並行管理する「Agents Window」を作り直し、応答性は3倍に。オープンベータで、数週間かけて広げる",
+      "12月7日から、SlackやGitHub、Linear、Jiraでの呼び出しは「@Cursor」から「@Build」に変わる",
+      "料金・プラン・アカウントの扱いは発表に記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "2つの開発ツールをGrok Buildに一本化",
+        "paragraphs": [
+          "発表によると、SpaceXは8月にCursorの買収を完了しており、今回SpaceXSIとCursorのコーディング製品をGrok Buildの名前にまとめた。CursorはGrok Buildのデスクトップアプリとなり、これまでターミナルで使うGrok Buildだったものは、Cursorのエージェントの仕組みと他社モデルを組み込んだ「Grok Build TUI」として併存する。",
+          "ブランドも整理し、一般向けチャットの「Grok」、開発者と企業チーム向けの「Grok Build」、知識労働向けAIの「Grok Bot」、音声や画像などの「Grok API」、エージェント向けのコード保管庫「Grok Origin」に分ける。IDE、エージェントのセッション、他社モデルは「これまでどおり動く」としている。"
+        ]
+      },
+      {
+        "heading": "作業画面の刷新と移行の注意点",
+        "paragraphs": [
+          "複数のエージェントを並行して管理する「Agents Window」は、VS Codeの内部構造に頼らない形に作り直し、読み込みが速く、メモリ使用量が減り、応答性は3倍になったという。新しいAgents Windowは現在オープンベータで、今後数週間でより広く展開する。チームとエージェントが文脈を共有する「Projects」は複数人での利用向けに作り直し、作ったものをホスト型アプリとして公開しURLで共有できる「Apps」もある。いずれもCursorで11月までに出ていた機能を引き継いだもので、まったくの新機能ではない。",
+          "TUIには、Anthropic、Googleやオープンモデルの利用、数百のエージェントを並行で動かすワークフロー、セッションをまたぐ記憶、スマホからの遠隔操作などが加わった。既存の利用者向けには、12月7日からSlack、GitHub、Linear、Jiraなどでの呼び出しを「@Cursor」から「@Build」に置き換えるよう案内している。コマンドラインやAPIから「agent」を呼ぶ自動化は書き換えずに動く。料金やプラン、アカウントの変更は発表に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜名前が変わる日に止まる自動化を先に探す",
+        "paragraphs": [
+          "これは本誌の解釈だが、利用者にとって当面いちばん影響が大きいのは、新機能よりも12月7日の「@Cursor」から「@Build」への切り替えだ。SlackやGitHubでの呼び出しを業務の流れに組み込んでいる場合、気づかないまま止まるおそれがある。",
+          "また、料金やアカウントの扱いはまだ示されていない。社内の利用案内や手順書の名前を直すだけでなく、契約や請求の変更がないかを公式の案内で確認してから、新しいAgents Windowを少人数で試すのが無理のない順番だろう。"
+        ]
+      }
+    ],
+    "actions": [
+      "Slack・GitHub・Linear・Jiraで「@Cursor」を使った呼び出しや手順書を洗い出し、12月7日までに「@Build」に直す",
+      "社内マニュアルのCursor表記を更新し、料金・契約の変更有無を公式情報で確認する",
+      "新しいAgents Windowはオープンベータのため、少人数のチームで試してから広げる"
+    ],
+    "service": "luna",
+    "pull": "新機能より先に、12月7日の「@Build」切り替えを。",
+    "editorial_diagram": {
+      "kicker": "SpaceXSIの発表 / CursorからGrok Buildへ",
+      "title": "名称統一で何が変わるか",
+      "lead": "発表文から、名前・画面・移行の要点を整理した。",
+      "examples": [
+        [
+          "デスクトップアプリ",
+          "CursorはGrok Buildのデスクトップアプリに。IDEやセッション、他社モデルはそのまま使える。"
+        ],
+        [
+          "Agents Window",
+          "作り直して応答性3倍。オープンベータで、今後数週間で広く展開。"
+        ],
+        [
+          "12月7日から",
+          "Slack・GitHub・Linear・Jiraでの呼び出しは「@Cursor」から「@Build」へ。"
+        ]
+      ],
+      "note": "SpaceXSIの発表（2026年11月30日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+      "wide": "/assets/illustrations/2026-12-02-story-4-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-4-diagram-mobile.webp",
+      "alt": "デスクトップアプリ：CursorはGrok Buildのデスクトップアプリに。IDEやセッション、他社モデルはそのまま使える。、Agents Window：作り直して応答性3倍。オープンベータで、今後数週間で広く展開。、12月7日から：Slack・GitHub・Linear・Jiraでの呼び出しは「@Cursor」から「@Build」へ。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-4-cast.webp",
+    "hero_image_alt": "ツール統合を示す画面に驚くラッコと首をかしげる猫の隣で、アザラシが読書を装い横目で様子をうかがう。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-4.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "Google DeepMind、Antigravityに論文のデータ抽出と引用確認のエージェント機能を追加　「Dataset Curator」と「Citation Checker」を公開",
+    "category": "ツール更新",
+    "source": "Google DeepMind（公式ブログ）",
+    "published_at": "2026-12-01",
+    "lede": "Google DeepMindは12月1日、エージェント型の開発環境「Google Antigravity」向けの「Scientific Literature」プラグインとして、論文からデータを集めて表にする「Dataset Curator」と、参考文献や引用の正しさを確かめる「Citation Checker」を公開した。オープンアクセスの論文本文を取ってくる「Paper Finder」スキルもあわせて提供する。",
+    "links": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    ],
+    "keypoints": [
+      "Dataset Curatorは、PDFや図、補足資料から数値や記述を抜き出してまとめ、各データに出典をひも付ける",
+      "Citation Checkerは、参考文献が実在するかをCrossRefやOpenAlexなどで照合し、引用先が本文の主張を支えているかも確かめる",
+      "1,036本の論文による12の評価で、Gemini 4 CarbonはF1値0.65（1本あたり約1.05ドル）、Gemini 4 Neonは0.63（約0.38ドル）だった",
+      "参考文献の実在確認は適合率90.2％、再現率70.1％。確かめられない主張は「Inconclusive」として人の確認に回す",
+      "Antigravityの「Customizations Marketplace」からプラグインを入れて使う。料金体系の詳細は発表に記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "論文からのデータ集めと引用の確認",
+        "paragraphs": [
+          "Google DeepMindの発表によると、新しい機能はAntigravityの科学向けプラグイン「Scientific Literature」の一部として提供される。Dataset Curatorは、複数の論文のPDFや図、補足資料から数値と記述の両方のデータを抜き出してまとめ、1件ごとに出典へたどれるようにする。Citation Checkerは、参考文献の書誌情報をCrossRef、OpenAlex、Web検索で照合し、本文で引用している論文が実際にその主張を支えているかも確かめる。Paper Finderは、識別子をもとにオープンアクセスの論文のPDFやXML、図、補足資料を取得するスキルで、有料やログインが必要な論文には入らず、その旨を利用者に知らせる。",
+          "評価では、Dataset Curatorを12の手作業で整えたベンチマーク（論文1,036本）で試し、Gemini 4 CarbonがF1値0.65で1本あたり約1.05ドル、Gemini 4 Neonが0.63で約0.38ドルだった。この費用にはAntigravityやClaude Code、OpenAI Codexといった実行環境側の料金は含まない。"
+        ]
+      },
+      {
+        "heading": "引用確認の精度と限界",
+        "paragraphs": [
+          "Citation Checkerは17本の論文、969件の参考文献（うち問題のあるもの74件）で評価した。参考文献の実在確認（Gemini 4 Argon）は適合率90.2％、再現率70.1％で、引用された主張の検証（Gemini 4 Carbon）は適合率95.1％、再現率76.2％、正解率86.0％だった。再現率が7割台のため、見逃しは残る。確かめきれない主張は「Inconclusive」と表示し、人が判断する前提だとしている。発表は、微妙な主張の検証は分野の専門的な判断を要する作業で、ツールは人の判断を置き換えるものではないと説明した。",
+          "使うにはAntigravityアプリを入れ、Customizations MarketplaceのScience ShelfからScientific Literatureプラグインを導入する。企業ユーザーはGoogle Cloudの認証情報でDataset CuratorとCitation Checkerを使える。発表にはSainsbury Laboratory、Duke University、University of Oxfordなどの研究者の声も載っている。個別の料金は発表に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「AIが書いた引用」を確かめる道具が出てきた",
+        "paragraphs": [
+          "これは本誌の解釈だが、AIで資料を作る場面が増えるほど、引用や数字の出典が本物かを確かめる手間が重くなる。今回の機能は論文向けだが、「出典を付けて抜き出す」「引用が主張を支えているかを見る」という考え方は、社内の調査資料や提案書にもそのまま当てはまる。",
+          "一方で、見逃しが2〜3割残るという数字は、AIのチェックだけで品質を保証できないことも示している。AIには候補の洗い出しを任せ、最終確認は人が担うという役割分担を、ツールを入れる前に決めておくことが大事だ。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内の調査レポートや提案書で、出典や引用の確認にかかっている時間を見積もる",
+      "AIが付けた出典を、誰がどの基準で確認するかを決めておく",
+      "論文を扱う部署では、Antigravityのプラグインを小さな文献セットで試し、見逃しの傾向を確かめる"
+    ],
+    "service": "fde",
+    "pull": "AIは出典の候補を挙げる。正しいかどうかの最終確認は人。",
+    "editorial_diagram": {
+      "kicker": "Google DeepMindの発表 / Antigravityの科学向けプラグイン",
+      "title": "Scientific Literatureプラグインの3つの機能",
+      "lead": "発表文から、各機能の役割と評価結果を整理した。",
+      "examples": [
+        [
+          "Dataset Curator",
+          "論文のPDF・図・補足資料からデータを抜き出し出典を付ける。1,036本の評価でF1値0.65（Gemini 4 Carbon）。"
+        ],
+        [
+          "Citation Checker",
+          "参考文献の実在と引用の妥当性を確かめる。実在確認は適合率90.2％、再現率70.1％。"
+        ],
+        [
+          "Paper Finder",
+          "オープンアクセスの論文本文や図を取得する。有料・ログインが必要な論文には入らない。"
+        ]
+      ],
+      "note": "Google DeepMindの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "wide": "/assets/illustrations/2026-12-02-story-5-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-5-diagram-mobile.webp",
+      "alt": "Dataset Curator：論文のPDF・図・補足資料からデータを抜き出し出典を付ける。1,036本の評価でF1値0.65（Gemini 4 Carbon）。、Citation Checker：参考文献の実在と引用の妥当性を確かめる。実在確認は適合率90.2％、再現率70.1％。、Paper Finder：オープンアクセスの論文本文や図を取得する。有料・ログインが必要な論文には入らない。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-5-cast.webp",
+    "hero_image_alt": "論文の図表と引用確認を示す机で、驚くラッコに猫が問いかけ、読書中のアザラシが横目で聞いている。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-5.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "AWS、AIで脆弱性の発見から修正まで担う「AWS Continuum」を拡張　社内外のAIエージェントを洗い出す機能や、エージェント向けWAFルールも",
+    "category": "セキュリティ",
+    "source": "AWS（AWS News Blog）",
+    "published_at": "2026-12-01",
+    "lede": "AWSは12月1日、AIでセキュリティ作業を自動で進めるサービス「AWS Continuum」の対象を広げると発表した。悪意あるパッケージの混入を防ぐ機能や、AWS・Azure・Google Cloudで動くAIエージェントを見つけ出す機能を加え、エージェントを守るWAFのルールや、監査用の証拠を集める「AWS Assurance」も一般提供した。",
+    "links": [
+      "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+    ],
+    "keypoints": [
+      "設計書やソースコードからリスクを洗い出す脅威モデリングと、OpenAIのDaybreak（Codex）との連携が一般提供に",
+      "ビルド環境で悪意あるパッケージを止める「Continuum for software supply chain」はプレビュー",
+      "AWS・Azure・Google Cloud上のAIエージェントを、センサー不要・読み取り専用で見つける「Continuum for agents」は限定プレビュー",
+      "WAFに、プロンプトインジェクションなどを検知するAIエンドポイント向けのマネージドルールを追加",
+      "監査証拠を集める「AWS Assurance」は一般提供。600種超のリソースと15以上の規制枠組みに対応"
+    ],
+    "body": [
+      {
+        "heading": "開発から運用まで、Continuumの担当範囲を広げる",
+        "paragraphs": [
+          "AWSのブログ記事によると、AWS Continuumは今年始めたサービスで、複数の高性能モデルを使ってセキュリティ上のリスクを発見・優先順位付け・検証・修正する。モデルが作った修正案は「検証すべき仮説」として扱い、隔離した環境で実際に攻撃を試して穴がふさがったかを確かめてから、プルリクエストとして渡すという。IBMやInforなどがすでに使っている。",
+          "今回、設計書やソースコードを読んで設計段階でリスクを見つける脅威モデリングと、Continuumの指摘をOpenAIのDaybreak経由でCodexに渡して修正するしくみが一般提供になった。CI/CDなどで悪意あるパッケージの導入を止める「Continuum for software supply chain」はプレビュー、Amazon GuardDutyの警告を調べ、事前に許可した範囲でEC2インスタンスの隔離などを行う「Continuum for threats」は限定プレビューで始める。"
+        ]
+      },
+      {
+        "heading": "自社のAIエージェントを見つけて守る",
+        "paragraphs": [
+          "「Continuum for agents」（限定プレビュー）は、AWS、Microsoft Azure、Google Cloudで動くAIエージェントを、登録されていないものも含めて見つけ出し、使っているモデル、フレームワーク、ツール、権限を記録する。読み取り専用でセンサーの導入は不要だ。AWS WAFも、組織内のLLMやMCP、A2A（エージェント間通信）の窓口を、公開されたまま把握されていないものも含めて見つけられるようになった。",
+          "新しい「AWS WAF AI Security」マネージドルールは、不正な形式のMCP・A2Aのメッセージを止め、Amazon Bedrock Guardrailsでプロンプトインジェクションや脱獄の試み、応答に含まれる機密情報を検知する。監査対応では、600種類を超えるAWSリソースを見つけて証拠を集め続け、15以上の規制の枠組みや自社基準に対応付ける「AWS Assurance」を一般提供した。料金と提供リージョンは記事に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜まず「社内でどのAIエージェントが動いているか」から",
+        "paragraphs": [
+          "これは本誌の解釈だが、今回目を引くのは、社内で誰が作ったかも分からないAIエージェントやMCPの窓口を探す機能が、大手クラウドの標準メニューに入り始めた点だ。部署ごとにエージェントを試す企業が増え、把握できていない入口が増えていることの裏返しでもある。",
+          "限定プレビューの機能が多く、すぐに全社で使えるとは限らない。それでも、自社で動いているエージェントとその権限・接続先を一覧にする作業は、どのツールを選ぶにしても先にやっておける。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内で動いているAIエージェントとMCPの接続先、持たせている権限を一覧にする",
+      "AIが出した修正案を本番に入れる前の検証手順（誰が・何で確かめるか）を決める",
+      "限定プレビューの機能は、対象条件と料金を公式情報で確認してから申し込む"
+    ],
+    "service": "fde",
+    "pull": "守る前に、まず社内のエージェントを数える。",
+    "editorial_diagram": {
+      "kicker": "AWSの発表 / セキュリティ",
+      "title": "AWSがre:Inventで広げたAIセキュリティ",
+      "lead": "AWSのブログ記事から、AIに関わる主な発表を提供状況とともに整理した。",
+      "examples": [
+        [
+          "Continuumの拡張",
+          "脅威モデリングとCodex連携は一般提供。サプライチェーン対策はプレビュー、脅威対応は限定プレビュー。"
+        ],
+        [
+          "エージェントの発見と防御",
+          "Continuum for agentsで3つのクラウドのエージェントを発見。WAFにAI向けマネージドルール。"
+        ],
+        [
+          "AWS Assurance",
+          "一般提供。600種超のリソースから証拠を集め、15以上の規制枠組みに対応付ける。"
+        ]
+      ],
+      "note": "AWSの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "wide": "/assets/illustrations/2026-12-02-story-6-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-6-diagram-mobile.webp",
+      "alt": "Continuumの拡張：脅威モデリングとCodex連携は一般提供。サプライチェーン対策はプレビュー、脅威対応は限定プレビュー。、エージェントの発見と防御：Continuum for agentsで3つのクラウドのエージェントを発見。WAFにAI向けマネージドルール。、AWS Assurance：一般提供。600種超のリソースから証拠を集め、15以上の規制枠組みに対応付ける。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-6-cast.webp",
+    "hero_image_alt": "AIの守りを示す画面に驚くラッコと、首をかしげて指す猫、読書を装い横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-6.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "SHIFT、AIが警告を一次分析する次世代SOCサービス「SOC-AQ」を開始　影響範囲の把握や対応依頼まで支援を広げる",
+    "category": "セキュリティ",
+    "source": "SHIFT（ニュースリリース）",
+    "published_at": "2026-12-01",
+    "lede": "SHIFTは12月1日、AIとセキュリティの専門家が協力して企業のセキュリティ運用を支える次世代SOCサービス「SOC-AQ」の提供を始めたと発表した。AIが警告（アラート）を一次分析して対応の要否を見分け、監視・分析・通知にとどまらず、影響範囲の把握や対応の支援までを担うとしている。",
+    "links": [
+      "https://www.shiftinc.jp/news/20261201_soc-aq/",
+      "https://service.shiftinc.jp/service/soc/",
+      "https://ai.watch.impress.co.jp/docs/news/2161004.html"
+    ],
+    "keypoints": [
+      "検知ルールごとに決めた分析基準や対応手順をもとに、「トリアージAI」がアラートを一次分析する",
+      "対応不要なアラートをAIが見分け、専門家は重大な脅威や高度な判断が必要な案件に集中する",
+      "顧客ごとの運用ルールをAIが理解し、通知先の選定や対応依頼を支援する",
+      "重大な脆弱性の公表時は、脆弱性情報と資産情報を照合して影響を受けうるシステムを特定する",
+      "料金や対象企業の規模は発表に記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "監視・通知から「運用支援」へ",
+        "paragraphs": [
+          "SHIFTの発表によると、SOC-AQはAIエージェントとセキュリティの専門家が協働する次世代のSOC（セキュリティ監視センター）サービスだ。同社は2021年からセキュリティの監視・分析に特化したSOCを提供してきたが、検知・分析・通知だけでは解決しない運用の課題が寄せられていたという。背景として、生成AIの進化でサイバー攻撃が高度化・高速化していることや、クラウドやSaaS、API連携の広がりでIT環境が複雑になっていることを挙げた。",
+          "SOC-AQでは、検知ルールごとに定めた分析基準や対応手順をもとに「トリアージAI」がアラートを一次分析し、大量のアラートから対応不要なものを見分ける。専門家はAIが整理したうえで、重大な脅威や高度な判断が必要な案件に集中する。"
+        ]
+      },
+      {
+        "heading": "企業ごとのルールと資産情報を使う",
+        "paragraphs": [
+          "組織体制や承認の流れ、システム構成は企業ごとに違うため、AIが顧客ごとの運用ルールを理解し、通知先の選び方や対応依頼を支援する。複数の企業で共有するSOCの効率を保ちながら、個社に合わせた運用を目指すとしている。重大な脆弱性が公表されたときは、脆弱性情報と資産情報を照合して影響を受けうるシステムを特定し、担当者への通知や対応依頼を支えることで初動を速める。",
+          "SOC-AQは同社のセキュリティブランド「SECURE AQ」のサービスの一つで、12月3日にはNCA Annual Conference 2026で解説セッションに登壇する予定だ。料金、提供形態の詳細、対象とする業種や規模は発表に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「誰に知らせ、誰が動くか」が整っているか",
+        "paragraphs": [
+          "これは本誌の解釈だが、今回の発表は、警告を出すまでではなく「その後の連絡と対応」までをサービスの範囲に入れた点に意味がある。AIが通知先を選ぶには、企業側の連絡先や承認の流れ、システムの台帳がそろっていることが前提になる。",
+          "そのため、同種のサービスを検討する企業は、先に自社の資産情報と連絡体制が最新かを確かめておくとよい。そこが古いままでは、AIの判断も外部の専門家の支援も十分に生きない。"
+        ]
+      }
+    ],
+    "actions": [
+      "アラートを受けてから対処するまでの担当者と手順を書き出す",
+      "管理しているシステムの一覧と、障害時の連絡先を最新にする",
+      "重大な脆弱性が公表された場面を想定し、影響確認と対応依頼の流れを試す"
+    ],
+    "service": "fde",
+    "pull": "AIが通知先を選ぶには、自社の台帳と連絡体制が前提になる。",
+    "editorial_diagram": {
+      "kicker": "SHIFTの発表 / SOC-AQ",
+      "title": "SOC-AQでAIと専門家が担う範囲",
+      "lead": "発表文から、アラート対応の流れに沿って役割を整理した。",
+      "examples": [
+        [
+          "一次分析（AI）",
+          "検知ルールごとの分析基準と手順をもとに、トリアージAIがアラートを分析し対応不要なものを見分ける。"
+        ],
+        [
+          "判断（専門家）",
+          "AIが整理したうえで、重大な脅威や高度な判断が必要な案件に集中する。"
+        ],
+        [
+          "通知・対応依頼（AI支援）",
+          "顧客ごとの運用ルールで通知先を選ぶ。脆弱性公表時は資産情報と照合して影響を受けうるシステムを特定する。"
+        ]
+      ],
+      "note": "SHIFTの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.shiftinc.jp/news/20261201_soc-aq/",
+      "wide": "/assets/illustrations/2026-12-02-story-7-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-7-diagram-mobile.webp",
+      "alt": "一次分析（AI）：検知ルールごとの分析基準と手順をもとに、トリアージAIがアラートを分析し対応不要なものを見分ける。、判断（専門家）：AIが整理したうえで、重大な脅威や高度な判断が必要な案件に集中する。、通知・対応依頼（AI支援）：顧客ごとの運用ルールで通知先を選ぶ。脆弱性公表時は資産情報と照合して影響を受けうるシステムを特定する。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-7-cast.webp",
+    "hero_image_alt": "警告を仕分ける画面に驚くラッコと、指をさして尋ねる猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-7.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "AWS、AIエージェントにできることを規則で縛る「AWS Greenlight」をプレビュー提供　エージェントごとのIAMや、モデルを自動で選ぶBedrockのルーティングも",
+    "category": "ツール更新",
+    "source": "AWS（AWS News Blog）",
+    "published_at": "2026-12-01",
+    "lede": "AWSは12月1日、社内の方針や手順をAIエージェントが守るべき規則に変え、エージェントの外側からその規則を強制する「AWS Greenlight」をプレビュー提供すると発表した。エージェント1つずつに身元を持たせる「IAM for agents」や、依頼ごとに使うモデルを選ぶAmazon Bedrockの新機能もあわせて示した。",
+    "links": [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    ],
+    "keypoints": [
+      "AWS Greenlight（プレビュー）は社内規程を決定的な規則に変換し、規則の抜けや矛盾を自動推論で見つける",
+      "規則は顧客が承認した後、エージェントの外側で強制される。エージェントが判断を誤っても行動を止められる",
+      "新しい「IAM for agents」でエージェントごとに身元を持たせ、権限と実行履歴を確認できる",
+      "Bedrockの「スマートルーティング」がAnthropicやOpenAIのモデル群から依頼ごとにモデルを選ぶ。本番前に影響だけを試すモードもある",
+      "利用者・グループごとに予算を割り当てる「Amazon Bedrock Gateway」は限定プレビュー"
+    ],
+    "body": [
+      {
+        "heading": "エージェントの「権限」を規則で決める",
+        "paragraphs": [
+          "AWSのブログ記事（AWSの最高AI・技術責任者マット・ウッド氏）によると、AWS Greenlightは自動推論（数学的な論理で確かめる技術）を使うサービスで、顧客の方針や手順を、エージェントに何を許すかの決定的な規則に変える。規則の抜けや矛盾、組み合わせると想定外の操作ができてしまう権限も見つけ出す。",
+          "顧客が規則を承認すると、Greenlightはエージェントの外側でそれを強制し、エージェントが誤った判断をしても行動を規則と照らし合わせる。例として、顧客対応のエージェントに返金を許しつつ、必要な確認と承認済みの上限を守らせる使い方を挙げた。エージェントの行動記録を渡すと、更新した規則案も出す。あわせて発表した「IAM for agents」は、既存のIAMのしくみの上でエージェントごとに身元を与え、アクセス範囲や実行した操作を確認できるようにする。"
+        ]
+      },
+      {
+        "heading": "モデルの使い分けと費用の管理",
+        "paragraphs": [
+          "Amazon Bedrockの新しいスマートルーティングは、対応するAnthropicやOpenAIのモデル群の中から、依頼の難しさとモデルの得意分野に応じて依頼ごとにモデルを選ぶ。本番の通信に対して「どう振り分けるか」だけを試すシャドーモードで確かめてから切り替えられる。限定プレビューの「Amazon Bedrock Gateway」では、AWS IAMやOktaなどの認証基盤とつないで、利用者・グループごとにモデルへのアクセスと予算を設定でき、モデル別・提供元別などの支出も見える。",
+          "このほか、新しいエージェントの版を自社のデータで試験して出荷前に合否を出すAmazon CloudWatch Omniの「エージェント実験」なども紹介した。IAM for agentsとスマートルーティングの提供状況（一般提供かプレビューか）、Greenlightの料金とリージョンは記事に記載がない（未確認）。同じ記事で発表した推論モデル「Amazon Ergo」は別記事で扱う。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「どこまで任せるか」を人の仕事と同じ形で決める",
+        "paragraphs": [
+          "これは本誌の解釈だが、AWSはエージェントを、新人社員に少しずつ決裁権を渡すのと同じ発想で扱おうとしている。「いくらまでの返金なら任せる」といった線引きを、エージェントの判断ではなく外側の規則で守らせる考え方は、業務にAIを入れるときの不安に直接応えるものだ。",
+          "ただしGreenlightはプレビューで、規則の元になる社内規程が曖昧なままでは効果も出にくい。ツールを試す前に、エージェントに任せたい業務ごとに「どこまで自分で決めてよく、どこから人の承認が要るか」を文章にしておきたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "AIエージェントに任せたい業務ごとに、任せる範囲と人の承認が要る条件（金額・対象など）を書き出す",
+      "エージェントに持たせている権限を洗い出し、人間の担当者と同じ基準で見直す",
+      "Greenlight・Bedrock Gatewayのプレビュー条件と料金を公式情報で確認する"
+    ],
+    "service": "fde",
+    "pull": "エージェントの裁量は、外側の規則で線を引く。",
+    "editorial_diagram": {
+      "kicker": "AWSの発表 / エージェントの統制",
+      "title": "エージェントを縛る・見分ける・使い分ける",
+      "lead": "AWSのブログ記事から、エージェントの管理に関わる主な発表を整理した。",
+      "examples": [
+        [
+          "AWS Greenlight",
+          "プレビュー。社内規程を規則に変え、エージェントの外側で強制する。"
+        ],
+        [
+          "IAM for agents",
+          "エージェントごとに身元を与え、権限と実行した操作を確認できる。"
+        ],
+        [
+          "Bedrockのルーティングと予算",
+          "依頼ごとにモデルを選ぶスマートルーティング。Bedrock Gatewayは限定プレビューで予算を設定。"
+        ]
+      ],
+      "note": "AWSの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "wide": "/assets/illustrations/2026-12-02-story-8-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-8-diagram-mobile.webp",
+      "alt": "AWS Greenlight：プレビュー。社内規程を規則に変え、エージェントの外側で強制する。、IAM for agents：エージェントごとに身元を与え、権限と実行した操作を確認できる。、Bedrockのルーティングと予算：依頼ごとにモデルを選ぶスマートルーティング。Bedrock Gatewayは限定プレビューで予算を設定。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-8-cast.webp",
+    "hero_image_alt": "AIの行動を制限する図に驚くラッコと、前足を上げて尋ねる茶トラ猫、読書を装い横目で見るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-8.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "IBM、文書の画像を構造化データに変える小型モデル「Granite Docling V2」を公開　2Bと500Mの2種類、Apache 2.0",
+    "category": "新モデル発表",
+    "source": "IBM Granite（Hugging Faceブログ）",
+    "published_at": "2026-11-30",
+    "lede": "IBMのDoclingチームは11月30日、文書のページ画像を1回の処理で構造化された文書に変換する小型の視覚言語モデル「Granite Docling V2」を公開した。精度重視の2Bと、より速い500Mの2種類で、Apache 2.0ライセンスでHugging Faceから入手できる。",
+    "links": [
+      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    ],
+    "keypoints": [
+      "文書ページの画像を、表・数式・本文などの種類、ページ上の位置、読む順番を保ったまま構造化する",
+      "2Bは同チームで最も精度が高いモデル、500Mはほぼ同等の精度でより速く、H100 1枚で毎秒18.49ページを処理する",
+      "出力はオープンな文書形式「DocLang」で、DoclingでMarkdown、HTML、JSONに変換できる",
+      "表だけ、数式だけといった必要な部分だけを取り出す指定もできる",
+      "Apache 2.0で、Transformers、vLLM、MLX-VLM、Doclingで動く。対応言語と具体的な精度スコアは本文に記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "ページ画像を1回で構造化",
+        "paragraphs": [
+          "IBMのブログによると、Granite Docling V2はSmolDoclingとGranite Docling 258Mの後継にあたる小型の視覚言語モデルだ。文書のページを1回の処理で構造化された文書に変換し、細かい文字が詰まったページや複雑な表、数式も扱う。対象として論文、財務報告書、申込書などの書式、新聞、スライドを挙げている。各要素の種類、ページ上の位置、読む順番を保ち、表・数式・本文など必要な部分だけを指定して取り出すこともできる。",
+          "出力はオープンな文書形式「DocLang」で、Doclingを使えばMarkdown、HTML、JSONに変換できる。"
+        ]
+      },
+      {
+        "heading": "2つのサイズと提供方法",
+        "paragraphs": [
+          "精度を重視した2Bは、10のベンチマークで最も高い精度と最良のページレイアウトを示したとしているが、本文に具体的なスコアは書かれていない（未確認）。500Mはほぼ同等の精度でより速く、H100 1枚で毎秒18.49ページを処理するという。500Mは、詳しく見る必要があるページだけを拡大して調べる仕組みを持つ。なお、Hugging Faceのモデル一覧では2Bが3B、500Mが0.6Bと表示されており、名称と表示上のパラメータ数は一致していない。",
+          "ライセンスはApache 2.0で、Transformers、vLLM、Apple シリコン向けのMLX-VLM、Doclingで動かせる。同じ精度でより速い「Flash」版は、IBM watsonx向けのDoclingなどで提供する。試用ページ（Playground）やベンチマークの比較ページ、技術報告も公開した。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜社内文書をAIに渡す「前処理」が手元で回せる",
+        "paragraphs": [
+          "これは本誌の解釈だが、社内の資料をAIで検索・要約しようとすると、最初につまずくのはPDFやスキャン画像の表や数式が崩れることだ。小さなモデルで、商用利用しやすいライセンスのまま構造を保って取り出せるなら、外部に文書を出さずに手元で前処理を回す選択肢が増える。",
+          "ただし、精度の具体的な数字は今回の本文からは読み取れず、日本語の文書での精度も書かれていない。導入を考えるなら、自社の代表的な帳票や報告書で試し、表の崩れ方を確かめてから判断したい。"
+        ]
+      }
+    ],
+    "actions": [
+      "AIで扱いたい社内文書のうち、表や数式が多く変換で崩れやすいものを選ぶ",
+      "Playgroundや手元の環境で500Mを試し、日本語文書での表の再現度を確かめる",
+      "外部サービスに出せない文書を、手元で変換する運用が組めるか検討する"
+    ],
+    "service": "fde",
+    "pull": "AI活用の最初の壁は、PDFの表が崩れること。",
+    "editorial_diagram": {
+      "kicker": "IBMの発表 / Granite Docling V2",
+      "title": "Granite Docling V2の2つのモデルと出力",
+      "lead": "ブログ記事から、各モデルの特徴と出力形式を整理した。",
+      "examples": [
+        [
+          "2Bモデル",
+          "同チームで最も精度が高いモデル。10のベンチマークで最高精度としているが、具体的なスコアは本文にない。"
+        ],
+        [
+          "500Mモデル",
+          "ほぼ同等の精度でより速い。H100 1枚で毎秒18.49ページを処理する。"
+        ],
+        [
+          "出力形式",
+          "オープン形式DocLangで出力し、DoclingでMarkdown・HTML・JSONに変換できる。Apache 2.0。"
+        ]
+      ],
+      "note": "IBMのブログ（2026年11月30日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "wide": "/assets/illustrations/2026-12-02-story-9-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-9-diagram-mobile.webp",
+      "alt": "2Bモデル：同チームで最も精度が高いモデル。10のベンチマークで最高精度としているが、具体的なスコアは本文にない。、500Mモデル：ほぼ同等の精度でより速い。H100 1枚で毎秒18.49ページを処理する。、出力形式：オープン形式DocLangで出力し、DoclingでMarkdown・HTML・JSONに変換できる。Apache 2.0。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-9-cast.webp",
+    "hero_image_alt": "文書が構造化される画面に驚くラッコと、指を差して尋ねる茶トラ猫、読書しながら横目で様子を見るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-9.png"
+  },
+  {
+    "updated_at": "2026-12-02",
+    "verified_at": "2026-12-02",
+    "article_kind": "news",
+    "title": "リクルート、好みの画像を選ぶと住まいのプランをAIで作る無料アプリ「おうちメーカー by SUUMO」を提供開始　外観・内観・間取りを生成、iOS向け",
+    "category": "ツール更新",
+    "source": "リクルート（プレスリリース）",
+    "published_at": "2026-11-30",
+    "lede": "リクルートは11月30日、注文住宅を検討する人向けに、好みの外観や内観の写真を選ぶだけで生成AIが住まいのプランを作る無料アプリ「おうちメーカー by SUUMO」の提供を始めた。外観・内観・間取りのイメージを作り、変えたい点を言葉で伝えて描き直せる。iOS向けで、画像生成にはGoogle Cloudの「Gemini 3.1 Flash Image（Nano Banana 2）」を使う。",
+    "links": [
+      "https://www.recruit.co.jp/newsroom/pressrelease/2026/1130_149565.html",
+      "https://www.itmedia.co.jp/news/article/2612/01/2000003587/"
+    ],
+    "keypoints": [
+      "好みの外観・内観の写真を選ぶと、生成AIが外観・内観・間取りのイメージを作る",
+      "「キッチンを明るい雰囲気にしたい」など、変えたい点を言葉で伝えると描き直す",
+      "SUUMOが蓄積してきた住まいの知見や間取りデータをAIモデルと組み合わせている",
+      "iOS向けに無料で提供。生成したイメージの実現は保証されないと注意書きがある",
+      "報道では約3分で1軒分を生成するとされるが、プレスリリースに所要時間の記載はない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "画像を選び、言葉で直す",
+        "paragraphs": [
+          "リクルートの発表によると、「おうちメーカー by SUUMO」は注文住宅の家づくりを検討している人向けのアプリだ。好みの外観や内観の写真から気になるものを選ぶと、生成AIがその好みに合った住まいのプランを作り、外観・内観・間取りのイメージを立体的に示す。専門知識は要らないとしている。変えたい箇所は言葉で伝えればAIが描き直し、画像の組み合わせを変えて一から作り直すこともできる。作ったイメージは何度でも編集でき、家族と共有して話し合うきっかけにも使える。",
+          "画像生成にはGoogle Cloudの「Gemini 3.1 Flash Image（Nano Banana 2）」を採用し、SUUMOが住まい探しや家づくりの支援で蓄積してきた知見や間取りデータを組み合わせて、実際の家づくりを踏まえたプランを作れるようにしたという。iOS向けに無料で提供する。報道では約3分で1軒分の全体像を生成するとされているが、プレスリリースには所要時間の記載がない（未確認）。"
+        ]
+      },
+      {
+        "heading": "開発の背景と注意点",
+        "paragraphs": [
+          "同社の調査では、注文住宅を2社以上から提案を受けて契約した人の8割超が、最初のラフプランを検討する段階で、理想の家のイメージを言葉や写真で施工会社に伝えるのが難しかったと答えた（有効回答941人、2026年4月実施）。スーモカウンターの一部店舗での先行体験では、知らなかった住まいの選択肢に出会えた、家族で会話が弾んだといった声があったという。",
+          "生成される画像や間取りはあくまでAIによるイメージで、実際の建築には敷地条件、法令、構造、予算などに応じた専門的な検討と設計が必要なため、実現は保証されないと明記している。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜完成図ではなく「希望を言葉にする」道具",
+        "paragraphs": [
+          "これは本誌の解釈だが、このアプリの価値は設計図を作ることより、顧客自身がまだ言葉にできていない好みを画像で引き出す点にある。8割超が「イメージを伝えるのが難しかった」という調査結果は、住宅に限らず、相談型の商売に共通する悩みだ。",
+          "住宅会社や工務店の側から見ると、顧客がこうした画像を持って相談に来る場面が増えると考えられる。画像を「完成形」と受け取らず、何が好きで、家族のどこで意見が分かれているかを聞き出す材料として扱い、費用や法令の条件はその後の打ち合わせで丁寧に詰める進め方が向いている。"
+        ]
+      }
+    ],
+    "actions": [
+      "住宅相談の担当者が実際にアプリを使い、生成されるイメージの傾向をつかむ",
+      "顧客が生成画像を持ってきたときに聞く質問（好きな点・家族で意見が違う点）を用意する",
+      "生成イメージと実際の設計条件・費用の違いを説明する手順を決めておく"
+    ],
+    "service": "luna",
+    "pull": "生成画像は完成図ではなく、希望を言葉にするきっかけ。",
+    "editorial_diagram": {
+      "kicker": "リクルートの発表 / おうちメーカー by SUUMO",
+      "title": "おうちメーカーでプランを作る流れ",
+      "lead": "プレスリリースから、アプリの使い方を3段階で整理した。",
+      "examples": [
+        [
+          "画像を選ぶ",
+          "好みの外観・内観の写真を選ぶと、生成AIが外観・内観・間取りのイメージを作る。"
+        ],
+        [
+          "言葉で直す",
+          "「キッチンを明るい雰囲気にしたい」など変えたい点を伝えると、AIが描き直す。"
+        ],
+        [
+          "家族で話し合う",
+          "イメージは何度でも編集・共有できる。実際の建築の実現は保証されない。"
+        ]
+      ],
+      "note": "リクルートの発表（2026年11月30日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.recruit.co.jp/newsroom/pressrelease/2026/1130_149565.html",
+      "wide": "/assets/illustrations/2026-12-02-story-10-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-02-story-10-diagram-mobile.webp",
+      "alt": "画像を選ぶ：好みの外観・内観の写真を選ぶと、生成AIが外観・内観・間取りのイメージを作る。、言葉で直す：「キッチンを明るい雰囲気にしたい」など変えたい点を伝えると、AIが描き直す。、家族で話し合う：イメージは何度でも編集・共有できる。実際の建築の実現は保証されない。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-02-story-10-cast.webp",
+    "hero_image_alt": "住まいの外観や間取りを映すタブレットに驚くラッコと指さす猫、本を読みながら横目で見守るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-02-story-10.png"
+  }
+]
