@@ -7,6 +7,60 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Google、リアルタイム音声AI「Gemini 4 Live」と同時通訳の「Gemini 4 Live Translate」を発表　70超の言語に対応、最初の応答は0.39秒に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-1/</guid>
+    <description>Googleは12月2日、リアルタイムで会話する音声モデル「Gemini 4 Live」と、話し言葉をそのまま別の言語の音声に訳す「Gemini 4 Live Translate」を発表した。翻訳は70を超える言語に対応し、Geminiアプリや翻訳アプリ、Google Meetなどで順次使えるようになる。</description>
+  </item>
+  <item>
+    <title>OpenAI、常時働くAIアシスタント「dots」をChatGPT Plusにも提供　Salesforceとの連携も拡大、営業の顧客情報を音声で確認</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-2/</guid>
+    <description>OpenAIは12月2日、利用者の代わりに継続的な仕事を引き受けるAIアシスタント「dots」を、ChatGPT Plusでも世界で使えるようにした。同日、Salesforceとの提携拡大も発表し、強化したSalesforceプラグイン（ベータ）で、営業チームが顧客情報を音声で確認し、続きの作業をdotsに任せられるようにした。</description>
+  </item>
+  <item>
+    <title>AWS、社内データの意味をAIエージェントに教える「AWS Context」を一般提供　AthenaはDuckDBで最大2倍速く、Auroraにはデータベースの分岐機能</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-3/</guid>
+    <description>AWSは12月2日、AIエージェントが社内のデータの意味や業務ルールを理解できるようにする「AWS Context」の一般提供を始めた。あわせて、分析サービスAmazon AthenaをDuckDBで動かすプレビューや、Aurora PostgreSQLで本番データベースの分岐を作れるプレビューも発表した。</description>
+  </item>
+  <item>
+    <title>Ai2、画面を見てWebを操作するオープンなAIエージェント「MolmoWeb 2」を公開　4Bから27Bの3サイズ、重みと学習データも配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-4/</guid>
+    <description>米国の非営利研究機関Ai2は12月2日、人と同じようにWebページの画面を見て操作するAIエージェント「MolmoWeb 2」を公開した。4Bから27Bまでの3サイズで、モデルの重み、学習データ、学習コード、評価の仕組みまでまとめて配布する。</description>
+  </item>
+  <item>
+    <title>Sakana AI、公式スマホアプリ「Sakana AIアプリ」をiOSとAndroidで公開　Web版チャットと同じ機能を無料で、日本など8地域から</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-5/</guid>
+    <description>Sakana AIは12月2日、公式のスマートフォンアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Webで提供してきた「Sakana Chat」と同じ機能をスマホで使え、ダウンロードも今の機能も無料。今後は有料プランも予定している。</description>
+  </item>
+  <item>
+    <title>Sakana AI、スタートアップ支援「Sakana Startup Program」を開始　初のパートナーはAntler、投資先に最大1,500ドル分のAPIクレジット</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-6/</guid>
+    <description>Sakana AIは12月3日、創業初期のスタートアップが同社のモデルで開発を始められる「Sakana Startup Program」を始めた。最初のパートナーは投資会社のAntlerで、その投資先企業に1社あたり最大1,500米ドル分のAPIクレジットを6か月間提供する。</description>
+  </item>
+  <item>
+    <title>メルカリ、新しいAIサービスを試せる場「mercari0」を開始　AIが商品を提案する「Q」と、トレカの相場がわかる「T」をベータ提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-7/</guid>
+    <description>メルカリは12月2日、AIを使った新しいサービスをいち早く試してもらう場「mercari0」を始めた。第1弾として、利用履歴をもとにAIが商品を提案する「Q by mercari0」と、トレーディングカードの相場を調べられる「T by mercari0」をベータ版で提供する。</description>
+  </item>
+  <item>
+    <title>三菱地所、人型ロボットによる荷役作業の初期検証を開始　AGIBOTの二足歩行型と車輪型を本社と物流施設で、2027年2月下旬まで</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-8/</guid>
+    <description>三菱地所は12月2日、人型ロボット（ヒューマノイド）で荷物の運搬や受け渡しを行う初期検証を始めたと発表した。TMIP、INSOL-HIGH、芙蓉総合リースと組み、AGIBOT製の二足歩行型と車輪型のロボットを、本社の執務室とグループの物流施設で試す。期間は2026年11月16日から2027年2月下旬までの予定。</description>
+  </item>
+  <item>
+    <title>OpenAI、企業の高性能モデルの利用が7か月で約3倍と報告　業務利用者1人あたりの週の依頼が3.5倍に、ChatGPT BusinessとEnterpriseで分析</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-03/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-9/</guid>
+    <description>OpenAIの経済調査チームは12月2日、企業の利用者が高性能な推論モデル（フロンティアモデル）に送る依頼が、7か月前の約3倍になったとする報告を公表した。ChatGPT BusinessとEnterpriseの利用を分析したもので、モデルの性能が上がった分野ほど利用も伸びる傾向があったとしている。</description>
+  </item>
+  <item>
     <title>AWS、オープンウェイトの推論モデル「Amazon Ergo」を一般提供　ソフトウェア開発とAIエージェント向け、Bedrockで出力100万トークン3ドル</title>
     <link>https://nowonair.vercel.app/articles/2026-12-02/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-1/</guid>
@@ -101,60 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-01/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-6/</guid>
     <description>Salesforceは11月30日、AWSの年次イベントre:Inventに合わせ、AWSのAI作業環境「AWS Quick」からSalesforceのデータや操作を使えるプラグインをベータ版で公開したと発表した。あわせて、AWSの監視・FinOpsのエージェントとKiroをSlackで使える連携も一般提供した。</description>
-  </item>
-  <item>
-    <title>NVIDIA、画面操作エージェント向けにNemotron 3.5 Super VLを強化学習で追加学習する手順を公開　サポート業務のテスト用アプリで成功率50%→85%</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-7/</guid>
-    <description>NVIDIAは11月30日、開発者ブログで、マルチモーダルモデル「Nemotron 3.5 Super VL」を特定アプリの画面操作に特化させる追加学習の手順を公開した。NeMo GymとNeMo RLを使って強化学習を行い、検証用の20タスクで成功率が50%から85%に上がったとしている。</description>
-  </item>
-  <item>
-    <title>Ai2、小型ハイブリッド言語モデル「Olmicro」を公開　2.7億〜27億パラメータの5サイズ、学習データやチェックポイントも公開</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-8/</guid>
-    <description>米非営利研究機関のAi2は11月30日、小型の言語モデル群「Olmicro」を公開した。275M（2.75億）から2.7B（27億）パラメータまでの5サイズで、再帰型の層と注意（アテンション）層を組み合わせたハイブリッド構造をとり、重みに加えて学習データ、学習コード、途中のチェックポイントも公開している。</description>
-  </item>
-  <item>
-    <title>Microsoft Research、AIの「忘却」は攻撃的な質問で破れると報告　忘れたはずの情報が7〜8割の確率で漏れる</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-9/</guid>
-    <description>Microsoft Researchは11月30日、学習済みのAIモデルから特定のデータを消す「機械学習の忘却（アンラーニング）」を、攻撃的な質問で試した研究を公開した。通常の評価では忘れたように見えても、質問の仕方を工夫すると72.8〜84.3%の確率で情報が漏れたという。</description>
-  </item>
-  <item>
-    <title>Sakana AI、防衛・インテリジェンス専門の子会社「Sakana Defense」を設立　伊藤錬氏が社長、情報保全体制を整え主軸事業に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-10/</guid>
-    <description>AIスタートアップのSakana AIは11月30日、防衛・インテリジェンス（情報収集・分析）領域に特化した子会社「Sakana Defense株式会社」を11月27日付で設立したと発表した。この領域で求められる開発力と情報保全体制を整え、同社の主軸事業の一つとして強化する。</description>
-  </item>
-  <item>
-    <title>OpenAI、Appleを反訴　共通の部品メーカーに圧力をかけ、元社員経由で端末開発の機密を得たと主張</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-30/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-1/</guid>
-    <description>OpenAIとハードウェア子会社のio Productsは11月27日、Appleから企業秘密の不正取得で訴えられている裁判で、Appleを相手取った反訴（カウンタークレーム）と答弁書を米カリフォルニア州北部地区連邦地裁に提出した。Appleが共通の部品メーカーに圧力をかけてOpenAIの端末づくりを妨げ、元社員を通じてOpenAIの機密も得たと主張している。</description>
-  </item>
-  <item>
-    <title>大光銀行、外部と通信しない生成AIチャットと面談記録AIを全職員に導入　Ippu Senkinが構築、従量課金なし</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-30/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-2/</guid>
-    <description>生成AI開発のIppu Senkinは11月27日、新潟県の第二地方銀行である大光銀行に、行内で動かすオンプレミス型の生成AIチャットと、面談記録・議事録を作るAIアプリを提供したと発表した。営業店を含む全職員が対象で、外部と通信しない閉域環境で動く。</description>
-  </item>
-  <item>
-    <title>DeNA、毎朝のSRE日次レポートをAmazon BedrockとLambdaでAIに任せる仕組みを公開　読み取り専用ツール3つで、費用は月20ドル弱</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-30/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-3/</guid>
-    <description>DeNAは11月27日、同社のエンジニアリングブログで、ライブ配信サービス「Pococha」関連サービスの毎朝の監視を、Amazon Bedrock上のClaudeとAWS Lambdaで自動化した事例を公開した。AIにはログやメトリクスを読み取り専用で調べさせ、結果を毎朝9時にSlackへ投稿する。判断と修正は人が行う。</description>
-  </item>
-  <item>
-    <title>AWS、AIエージェント向けの小さなグラフDB「Neptune Graph Sessions」を提供開始　使わない間は自動でゼロに縮み、次の問い合わせで数秒で再開</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-30/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-4/</guid>
-    <description>Amazon Web Services（AWS）は11月27日、グラフデータベース「Amazon Neptune」に、AIエージェント向けの新しい動作方式「Neptune Graph Sessions」を加えたと発表した。エージェントや利用者、タスクごとに専用の小さなグラフを持たせられ、使っていない間は自動で停止する。</description>
-  </item>
-  <item>
-    <title>日本品質保証機構（JQA）、AIマネジメントシステムの国際規格「ISO/IEC 42001」の認証機関として認定を取得　認定シンボル付きの登録証を発行可能に</title>
-    <link>https://nowonair.vercel.app/articles/2026-11-30/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-11-30/story-5/</guid>
-    <description>一般財団法人日本品質保証機構（JQA）は11月27日、AIマネジメントシステムの国際規格「ISO/IEC 42001」の認証機関として、情報マネジメントシステム認定センター（ISMS-AC）から認定を取得したと発表した。これにより、ISMS-ACの認定シンボルが付いた登録証を発行できるようになった。</description>
   </item>
 </channel>
 </rss>

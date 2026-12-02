@@ -1,0 +1,724 @@
+[
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "Google、リアルタイム音声AI「Gemini 4 Live」と同時通訳の「Gemini 4 Live Translate」を発表　70超の言語に対応、最初の応答は0.39秒に",
+    "category": "新モデル発表",
+    "source": "Google",
+    "published_at": "2026-12-02",
+    "lede": "Googleは12月2日、リアルタイムで会話する音声モデル「Gemini 4 Live」と、話し言葉をそのまま別の言語の音声に訳す「Gemini 4 Live Translate」を発表した。翻訳は70を超える言語に対応し、Geminiアプリや翻訳アプリ、Google Meetなどで順次使えるようになる。",
+    "links": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ],
+    "keypoints": [
+      "Gemini 4 Liveは最初の応答までの時間を0.39秒に短縮。前世代は1秒を超えていた",
+      "音声エージェントの評価「Tau Voice v2」は79.6%（Gemini 3.8 Liveは65.1%）",
+      "Live Translateは70超の言語の音声どうしを訳し、待ち時間を3秒超から2秒未満に縮めた",
+      "開発者向けはGoogle AI Studio、Gemini Live API、Antigravityでプレビュー提供",
+      "料金と、対応言語に日本語が含まれるかは発表に記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "会話の速さと正確さを高めた音声モデル",
+        "paragraphs": [
+          "Googleの発表によると、Gemini 4 LiveはGemini 3.8 Liveの後継で、最初の音声が返るまでの時間を3分の1以下にし、0.39秒まで縮めた。音声で作業をこなす力を測る「Tau Voice v2」では79.6%と、前世代の65.1%から上がった。2,000を超える声を用意し、必要に応じて深く考えるモードや、カメラ映像を見て自分から声をかける「プロアクティブビデオ」（開発者向けプレビュー）も備える。",
+          "一般向けにはGeminiアプリの「Gemini Live」、検索の「Search Live」、12月10日発売のスマートグラスで使える。開発者向けにはAntigravity、Google AI Studio、Gemini Live APIでプレビュー提供し、企業向けのGemini for businessでも「近く」API経由で使えるようにするとしている。"
+        ]
+      },
+      {
+        "heading": "70超の言語を音声のまま訳す",
+        "paragraphs": [
+          "Gemini 4 Live Translateは、Gemini 3.5 Live Translateに比べて、訳し始めるまでの待ち時間をほぼ半分にし、3秒超から2秒未満にした。Google翻訳アプリ（AndroidとiOS、世界で提供）ではどのヘッドホンでも使え、Google Meetの音声翻訳では対象のGoogle AIサブスクリプション利用者から使えるようになる。",
+          "音声には電子透かし「SynthID」が埋め込まれる。LiveKit、Agora、Streamといった通話・音声基盤の企業が、Gemini Live APIを通じて音声エージェントや同時通訳を組み込むとしている。料金や、70超の言語の具体的な一覧（日本語を含むか）は発表に書かれていない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「待たない」音声が、電話と会議の仕事を変える",
+        "paragraphs": [
+          "これは本誌の解釈だが、0.39秒という応答の速さは、人どうしの会話の間合いに近い。これまで音声AIが電話対応や会議の通訳で使いにくかった理由の一つは、返事が遅れて会話がかみ合わないことだった。",
+          "一方で、日本語への対応や料金はまだ確認できていない。問い合わせ電話や海外との打ち合わせのうち、どこを音声AIに任せられそうかを、まず社内で書き出しておくと、提供が日本語に広がったときにすぐ試せる。"
+        ]
+      }
+    ],
+    "actions": [
+      "問い合わせ電話や海外との会議で、音声AIに任せられそうな場面を書き出す",
+      "Google AI Studioのプレビューで、日本語の会話や通訳の品質を試す",
+      "社外との会話をAIで訳すときの、録音と同意の扱いを決めておく"
+    ],
+    "service": "fde",
+    "pull": "0.39秒で返ってくる音声AIは、人の会話の間合いに近づいた。",
+    "editorial_diagram": {
+      "kicker": "Googleの発表 / Gemini 4 Live",
+      "title": "Gemini 4 Liveで変わった3つの数字",
+      "lead": "Googleの発表から、前世代と比べて変わった点を整理した。",
+      "examples": [
+        [
+          "最初の応答",
+          "最初の音声が返るまでが0.39秒に。前世代は1秒を超えていた。"
+        ],
+        [
+          "作業の正確さ",
+          "音声エージェントの評価Tau Voice v2で79.6%。前世代は65.1%。"
+        ],
+        [
+          "通訳の待ち時間",
+          "Live Translateは70超の言語で、待ち時間を3秒超から2秒未満に縮めた。"
+        ]
+      ],
+      "note": "Googleの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "wide": "/assets/illustrations/2026-12-03-story-1-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-1-diagram-mobile.webp",
+      "alt": "最初の応答：最初の音声が返るまでが0.39秒に。前世代は1秒を超えていた。、作業の正確さ：音声エージェントの評価Tau Voice v2で79.6%。前世代は65.1%。、通訳の待ち時間：Live Translateは70超の言語で、待ち時間を3秒超から2秒未満に縮めた。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-1-cast.webp",
+    "hero_image_alt": "音声通訳を示す画面に驚くラッコと、首をかしげて手を上げる猫、本を読みながら横目でうかがうアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-1.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "OpenAI、常時働くAIアシスタント「dots」をChatGPT Plusにも提供　Salesforceとの連携も拡大、営業の顧客情報を音声で確認",
+    "category": "ツール更新",
+    "source": "OpenAI",
+    "published_at": "2026-12-02",
+    "lede": "OpenAIは12月2日、利用者の代わりに継続的な仕事を引き受けるAIアシスタント「dots」を、ChatGPT Plusでも世界で使えるようにした。同日、Salesforceとの提携拡大も発表し、強化したSalesforceプラグイン（ベータ）で、営業チームが顧客情報を音声で確認し、続きの作業をdotsに任せられるようにした。",
+    "links": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "https://openai.com/index/expanding-our-salesforce-partnership"
+    ],
+    "keypoints": [
+      "dotsはPlus、Pro、Business Standard、Business Premiumで世界で提供。Enterpriseでは初期設定で有効",
+      "Enterpriseは2027年1月13日まで追加料金なしで試せ、1月14日から課金が始まる",
+      "Salesforceプラグインの強化版はベータ。Sales Cloudに加え、Marketing CloudとRevenue Cloudの作業に対応",
+      "プラグインの利用と書き込み操作の可否は、BusinessとEnterpriseの管理者が設定できる",
+      "Plusなどの「一時的に拡大した利用枠」の期間や量は記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "dotsの提供範囲を広げる",
+        "paragraphs": [
+          "dotsは9月に発表した、継続的な仕事を任せられるAIアシスタント。OpenAIによると、今回からChatGPT Plusでも世界で使え、Plus、Pro、Business Standard、Business Premiumで利用できる。欧州経済領域（EEA）、英国、スイスにも提供を広げた。Enterpriseのワークスペースでは初期設定で有効になり、2027年1月13日までは追加料金なしで試せる。課金は1月14日から始まる。",
+          "例として、毎朝の予定とメッセージの確認、値下がりした商品の返金申請の準備、営業のフォローアップの管理、不具合報告の仕分けなどを挙げている。ChatGPTやSlackから頼めるほか、購入はChatGPT Walletで利用者が承認してから行う（Walletは米国のPlusとPro向け）。Plusなどは「一時的に拡大した利用枠」付きとしているが、その期間や量は書かれていない（未確認）。"
+        ]
+      },
+      {
+        "heading": "SalesforceのデータをChatGPTとdotsで扱う",
+        "paragraphs": [
+          "Salesforceとの発表では、強化したSalesforceプラグインをベータで提供する。営業チームはChatGPTで顧客情報を音声で確かめ、続きの作業をdotsに任せられる。Sales Cloudでは商談のリスク確認や会議の準備、Marketing Cloudではキャンペーンの準備、Revenue Cloudでは見積もりの作成とSalesforceの承認手順への回付を扱う。Tableauのプラグインはすでに提供している。",
+          "ChatGPT BusinessとEnterpriseの管理者は、管理画面でプラグインの利用可否と書き込み操作を許すかを決められる。Salesforce側の権限や承認ルールがそのまま適用され、記録の更新は利用者が画面で確認してから反映する。Salesforceは全社の開発者と知識労働者にChatGPT EnterpriseとCodexを広げるとしている。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「頼んだら終わる」から「任せ続ける」へ",
+        "paragraphs": [
+          "これは本誌の解釈だが、dotsの要点は一回きりの回答ではなく、毎日・毎週続く仕事を持たせられることにある。営業でいえば、商談後のフォローや見積もりの準備といった「忘れると困るが、手間のかかる作業」が対象になる。",
+          "ただし、任せる範囲を決めないまま使うと、AIの書き込みを人が後から確かめる手間が増える。まずは顧客情報の確認など読み取りだけの作業から始め、書き込みは承認つきにする、と段階を分けるのが現実的だ。"
+        ]
+      }
+    ],
+    "actions": [
+      "営業担当が毎週くり返している確認・準備の作業を書き出す",
+      "Salesforceプラグインは、まず読み取りだけ・対象チームを絞って試す",
+      "dotsに任せる作業と、人の承認が必要な作業の線を引いておく"
+    ],
+    "service": "crm",
+    "pull": "AIに「任せ続ける」仕事を、どこまで渡すかが問われる。",
+    "editorial_diagram": {
+      "kicker": "OpenAIの発表 / dotsとSalesforce",
+      "title": "dotsの提供拡大とSalesforce連携",
+      "lead": "OpenAIの2本の発表から、変わった点を3つに整理した。",
+      "examples": [
+        [
+          "提供プランの拡大",
+          "Plus、Pro、Business Standard、Business Premiumで世界で提供。Enterpriseは初期設定で有効。"
+        ],
+        [
+          "Enterpriseの課金",
+          "2027年1月13日まで追加料金なしで試せ、1月14日から課金が始まる。"
+        ],
+        [
+          "Salesforce連携",
+          "強化版プラグインはベータ。顧客情報を音声で確認し、続きの作業をdotsに任せられる。"
+        ]
+      ],
+      "note": "OpenAIの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "wide": "/assets/illustrations/2026-12-03-story-2-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-2-diagram-mobile.webp",
+      "alt": "提供プランの拡大：Plus、Pro、Business Standard、Business Premiumで世界で提供。Enterpriseは初期設定で有効。、Enterpriseの課金：2027年1月13日まで追加料金なしで試せ、1月14日から課金が始まる。、Salesforce連携：強化版プラグインはベータ。顧客情報を音声で確認し、続きの作業をdotsに任せられる。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-2-cast.webp",
+    "hero_image_alt": "音声で仕事を任せる端末に驚くラッコと、手を挙げて尋ねる茶トラ猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-2.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "AWS、社内データの意味をAIエージェントに教える「AWS Context」を一般提供　AthenaはDuckDBで最大2倍速く、Auroraにはデータベースの分岐機能",
+    "category": "ツール更新",
+    "source": "AWS",
+    "published_at": "2026-12-02",
+    "lede": "AWSは12月2日、AIエージェントが社内のデータの意味や業務ルールを理解できるようにする「AWS Context」の一般提供を始めた。あわせて、分析サービスAmazon AthenaをDuckDBで動かすプレビューや、Aurora PostgreSQLで本番データベースの分岐を作れるプレビューも発表した。",
+    "links": [
+      "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+    ],
+    "keypoints": [
+      "AWS Contextは一般提供。データの関係や業務用語、ルールを「コンテキストグラフ」にまとめ、エージェントが参照する",
+      "Aurora、RDS、DynamoDB、Athena、Redshift、S3 Tablesでのグラフの作成・保存は無料",
+      "BBVAの初期検証では、回答の正答率が54%から89%に、修正後は最大97%に上がったという",
+      "DuckDBで動くAthenaはプレビュー。エンジンv3比で最大2倍速く、大きなデータの問い合わせ費用は最大50%安い",
+      "Aurora PostgreSQLのデータベース分岐はプレビュー。本番と切り離した複製を開発者やAIが使える"
+    ],
+    "body": [
+      {
+        "heading": "エージェントに「会社の言葉」を教える",
+        "paragraphs": [
+          "AWSによると、AWS Contextは社内のデータや文書が今ある場所につなぎ、業務用語やルール、方針を地図のようにまとめる。エージェントはこのグラフに問い合わせ、利用者と作業に関係する部分だけを使う。誰かが誤りを直すと、その修正がグラフに戻り、ほかのエージェントにも生かされる。エージェントは既存のIAM権限を引き継ぎ、依頼した人が見られるデータしか見ない。結果は出典までたどれる。",
+          "Amazonは社内版を1年以上使っており、900万を超えるノードを持ち、社内テストでは正しいダッシュボードを見つける割合が40%上がったという。スペインの金融大手BBVAは融資審査の作業で試し、正答率が54%から89%、修正後は最大97%になったとコメントしている。いずれも各社の発表値で、条件の詳細は記載がない。オントロジーの追加やSnowflake・Databricksのカタログ対応はプレビューで、コード向けの「Context for code」は来年初めに提供予定。"
+        ]
+      },
+      {
+        "heading": "エージェントの大量の問い合わせを速く安く",
+        "paragraphs": [
+          "分析では、オープンソースのDuckDBを使う「Amazon Athena powered by DuckDB」をプレビュー提供する。AWSは、Athenaエンジンv3に比べて最大2倍速く、大きなデータの問い合わせ費用は最大50%安いとしている。複数のサーバーにまたがって処理する「DuckDB Scales」もプレビューで、2027年にオープンソース化する予定。DuckDBはEMRやRedshiftにも広げる。",
+          "データベースでは、Aurora PostgreSQLの「データベースブランチ」をプレビューで提供する。本番に影響を与えずに、開発者やAIのコーディングエージェントが本番の複製で作業でき、複製は元のセキュリティ設定やデータのマスキングを引き継ぐ。運用データを数分でApache Iceberg形式に複製するS3 Tablesとの連携などもプレビューで始めた。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「社内用語集」がAI活用の土台になる",
+        "paragraphs": [
+          "これは本誌の解釈だが、AIエージェントが社内データで間違える原因の多くは、計算ではなく言葉の意味のずれにある。「有効顧客」や「売上」の定義が部署ごとに違えば、AIも違う答えを出す。AWS Contextは、その定義を一か所にまとめてAIに渡す仕組みだ。",
+          "AWSを使っていない会社でも、同じ考え方は使える。主要な指標と業務用語の定義を一つの資料にまとめておくことが、どのAIを入れる場合でも精度を上げる近道になる。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内でよく使う指標と業務用語の定義を、一つの資料に書き出す",
+      "AIに聞いて答えがずれた質問を集め、どの定義が原因かを確かめる",
+      "AWS利用中なら、AWS Contextを権限の狭いデータから試す"
+    ],
+    "service": "fde",
+    "pull": "AIの間違いは、計算より「言葉の定義」のずれから起きる。",
+    "editorial_diagram": {
+      "kicker": "AWSの発表 / re:Invent 2026",
+      "title": "エージェント向けに変わる3つのデータ基盤",
+      "lead": "AWSの発表から、データベース・分析・業務知識の3つの変更点を整理した。",
+      "examples": [
+        [
+          "AWS Context（一般提供）",
+          "業務用語やルールをグラフにまとめ、エージェントが参照する。AWSの主要データサービスでは作成・保存が無料。"
+        ],
+        [
+          "DuckDBで動くAthena",
+          "プレビュー。エンジンv3比で最大2倍速く、大きなデータの問い合わせ費用は最大50%安い。"
+        ],
+        [
+          "Auroraのデータベース分岐",
+          "プレビュー。本番に影響を与えずに、開発者やAIが本番の複製で作業できる。"
+        ]
+      ],
+      "note": "AWSの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "wide": "/assets/illustrations/2026-12-03-story-3-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-3-diagram-mobile.webp",
+      "alt": "AWS Context（一般提供）：業務用語やルールをグラフにまとめ、エージェントが参照する。AWSの主要データサービスでは作成・保存が無料。、DuckDBで動くAthena：プレビュー。エンジンv3比で最大2倍速く、大きなデータの問い合わせ費用は最大50%安い。、Auroraのデータベース分岐：プレビュー。本番に影響を与えずに、開発者やAIが本番の複製で作業できる。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-3-cast.webp",
+    "hero_image_alt": "データのつながりを示す画面に驚くラッコと、指さして首をかしげる猫、読書のふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-3.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "Ai2、画面を見てWebを操作するオープンなAIエージェント「MolmoWeb 2」を公開　4Bから27Bの3サイズ、重みと学習データも配布",
+    "category": "新モデル発表",
+    "source": "Ai2（Hugging Face Blog）",
+    "published_at": "2026-12-02",
+    "lede": "米国の非営利研究機関Ai2は12月2日、人と同じようにWebページの画面を見て操作するAIエージェント「MolmoWeb 2」を公開した。4Bから27Bまでの3サイズで、モデルの重み、学習データ、学習コード、評価の仕組みまでまとめて配布する。",
+    "links": [
+      "https://huggingface.co/blog/allenai/molmoweb2",
+      "https://allenai.org/papers/molmoweb2"
+    ],
+    "keypoints": [
+      "Qwen3.5をもとに、教師あり学習の後、実際のWebサイト上での強化学習で鍛えた",
+      "Online-Mind2Webで27Bが75.3%。Claude Opus 4.6の65.8%を上回ったとしている",
+      "危険な操作を断る評価（WebTailBench-Refusals）で95.5%を拒否できた",
+      "学習データ「MolmoWebMix 2」は約3万4,000件の閲覧の記録",
+      "ライセンスはブログに記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "人と同じ画面で操作するエージェント",
+        "paragraphs": [
+          "Ai2によると、MolmoWeb 2は人が使うのと同じページやボタンを画面から読み取り、長い手順の閲覧作業をこなすエージェント群。サイズは小型の4Bから最大の27Bまで3種類で、画像と文章を扱うQwen3.5をもとにしている。2段階の教師あり学習の後、実際のWebサイト上で、作業を完了できたかをAIの審査役が判定する強化学習を行った。非同期の仕組みで、1ステップの学習を約3倍速くしたという。",
+          "公開するのはモデルの重み、学習データ、技術報告に加え、データ作成の手順、学習コード、評価の仕組み。学習データ「MolmoWebMix 2」は約3万4,000件の閲覧記録からなる。ブログにはライセンスの記載がない（未確認）。"
+        ]
+      },
+      {
+        "heading": "主な評価の結果",
+        "paragraphs": [
+          "Ai2の発表では、Webでの作業成功率を測るOnline-Mind2Webで27Bが75.3%となり、GLM-5.3-Flashの70.7%、Claude Opus 4.6の65.8%を上回った。4Bでも60.3%だった。作業を完璧にこなせた割合を測るOdysseysでは27Bが46.0%で、Claude Opus 4.6の報告値44.5%を上回ったとしている。WebVoyagerでは94.2%だった。",
+          "安全面では、危険な依頼を断る力を測るWebTailBench-Refusalsで、拒否率が最初の学習段階の61.9%から95.5%に上がった。比較相手の数値の一部は「報告値」で、測定条件はそろっていない可能性がある（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜画面操作AIを「自前で持てる」選択肢",
+        "paragraphs": [
+          "これは本誌の解釈だが、重みも学習データも公開された画面操作エージェントは、社内システムのように外部のAIサービスに見せにくい画面を自動化したい会社にとって、自社内で動かせる選択肢になる。",
+          "一方、画面操作の自動化は、誤ったボタンを押したときの影響が大きい。試すなら、読み取りだけの作業や、試験用の環境から始め、送信や支払いの操作は人の確認を挟むのが前提になる。"
+        ]
+      }
+    ],
+    "actions": [
+      "毎日くり返している、ブラウザでの転記・確認作業を書き出す",
+      "試すときは試験用の環境と読み取りだけの作業に限る",
+      "送信・支払い・削除など戻せない操作は、人が確認する手順を決める"
+    ],
+    "service": "fde",
+    "pull": "画面を見て操作するAIを、自社の中で動かせる時代に。",
+    "editorial_diagram": {
+      "kicker": "Ai2の発表 / MolmoWeb 2",
+      "title": "MolmoWeb 2の主な評価結果",
+      "lead": "Ai2の発表から、27Bモデルの評価結果を3つ取り出した。",
+      "examples": [
+        [
+          "Online-Mind2Web",
+          "Web作業の成功率は75.3%。GLM-5.3-Flashは70.7%、Claude Opus 4.6は65.8%。"
+        ],
+        [
+          "Odysseys",
+          "作業を完璧にこなせた割合は46.0%。Claude Opus 4.6の報告値は44.5%。"
+        ],
+        [
+          "危険な依頼の拒否",
+          "WebTailBench-Refusalsで拒否率95.5%。最初の学習段階では61.9%だった。"
+        ]
+      ],
+      "note": "Ai2の発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "wide": "/assets/illustrations/2026-12-03-story-4-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-4-diagram-mobile.webp",
+      "alt": "Online-Mind2Web：Web作業の成功率は75.3%。GLM-5.3-Flashは70.7%、Claude Opus 4.6は65.8%。、Odysseys：作業を完璧にこなせた割合は46.0%。Claude Opus 4.6の報告値は44.5%。、危険な依頼の拒否：WebTailBench-Refusalsで拒否率95.5%。最初の学習段階では61.9%だった。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-4-cast.webp",
+    "hero_image_alt": "Web操作を示すパソコンにラッコが仰天し、猫が画面を指さす横で、アザラシが本を読みながら横目でうかがう。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-4.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "Sakana AI、公式スマホアプリ「Sakana AIアプリ」をiOSとAndroidで公開　Web版チャットと同じ機能を無料で、日本など8地域から",
+    "category": "ツール更新",
+    "source": "Sakana AI",
+    "published_at": "2026-12-02",
+    "lede": "Sakana AIは12月2日、公式のスマートフォンアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Webで提供してきた「Sakana Chat」と同じ機能をスマホで使え、ダウンロードも今の機能も無料。今後は有料プランも予定している。",
+    "links": [
+      "https://sakana.ai/sakana-ai-app/"
+    ],
+    "keypoints": [
+      "iOSとAndroidで提供。Web版のSakana Chatと同じアカウントで使える",
+      "ダウンロードと現在の機能は無料。有料プランは今後予定（内容・時期は未定）",
+      "提供地域は日本、米国、カナダ、オーストラリア、ニュージーランド、台湾、韓国、シンガポール",
+      "今後「Sakana Fugu」「Sakana Namazu」や、発表予定の「Sakana Sawara」を搭載する予定",
+      "アプリが現在どのモデルで動いているか、資料の読み込みに対応するかは記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "Web版と同じ機能をスマホで",
+        "paragraphs": [
+          "Sakana AIによると、今回のアプリは3月に公開したWeb版「Sakana Chat」の機能を、まずはそのままスマホで使えるようにしたもの。調べものやメール・資料の下書き、企画を練るといった使い方を想定している。Google、Apple、メールアドレスでログインでき、Web版と同じアカウントで使える。",
+          "ダウンロードは無料で、今ある機能も引き続き無料。今後は有料プランの提供を予定しているが、内容や価格、時期は書かれていない。提供地域は日本、米国、カナダ、オーストラリア、ニュージーランド、台湾、韓国、シンガポールの8地域で、今後広げるとしている。"
+        ]
+      },
+      {
+        "heading": "自社モデルの搭載を予定",
+        "paragraphs": [
+          "今後は、複数のモデルを組み合わせて動く「Sakana Fugu」、日本語や日本の業務に合わせて調整した「Sakana Namazu」、これから発表する「Sakana Sawara」を搭載し、機能を順次増やす予定。不具合の報告や問い合わせはアプリ内から受け付ける。",
+          "一部の報道では資料の分析ができるとされたが、発表にはファイルの読み込みや文書分析についての記載がなく、本誌は確認できていない（未確認）。現在どのモデルで動いているかも明記されていない。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜国産AIを「手元で試せる」入口",
+        "paragraphs": [
+          "これは本誌の解釈だが、日本語や日本の業務に合わせたモデルを持つ国内企業が、無料のスマホアプリを出した意味は、試す手間が下がる点にある。海外のAIと同じ質問を投げて、日本語の言い回しや日本の商習慣への理解を比べやすくなる。",
+          "業務で使う前には、入力したデータの扱いと、有料プランの条件を確認する必要がある。まずは社外秘を含まない文面の下書きで、使い勝手を比べるのがよい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社外秘を含まない文面で、海外のAIと日本語の自然さを比べる",
+      "業務で使う前に、入力データの扱いと利用規約を確認する",
+      "有料プランの発表を待ち、社内で使うかを判断する"
+    ],
+    "service": "luna",
+    "pull": "日本語に強いAIを、スマホで気軽に試せるようになった。",
+    "editorial_diagram": {
+      "kicker": "Sakana AIの発表 / Sakana AIアプリ",
+      "title": "Sakana AIアプリの要点",
+      "lead": "Sakana AIの発表から、提供の条件と今後の予定を整理した。",
+      "examples": [
+        [
+          "提供の形",
+          "iOSとAndroidで公開。Web版のSakana Chatと同じ機能を、同じアカウントで使える。"
+        ],
+        [
+          "料金と地域",
+          "ダウンロードと現在の機能は無料。日本など8地域で提供し、有料プランも予定。"
+        ],
+        [
+          "今後の予定",
+          "Sakana Fugu、Sakana Namazu、発表予定のSakana Sawaraを搭載していく。"
+        ]
+      ],
+      "note": "Sakana AIの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://sakana.ai/sakana-ai-app/",
+      "wide": "/assets/illustrations/2026-12-03-story-5-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-5-diagram-mobile.webp",
+      "alt": "提供の形：iOSとAndroidで公開。Web版のSakana Chatと同じ機能を、同じアカウントで使える。、料金と地域：ダウンロードと現在の機能は無料。日本など8地域で提供し、有料プランも予定。、今後の予定：Sakana Fugu、Sakana Namazu、発表予定のSakana Sawaraを搭載していく。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-5-cast.webp",
+    "hero_image_alt": "スマホのチャット画面に驚くラッコと首をかしげる茶トラ猫の隣で、アザラシが読書するふりをして横目で見ている。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-5.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "Sakana AI、スタートアップ支援「Sakana Startup Program」を開始　初のパートナーはAntler、投資先に最大1,500ドル分のAPIクレジット",
+    "category": "業界動向",
+    "source": "Sakana AI",
+    "published_at": "2026-12-03",
+    "lede": "Sakana AIは12月3日、創業初期のスタートアップが同社のモデルで開発を始められる「Sakana Startup Program」を始めた。最初のパートナーは投資会社のAntlerで、その投資先企業に1社あたり最大1,500米ドル分のAPIクレジットを6か月間提供する。",
+    "links": [
+      "https://sakana.ai/startup-program/"
+    ],
+    "keypoints": [
+      "対象はAntlerの対象投資先企業。採択はSakana AIが判断する",
+      "1社あたり最大1,500米ドル分のAPIクレジット、有効期間は6か月",
+      "使えるモデルは「Sakana Fugu Max」と「Sakana Namazu」",
+      "OpenAI互換のAPIで、既存のコードは接続先を変えるだけで動くとしている",
+      "EU域内、英国、スイスの企業はGDPR対応のため当面対象外。締め切りや採択数は記載がない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "投資先にAPIクレジットを提供",
+        "paragraphs": [
+          "Sakana AIによると、プログラムは創業初期のスタートアップ向けで、最初のエコシステムパートナーはグローバルな投資会社Antler。Antlerの対象投資先企業は、Antlerの特典サイト（Antler Perks）から申し込める。1社あたり最大1,500米ドル分のAPIクレジットを受け取れ、有効期間は6か月。EU域内、英国、スイスで事業を行う企業は、GDPRへの対応のため現時点では対象外とした。",
+          "Antlerは2017年設立で、2,000社を超える企業に投資してきた。Sakana AIは、Antlerが投資先に提供している250社超の特典パートナーの仲間に加わる形になる。"
+        ]
+      },
+      {
+        "heading": "使えるモデルと接続方法",
+        "paragraphs": [
+          "対象のモデルは2つ。「Sakana Fugu Max」は複数のモデルを組み合わせて動き、複雑で多段階の作業や長時間の開発・分析に向く。「Sakana Namazu」はオープンウェイトのモデルを日本語や日本の業務に合わせて追加学習したモデルで、Web検索やコード実行を組み込める。",
+          "APIはOpenAI互換で、既存のコードは接続先のURLを変えるだけで動くとしている。申し込みの締め切り、採択数、クレジット以外の支援があるかは発表に書かれていない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜モデルの「乗り換えやすさ」が競争の軸に",
+        "paragraphs": [
+          "これは本誌の解釈だが、OpenAI互換のAPIで接続先を変えるだけで試せる、という点が重要だ。開発者にとってモデルを替える手間が小さければ、性能や日本語の得意さ、料金で選び直しやすくなる。",
+          "スタートアップに限らず、自社のAIの仕組みを特定のモデルに固定しない作りにしておくと、こうした新しい選択肢を低い手間で比べられる。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社のAIの仕組みが、モデルを替えやすい作りになっているか確かめる",
+      "日本語の業務文書で、複数のモデルの出来を比べる手順を用意する",
+      "Antlerの投資先であれば、特典サイトで申し込み条件を確認する"
+    ],
+    "service": "fde",
+    "pull": "接続先を替えるだけで試せる。モデル選びは乗り換えやすさの勝負に。",
+    "editorial_diagram": {
+      "kicker": "Sakana AIの発表 / Sakana Startup Program",
+      "title": "Sakana Startup Programの中身",
+      "lead": "Sakana AIの発表から、対象・特典・使えるモデルを整理した。",
+      "examples": [
+        [
+          "対象",
+          "Antlerの対象投資先企業。EU域内、英国、スイスの企業は当面対象外。"
+        ],
+        [
+          "特典",
+          "1社あたり最大1,500米ドル分のAPIクレジット。有効期間は6か月。"
+        ],
+        [
+          "使えるモデル",
+          "Sakana Fugu MaxとSakana Namazu。OpenAI互換のAPIで接続できる。"
+        ]
+      ],
+      "note": "Sakana AIの発表（2026年12月3日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://sakana.ai/startup-program/",
+      "wide": "/assets/illustrations/2026-12-03-story-6-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-6-diagram-mobile.webp",
+      "alt": "対象：Antlerの対象投資先企業。EU域内、英国、スイスの企業は当面対象外。、特典：1社あたり最大1,500米ドル分のAPIクレジット。有効期間は6か月。、使えるモデル：Sakana Fugu MaxとSakana Namazu。OpenAI互換のAPIで接続できる。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-6-cast.webp",
+    "hero_image_alt": "開発支援を示すパソコンと贈り物を前に驚くラッコ、手を上げて尋ねる猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-6.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "メルカリ、新しいAIサービスを試せる場「mercari0」を開始　AIが商品を提案する「Q」と、トレカの相場がわかる「T」をベータ提供",
+    "category": "業界動向",
+    "source": "メルカリ",
+    "published_at": "2026-12-02",
+    "lede": "メルカリは12月2日、AIを使った新しいサービスをいち早く試してもらう場「mercari0」を始めた。第1弾として、利用履歴をもとにAIが商品を提案する「Q by mercari0」と、トレーディングカードの相場を調べられる「T by mercari0」をベータ版で提供する。",
+    "links": [
+      "https://about.mercari.com/press/news/articles/20261202_mercari0/"
+    ],
+    "keypoints": [
+      "Qはメルカリの利用履歴から商品を理由つきで提案し、AIとの会話で絞り込みや比較ができる",
+      "Tはメルカリで実際に売れた価格をもとに、カード1枚やコレクション全体の現在の価値を示す",
+      "Tの対象はまずポケモンカードとワンピースカード。カードの写真からも調べられる",
+      "どちらも日本の利用者向けのWeb版で、日本語と英語に対応",
+      "Tは将来の価格を予想せず、売買も勧めないと明記している"
+    ],
+    "body": [
+      {
+        "heading": "AIサービスを試作の段階から公開",
+        "paragraphs": [
+          "メルカリによると、mercari0は開発中のAIサービスを早めに使ってもらうための場。各サービスにはQやTといったアルファベットの仮の名前を付け、正式なサービスになるときに名前を決める。多くは普段のメルカリのアカウントで使える。サービスは完成品ではなく、内容の変更や停止がありうるとしている。",
+          "「Q by mercari0」は、利用者のメルカリでの利用履歴をもとに商品を提案し、それぞれに短い理由を添える。AIと会話しながら候補を絞り込んだり比べたりでき、購入は通常の商品ページで行う。利用にはメルカリのアカウントでのログインと、データの扱いへの同意が必要。商品の説明や比較はAIが作るため誤りを含むことがあるとして、購入前に商品ページで価格と状態を確かめるよう求めている。"
+        ]
+      },
+      {
+        "heading": "実際の取引価格からカードの相場を示す",
+        "paragraphs": [
+          "「T by mercari0」は、メルカリで実際に売れた価格をもとに、トレーディングカードの現在の価値を示す。カードの画像を撮影・アップロードして調べられ、アカウントがなくても使える。メルカリのアカウントと連携するか手動で登録すると、コレクション全体の価値も見られる。対象はまずポケモンカードとワンピースカード。",
+          "取引の少ないカードは精度が下がること、写真の認識で同じ絵柄の別の版と取り違えることがある点も明記した。開発中の構想として、探す・買う・支払う・売るを手伝うAIエージェント「A」なども挙げたが、提供時期は示していない。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜自社の取引データが、AIサービスの強みになる",
+        "paragraphs": [
+          "これは本誌の解釈だが、Tの相場表示は「実際に売れた価格」という自社にしかないデータを使っている点が強い。AIそのものより、どんなデータを持っているかが、サービスの差になる例だ。",
+          "また、未完成のサービスを分けた場で公開し、注意書きを明確にしたうえで利用者の反応を集めるやり方は、ほかの企業がAIの新サービスを試すときにも参考になる。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社にしかない取引・顧客データで、AIに使えそうなものを洗い出す",
+      "AIの新機能は、本体と分けた試験の場で小さく公開する方法を検討する",
+      "AIが作る説明文の誤りに備えた注意書きと確認手順を用意する"
+    ],
+    "service": "luna",
+    "pull": "AIの差は、自社にしかない「実際に売れた価格」から生まれる。",
+    "editorial_diagram": {
+      "kicker": "メルカリの発表 / mercari0",
+      "title": "mercari0の第1弾、2つのサービス",
+      "lead": "メルカリの発表から、場の仕組みと2つのベータサービスを整理した。",
+      "examples": [
+        [
+          "mercari0",
+          "開発中のAIサービスを早く使ってもらう場。仮の名前で公開し、正式化のときに名前を決める。"
+        ],
+        [
+          "Q by mercari0",
+          "利用履歴から商品を理由つきで提案。会話で絞り込み、購入は通常の商品ページで。"
+        ],
+        [
+          "T by mercari0",
+          "実際に売れた価格からトレカの現在の価値を示す。まずはポケモンカードとワンピースカード。"
+        ]
+      ],
+      "note": "メルカリの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+      "wide": "/assets/illustrations/2026-12-03-story-7-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-7-diagram-mobile.webp",
+      "alt": "mercari0：開発中のAIサービスを早く使ってもらう場。仮の名前で公開し、正式化のときに名前を決める。、Q by mercari0：利用履歴から商品を理由つきで提案。会話で絞り込み、購入は通常の商品ページで。、T by mercari0：実際に売れた価格からトレカの現在の価値を示す。まずはポケモンカードとワンピースカード。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-7-cast.webp",
+    "hero_image_alt": "AIの商品提案とカード相場に驚くラッコに猫が問いかけ、本を読むふりのアザラシが横目で様子をうかがう。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-7.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "三菱地所、人型ロボットによる荷役作業の初期検証を開始　AGIBOTの二足歩行型と車輪型を本社と物流施設で、2027年2月下旬まで",
+    "category": "業界動向",
+    "source": "三菱地所",
+    "published_at": "2026-12-02",
+    "lede": "三菱地所は12月2日、人型ロボット（ヒューマノイド）で荷物の運搬や受け渡しを行う初期検証を始めたと発表した。TMIP、INSOL-HIGH、芙蓉総合リースと組み、AGIBOT製の二足歩行型と車輪型のロボットを、本社の執務室とグループの物流施設で試す。期間は2026年11月16日から2027年2月下旬までの予定。",
+    "links": [
+      "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot"
+    ],
+    "keypoints": [
+      "三菱地所が企画と場所の提供、TMIPが共同推進、INSOL-HIGHが運営とタスク設計、芙蓉総合リースがロボットを調達・貸与",
+      "使うのは二足歩行型「AGIBOT A3 Ultra」と車輪型「AGIBOT G2」",
+      "物の運搬、台車押し、机上の物の認識・把持、巡回、人への書類や物の受け渡しを試す",
+      "人と同じ空間で、基本動作ができるかと安全性を確かめる",
+      "次の段階では実際の物流施設で、人や既存設備との最適な組み合わせや費用対効果を評価する"
+    ],
+    "body": [
+      {
+        "heading": "4社の役割と使うロボット",
+        "paragraphs": [
+          "三菱地所の発表によると、検証は丸の内エリアのTMIP（Tokyo Marunouchi Innovation Platform）による「まちまるごと実証実験」の第6弾。三菱地所が企画と検証場所の提供・管理を担い、TMIPが共同で推進する。人型ロボットの訓練・実装の拠点「J-HRTI」を運営するINSOL-HIGHがプロジェクト管理と作業の設計を、芙蓉総合リースがロボットの調達と貸与を担当する。",
+          "使うロボットはAGIBOT製の2機種。二足歩行型の「A3 Ultra」は身長174cm、重さ60kgで、片腕の定格の持ち上げ重量は1kg。車輪型の「G2」は高さ約123〜180cm、重さ185kgで、片腕5kgまで扱える。どちらも最長4時間動く。"
+        ]
+      },
+      {
+        "heading": "本社で基本動作を確かめ、物流施設へ",
+        "paragraphs": [
+          "検証の場所は三菱地所本社の執務室と、グループの物流施設（「ロジクロス」シリーズや東京流通センターなど）。物の運搬や台車押し、机の上の物を認識してつかみ並べる作業、執務室や共用部の巡回、人への書類や物の受け渡しを試し、人と同じ空間での実現性と安全性を確かめる。",
+          "次の段階では実際の物流施設で、人、既存の設備、専用ロボット、搬送ロボット（AMR・AGV）の最適な組み合わせを探り、安全性、作業品質、処理時間、必要人数、費用対効果を評価する。将来は自動運転トラックや施設内の誘導と、ロボットによる荷役をつなぐ構想を掲げる。検証の回数や費用の数字は示されていない。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜人型ロボットは「何をさせるか」の設計から",
+        "paragraphs": [
+          "これは本誌の解釈だが、今回の検証で目を引くのは、ロボットの性能よりも作業の設計を専門の会社が担っている点だ。片腕1kgや5kgといった持ち上げ重量を見ても、人の仕事をそのまま置き換える段階ではない。",
+          "物流や施設管理の現場では、ロボットに向く作業と向かない作業を分けることが先になる。運搬や巡回のように、くり返しが多く、失敗しても影響の小さい作業から候補を挙げておくと、導入の検討がしやすい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社の現場で、運搬や巡回などくり返しの多い作業を書き出す",
+      "ロボットに任せる作業の重さ・距離・頻度を測っておく",
+      "人とロボットが同じ場所で働くときの安全ルールを検討する"
+    ],
+    "service": "fde",
+    "pull": "人型ロボットは、性能より「何をさせるか」の設計が先になる。",
+    "editorial_diagram": {
+      "kicker": "三菱地所の発表 / ヒューマノイド荷役検証",
+      "title": "人型ロボット荷役検証の進め方",
+      "lead": "三菱地所の発表から、体制・試す作業・次の段階を整理した。",
+      "examples": [
+        [
+          "体制",
+          "三菱地所、TMIP、INSOL-HIGH、芙蓉総合リースの4者。ロボットはAGIBOTの2機種。"
+        ],
+        [
+          "試す作業",
+          "運搬、台車押し、物の認識と把持、巡回、人への受け渡し。人と同じ空間での安全性を確認。"
+        ],
+        [
+          "次の段階",
+          "実際の物流施設で、人や既存設備との組み合わせと費用対効果を評価する。"
+        ]
+      ],
+      "note": "三菱地所の発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+      "wide": "/assets/illustrations/2026-12-03-story-8-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-8-diagram-mobile.webp",
+      "alt": "体制：三菱地所、TMIP、INSOL-HIGH、芙蓉総合リースの4者。ロボットはAGIBOTの2機種。、試す作業：運搬、台車押し、物の認識と把持、巡回、人への受け渡し。人と同じ空間での安全性を確認。、次の段階：実際の物流施設で、人や既存設備との組み合わせと費用対効果を評価する。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-8-cast.webp",
+    "hero_image_alt": "荷役ロボットの図に驚くラッコと質問する茶トラ猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-8.png"
+  },
+  {
+    "updated_at": "2026-12-03",
+    "verified_at": "2026-12-03",
+    "article_kind": "news",
+    "title": "OpenAI、企業の高性能モデルの利用が7か月で約3倍と報告　業務利用者1人あたりの週の依頼が3.5倍に、ChatGPT BusinessとEnterpriseで分析",
+    "category": "研究",
+    "source": "OpenAI",
+    "published_at": "2026-12-02",
+    "lede": "OpenAIの経済調査チームは12月2日、企業の利用者が高性能な推論モデル（フロンティアモデル）に送る依頼が、7か月前の約3倍になったとする報告を公表した。ChatGPT BusinessとEnterpriseの利用を分析したもので、モデルの性能が上がった分野ほど利用も伸びる傾向があったとしている。",
+    "links": [
+      "https://openai.com/index/the-demand-for-frontier-intelligence"
+    ],
+    "keypoints": [
+      "4月20日から11月22日までに、業務利用者1人あたりの週のフロンティアモデルへの依頼は3.5倍に",
+      "同じ期間の、全モデルを合わせた1人あたりの依頼は1.4倍",
+      "研究部門は、フロンティアモデルに送る依頼の割合が平均の1.18倍",
+      "19部門で、性能評価GDPvalの伸びと利用の伸びの相関は0.34",
+      "利用者数や依頼の絶対数、売上の数字は示されていない（未確認）"
+    ],
+    "body": [
+      {
+        "heading": "高性能モデルへの依頼が増えた",
+        "paragraphs": [
+          "OpenAIの報告によると、対象はChatGPT Business（セルフサービス型）とChatGPT Enterprise（契約型）の利用者。比べたモデルは4月のGPT-5.5、7月のGPT-5.6、9月初めのGPT-6で、ここでいう「フロンティアモデル」は大型の推論モデルを指す。4月20日から11月22日までに、業務利用者1人あたりの週のフロンティアモデルへの依頼は3.5倍になった。全モデルを合わせた依頼は1.4倍で、高性能モデルへの移行が進んだことを示すとしている。",
+          "部門別では、研究部門がフロンティアモデルに送る依頼の割合が、業務利用者の平均の1.18倍だった。利用者の人数、依頼の絶対数、分析の対象となった企業数などは公表されていない（未確認）。"
+        ]
+      },
+      {
+        "heading": "性能の伸びと利用の伸びの関係",
+        "paragraphs": [
+          "報告は、19の部門について、実務的な作業の性能を測る評価「GDPval」の伸びと利用の伸びを比べ、相関係数が0.34だったとした。OpenAIは、性能評価が利用の予測に役立つ可能性がある一方、評価だけでは利用を決める要因をすべては説明できないとしている。",
+          "この報告はOpenAI自身の製品の利用データにもとづく分析で、他社のモデルや、ChatGPT以外の経路での利用は含まない。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「速くて安い」より「賢い」を選ぶ企業が増えている",
+        "paragraphs": [
+          "これは本誌の解釈だが、全体の利用が1.4倍なのに高性能モデルが3.5倍という差は、企業がAIに任せる仕事が、簡単な質問から考える力が必要な作業へ移っていることを示している。",
+          "ただし、高性能モデルは時間も費用もかかる。社内では、どの作業に高性能モデルを使い、どこは軽いモデルで足りるかを決めておくと、品質と費用の両方を管理しやすい。データはOpenAI自身の分析である点にも注意したい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内のAI利用を、高性能モデルが必要な作業と軽いモデルで足りる作業に分ける",
+      "部門ごとのAIの使われ方を、依頼の量と種類で把握する",
+      "高性能モデルの費用が増えたとき、効果を確かめる指標を決める"
+    ],
+    "service": "luna",
+    "pull": "企業のAI利用は「速くて安い」から「賢い」へ移りつつある。",
+    "editorial_diagram": {
+      "kicker": "OpenAIの報告 / フロンティアモデルの需要",
+      "title": "企業の高性能モデル利用、3つの数字",
+      "lead": "OpenAIの経済調査チームの報告から、主な数字を取り出した。",
+      "examples": [
+        [
+          "1人あたりの依頼",
+          "4月20日〜11月22日に、週のフロンティアモデルへの依頼が3.5倍。全モデルでは1.4倍。"
+        ],
+        [
+          "部門の差",
+          "研究部門は、フロンティアモデルに送る依頼の割合が平均の1.18倍。"
+        ],
+        [
+          "性能と利用",
+          "19部門で、GDPvalの伸びと利用の伸びの相関は0.34。"
+        ]
+      ],
+      "note": "OpenAIの報告（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "wide": "/assets/illustrations/2026-12-03-story-9-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-03-story-9-diagram-mobile.webp",
+      "alt": "1人あたりの依頼：4月20日〜11月22日に、週のフロンティアモデルへの依頼が3.5倍。全モデルでは1.4倍。、部門の差：研究部門は、フロンティアモデルに送る依頼の割合が平均の1.18倍。、性能と利用：19部門で、GDPvalの伸びと利用の伸びの相関は0.34。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-03-story-9-cast.webp",
+    "hero_image_alt": "急増する利用を示すグラフに驚く眼鏡のラッコと、前足で尋ねる茶トラ猫、本を読みながら横目でうかがうアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-03-story-9.png"
+  }
+]
