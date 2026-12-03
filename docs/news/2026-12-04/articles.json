@@ -1,0 +1,802 @@
+[
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "米大手8社、耐量子暗号への早期移行を求める米政府勧告を「強く支持」　Cloudflareは完全移行を2029年から2027年に前倒し",
+    "category": "セキュリティ",
+    "source": "OpenAI / Cloudflare",
+    "published_at": "2026-12-02",
+    "lede": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日、量子コンピューターでも解読されにくい「耐量子暗号」への移行を急ぐよう求める米政府の勧告を強く支持する共同声明を出した。Cloudflareは翌3日、自社の全製品を耐量子暗号へ移す期限を2029年から2027年に早めると発表した。",
+    "links": [
+      "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "https://blog.cloudflare.com/project-quantum-leap/"
+    ],
+    "keypoints": [
+      "8社は、NIST（米国立標準技術研究所）の耐量子暗号標準への移行を「できるだけ早く」進める米政府の勧告を支持した",
+      "Cloudflareによると、勧告はNSA・CISA・国家サイバー長官室の共同声明で、AIで加速した研究が今の暗号の一部の安全性に影響すると指摘した",
+      "同じ声明は、現時点では「差し迫った広範な脅威ではない」とも評価している（Cloudflareの引用による）",
+      "Cloudflareは全製品と社内基盤の完全移行を2027年中に終える。2029年としていた計画を2年早めた",
+      "Cloudflareへのブラウザ接続の73%は、すでに耐量子暗号で暗号化されているという"
+    ],
+    "body": [
+      {
+        "heading": "8社が政府勧告を後押し",
+        "paragraphs": [
+          "共同声明は短いもので、8社は米政府が出した勧告を強く支持し、組織や政府がインターネット全体で移行を進められるよう支援していくとした。勧告は、NISTが定めた耐量子暗号のアルゴリズムへ移り、移行をできるだけ早く加速するよう求めている。",
+          "Cloudflareのブログによると、勧告の元になったのはNSA（米国家安全保障局）、CISA（米サイバーセキュリティ・インフラストラクチャー安全保障庁）、国家サイバー長官室による共同声明だ。新しい発見が「現在使われている一部の暗号の安全性に影響する」としつつ、直ちに広く脅威になるものではないと評価している。政府の声明の原文は本誌では未確認で、内容はCloudflareの引用に基づく。"
+        ]
+      },
+      {
+        "heading": "Cloudflareは「認証」の移行を急ぐ",
+        "paragraphs": [
+          "Cloudflareは2026年中に社内の認証局など主要部品を耐量子暗号に対応させ、2027年第1四半期に耐量子の証明書（Merkle Tree Certificates）の発行準備を整え、第2四半期には社内外の画面や接続を対応させる計画を示した。2027年中に全製品と社内基盤の移行を終え、重要な取引先にも耐量子暗号の使用を求めるという。",
+          "同社は、通信の中身を守る「暗号化」は先に移行を進めてきたが、相手が本物かを確かめる「認証」は後回しでよいと考えていたと説明する。AIで暗号研究が速まったことで、その前提を見直し、認証の移行を急ぐとしている。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜まず「どこで暗号を使っているか」の棚卸しから",
+        "paragraphs": [
+          "これは本誌の解釈だが、中小企業が自前で暗号方式を入れ替える場面は多くない。実際の移行は、使っているクラウド、CDN、VPN、決済などの提供会社の対応に左右される。だからこそ、自社のどのシステムがどの事業者の暗号に頼っているかを一覧にしておくことが第一歩になる。",
+          "大手が一斉に「急ぐ」と言い始めたことで、取引先から耐量子暗号への対応状況を聞かれる場面も今後増えるとみられる。来年度のIT予算や更新計画に、確認作業の時間を入れておきたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社外とつながるシステム（Web、VPN、メール、決済）と、その提供会社を一覧にする",
+      "主要な提供会社に、耐量子暗号への対応時期を問い合わせる",
+      "Cloudflare利用中なら、ダッシュボードで耐量子暗号化された通信の割合を確認する"
+    ],
+    "service": "fde",
+    "pull": "暗号の入れ替えは、取引先の対応表づくりから始まる。",
+    "editorial_diagram": {
+      "kicker": "共同声明 / Cloudflareの発表",
+      "title": "耐量子暗号への移行で何が動いたか",
+      "lead": "12月2〜3日の発表から、政府・大手8社・Cloudflareの動きを整理した。",
+      "examples": [
+        [
+          "米政府の勧告",
+          "NISTの耐量子暗号標準への移行を、できるだけ早く進めるよう求めた。"
+        ],
+        [
+          "大手8社の共同声明",
+          "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleが勧告を強く支持した。"
+        ],
+        [
+          "Cloudflareの前倒し",
+          "全製品の完全移行を2029年から2027年に早める。重要な取引先にも対応を求める。"
+        ]
+      ],
+      "note": "OpenAIが掲載した共同声明（2026年12月2日）とCloudflareの発表（12月3日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "wide": "/assets/illustrations/2026-12-04-story-1-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-1-diagram-mobile.webp",
+      "alt": "米政府の勧告：NISTの耐量子暗号標準への移行を、できるだけ早く進めるよう求めた。、大手8社の共同声明：Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleが勧告を強く支持した。、Cloudflareの前倒し：全製品の完全移行を2029年から2027年に早める。重要な取引先にも対応を求める。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-1-cast.webp",
+    "hero_image_alt": "暗号更新を示す画面に驚く眼鏡のラッコと、首を傾げて尋ねる茶トラ猫、本を読みながら横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-1.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "AWSとAnthropic、自社データセンターでClaudeを動かせる「AWS AI Factories」対応を発表　Bedrockで「Claude Managed Agents」もプレビュー",
+    "category": "業界動向",
+    "source": "Amazon",
+    "published_at": "2026-12-02",
+    "lede": "AWSとAnthropicは12月2日、提携の拡大を発表した。AWSが顧客のデータセンター内に設置・運用する「AWS AI Factories」で、Claudeのモデルを初めて社内（オンプレミス）で動かせるようにする。あわせて、Anthropicのエージェント実行基盤をAWSが運用する「Claude Managed Agents for Amazon Bedrock」のプレビューを始めた。",
+    "links": [
+      "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    ],
+    "keypoints": [
+      "AWS AI Factories上のAmazon Bedrockで、Claudeの推論を顧客のデータセンター内で実行できるようになった",
+      "顧客は場所と電力を用意し、AWSが機器の設置と運用を担う",
+      "Claude Opus、Sonnet、Haiku、Fableなどが対象。Claude CodeやClaude Coworkも、この環境のClaudeにつなげられる",
+      "トルコのAkbank、ブラジルのForlexとPetrobrasが導入を検討している",
+      "Claude Managed Agents for Amazon Bedrockはプレビュー。顧客データはAnthropicと共有しないとしている"
+    ],
+    "body": [
+      {
+        "heading": "データを外に出せない業種向け",
+        "paragraphs": [
+          "AWSによると、AI Factoriesは顧客のデータセンター内にAWSが専用の計算設備を置き、AWSのリージョンと同じ基準で運用する仕組みだ。プロンプトや回答の処理は顧客の施設内で行われ、モデル提供者は顧客のデータにアクセスできず、AWSもモデル提供者も顧客データをモデルの学習に使わないとしている。",
+          "金融、法律、エネルギーなど、データの置き場所に厳しい決まりがある業種を想定する。トルコの銀行Akbankは、国内の規制でシステムとデータの置き場所が決まっているとコメントした。導入を「検討している」段階で、稼働時期や料金は発表に記載がない（未確認）。"
+        ]
+      },
+      {
+        "heading": "エージェントもAWSの中で動かす",
+        "paragraphs": [
+          "Claude Managed Agents for Amazon Bedrockは、Anthropicが調整したエージェントの実行基盤を、AWSが運用するサービスとして提供する。Claudeがコードを書いて実行し、ツールを呼び出しながら長い作業を進め、メモリー機能で前の作業内容を次に引き継ぐ。",
+          "エージェントの実行とメモリー、作業履歴はBedrockが保管し、使うツールや実行するコードは顧客のAWSアカウント内にとどまる。AWSの運用担当者も作業データにはアクセスできないと説明している。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「社外に出せないからAIは無理」の前提が崩れる",
+        "paragraphs": [
+          "これは本誌の解釈だが、規制業種ではこれまで「データを社外に出せない」ことが生成AI導入の最大の壁だった。最上位級のモデルを自社の施設内で動かす選択肢が大手クラウドから出てきたことで、検討の出発点が変わる。",
+          "ただ、自社データセンターを持つ大企業向けの話で、多くの中小企業にとっての現実解は、契約上の学習不使用やデータの保存場所の指定を確認したうえでクラウドを使うことだ。まず、自社のどのデータが本当に社外に出せないのかを仕分けたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "社内データを「社外クラウド可」「条件付き可」「不可」の3つに仕分ける",
+      "利用中のAIサービスの契約で、学習への不使用とデータ保存場所を確認する",
+      "AWS利用中なら、Managed Agentsのプレビューを機密度の低い業務で試す"
+    ],
+    "service": "fde",
+    "pull": "「社外に出せない」は、もうAIを諦める理由にならない。",
+    "editorial_diagram": {
+      "kicker": "AWSの発表 / Anthropicとの提携拡大",
+      "title": "Claudeを社内で使う2つの新しい選択肢",
+      "lead": "AWSの発表から、オンプレミス実行とエージェント運用の要点を整理した。",
+      "examples": [
+        [
+          "AWS AI Factories",
+          "顧客のデータセンターにAWSが設備を置いて運用し、Claudeの推論を施設内で行う。"
+        ],
+        [
+          "Claude Managed Agents",
+          "Bedrockでプレビュー。エージェントの実行と記憶をAWSが運用し、ツールとコードは顧客の口座に残る。"
+        ],
+        [
+          "想定する利用者",
+          "金融・法律・エネルギーなど。Akbank、Forlex、Petrobrasが導入を検討中。"
+        ]
+      ],
+      "note": "Amazonの発表（2026年12月2日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "wide": "/assets/illustrations/2026-12-04-story-2-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-2-diagram-mobile.webp",
+      "alt": "AWS AI Factories：顧客のデータセンターにAWSが設備を置いて運用し、Claudeの推論を施設内で行う。、Claude Managed Agents：Bedrockでプレビュー。エージェントの実行と記憶をAWSが運用し、ツールとコードは顧客の口座に残る。、想定する利用者：金融・法律・エネルギーなど。Akbank、Forlex、Petrobrasが導入を検討中。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-2-cast.webp",
+    "hero_image_alt": "社内サーバーの図に驚くラッコと、画面を指して尋ねる猫、読書を装い横目で聞くアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-2.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "開発AI「Devin」のCognition、評価額780億ドルで30億ドル超を調達　年換算売上は9億ドル弱から14億ドル超に",
+    "category": "業界動向",
+    "source": "Cognition",
+    "published_at": "2026-12-03",
+    "lede": "ソフトウェア開発を代行するAI「Devin」を手がける米Cognitionは12月3日、評価額780億ドルで30億ドルを超える資金を調達したと発表した。9月の前回調達から、年換算の売上は9億ドル弱から14億ドル超に伸びたという。",
+    "links": [
+      "https://cognition.com/blog/cognition-at-78b"
+    ],
+    "keypoints": [
+      "Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenirが主導した",
+      "9月以降、Devinが作って取り込まれた変更（PR）は1日あたり95%増えたという",
+      "Devinの作業の約20%がセキュリティ関連で、セキュリティ診断はこの2か月で5倍になったとしている",
+      "資金は「同僚チームのように働くAI」とソフトウェアの安全確保に充てる",
+      "数字はいずれも同社の発表値で、第三者による確認はない"
+    ],
+    "body": [
+      {
+        "heading": "売上と利用が急拡大",
+        "paragraphs": [
+          "Cognitionによると、前回の9月の調達以降、Devinが作成して取り込まれた変更は1日あたり95%増え、年換算の売上は9億ドル近くから14億ドル超になった。新製品の「Devin Bots」と「Devin Security 2.0」を投入し、Devinの作業コストを最大40%下げたとしている。",
+          "利用企業としてNVIDIA、Goldman Sachs、Citi、Mercedes-Benz、NASAなどを挙げた。Citiは1万4,000人の技術者にDevinを導入したという。いずれも同社の発表で、導入の条件や算定方法の詳細は記載がない。"
+        ]
+      },
+      {
+        "heading": "「同僚」としてのAIと安全対策に投資",
+        "paragraphs": [
+          "同社は今後の重点として2つを挙げた。1つは、作業を1つずつ頼むアシスタントではなく、ソフトウェアの一領域を受け持つ「同僚チーム」として働くAI。Devin Botsが、AndroidアプリをiOS版と同じ機能に保ったり、不具合報告を修正まで持っていったりしている例を紹介した。",
+          "もう1つはソフトウェアの安全確保だ。AIが脆弱性を見つける力が上がり、攻撃者もそれを使うとして、セキュリティ分野の機能と人員を増やすという。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜開発AIは「道具」から「担当者」へ",
+        "paragraphs": [
+          "これは本誌の解釈だが、評価額の大きさ以上に注目したいのは、AIに「領域ごと任せる」使い方を前面に出した点だ。不具合の受付から修正までをAIが受け持つなら、人の役割は優先順位を決め、結果を確かめることに移る。",
+          "自社で開発AIを試すときも、まずは影響範囲の小さい領域を1つ決め、AIの成果を誰がどう確認するかを先に決めておくと、任せる範囲を広げやすい。"
+        ]
+      }
+    ],
+    "actions": [
+      "開発の中で、AIに丸ごと任せられそうな小さな領域を1つ選ぶ",
+      "AIが作った変更を誰がどの基準で確認するかを決めておく",
+      "セキュリティ診断をAIで定期実行する運用を検討する"
+    ],
+    "service": "fde",
+    "pull": "AIに頼むのは作業か、それとも担当か。",
+    "editorial_diagram": {
+      "kicker": "Cognitionの発表",
+      "title": "3か月で変わったCognitionの数字",
+      "lead": "9月の前回調達からの変化を、同社の発表値で整理した。",
+      "examples": [
+        [
+          "評価額と調達額",
+          "評価額780億ドルで30億ドル超を調達。Founders Fundなど5社が主導した。"
+        ],
+        [
+          "年換算の売上",
+          "9億ドル近くから14億ドル超に。Devinの取り込まれた変更は1日あたり95%増。"
+        ],
+        [
+          "セキュリティ",
+          "作業の約20%がセキュリティ関連。診断の実行数は2か月で5倍になった。"
+        ]
+      ],
+      "note": "Cognitionの発表（2026年12月3日）から編集部が図にしたもの。数字は同社の発表値です。",
+      "source_url": "https://cognition.com/blog/cognition-at-78b",
+      "wide": "/assets/illustrations/2026-12-04-story-3-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-3-diagram-mobile.webp",
+      "alt": "評価額と調達額：評価額780億ドルで30億ドル超を調達。Founders Fundなど5社が主導した。、年換算の売上：9億ドル近くから14億ドル超に。Devinの取り込まれた変更は1日あたり95%増。、セキュリティ：作業の約20%がセキュリティ関連。診断の実行数は2か月で5倍になった。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-3-cast.webp",
+    "hero_image_alt": "開発AIの成長を示す図に驚くラッコと、手を上げて尋ねる茶トラ猫、本を読みながら横目で見守るアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-3.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "Gemini API、会話の途中でルールやツールを差し替えられる機能をプレビュー公開　キャッシュを保ったまま、追加料金なし",
+    "category": "ツール更新",
+    "source": "Google",
+    "published_at": "2026-12-03",
+    "lede": "Googleは12月3日、Gemini APIのInteractions APIで、会話の途中にシステム指示や使えるツールを変更できる機能のプレビュー提供を始めた。これまでの会話をキャッシュしたまま新しいルールを足せるため、長く動くAIエージェントの費用と待ち時間を抑えられるという。",
+    "links": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    ],
+    "keypoints": [
+      "会話の任意の時点で「system_input」を送ると、最上位のシステム指示と同じ重みで扱われ、利用者のメッセージより優先される",
+      "それまでの会話はキャッシュされたままで、全履歴を読み直す必要がない",
+      "ツールはadded_tools・removed_toolsで追加・削除できる。対象は関数ツールのみで、MCPサーバーのツールは未対応",
+      "別料金はなく、system_inputのトークンは通常の入力料金で課金される",
+      "全Gemini 4モデルのInteractions API（v1beta）で公開プレビュー"
+    ],
+    "body": [
+      {
+        "heading": "これまでの2つの回避策",
+        "paragraphs": [
+          "Googleによると、長く動くエージェントでは途中でルールや権限、使えるツールが変わることが多いが、これまではシステム指示やツールを変えるとキャッシュが無効になった。開発者は、新しい指示を利用者のメッセージとして送る（重みが弱く、利用者がまねできる）か、指示を書き換えて全履歴を処理し直す（費用と遅延が増える）かを選ぶしかなかった。",
+          "新機能では、利用者の入力の直前にsystem_inputを1回置ける。追加した指示はその後も有効で、別の話題のルールは同時に効き、矛盾する場合は新しい指示が優先される。履歴にも順番どおり記録されるため、後から確認しやすい。"
+        ]
+      },
+      {
+        "heading": "使い方と注意点",
+        "paragraphs": [
+          "Googleは用途として、会話の途中で分かった契約内容や利用上限の反映、認証後に書き込み系のツールを有効にする権限の切り替え、外部サービスが止まったときにツールを一時的に外す運用などを挙げた。",
+          "一方で、system_inputはモデルの振る舞いを導くもので、関数の呼び出しは引き続きサーバー側で必ず権限を確認すること、外部や利用者から来た信頼できない内容をsystem_inputに入れないことを求めている。Gemini Enterprise Agent Platformへの対応は近く予定という。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜権限の切り替えをAIに任せきりにしない",
+        "paragraphs": [
+          "これは本誌の解釈だが、業務でエージェントを動かすと「承認前は読むだけ、承認後は書き込みも可」といった段階的な権限が必ず必要になる。今回の機能はそれを安く実装しやすくする。",
+          "ただしGoogle自身が書くとおり、AIへの指示は安全装置ではない。操作の可否はアプリ側で判定し、AIへの指示は「説明」と考えるのが安全だ。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社のエージェントで、途中で変わるルールや権限を洗い出す",
+      "書き込みや送信などの操作は、サーバー側で権限確認する設計か点検する",
+      "Gemini 4を使っているなら、長い会話でキャッシュ率と費用の変化を測る"
+    ],
+    "service": "fde",
+    "pull": "AIへの指示は説明。止める仕組みはアプリ側に置く。",
+    "editorial_diagram": {
+      "kicker": "Googleの発表 / Gemini API",
+      "title": "会話の途中で変えられるようになった3つのこと",
+      "lead": "Googleの発表から、新機能でできることを整理した。",
+      "examples": [
+        [
+          "ルールを足す",
+          "system_inputで指示を追加。最上位の指示と同じ重みで、利用者のメッセージより優先される。"
+        ],
+        [
+          "ツールを入れ替える",
+          "added_tools・removed_toolsで関数を追加・削除。MCPサーバーのツールは未対応。"
+        ],
+        [
+          "費用を抑える",
+          "それまでの会話はキャッシュ料金のまま。機能自体の別料金はない。"
+        ]
+      ],
+      "note": "Googleの発表（2026年12月3日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "wide": "/assets/illustrations/2026-12-04-story-4-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-4-diagram-mobile.webp",
+      "alt": "ルールを足す：system_inputで指示を追加。最上位の指示と同じ重みで、利用者のメッセージより優先される。、ツールを入れ替える：added_tools・removed_toolsで関数を追加・削除。MCPサーバーのツールは未対応。、費用を抑える：それまでの会話はキャッシュ料金のまま。機能自体の別料金はない。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-4-cast.webp",
+    "hero_image_alt": "会話の記憶を残して道具を交換する仕組みに驚くラッコと、指をさして尋ねる茶トラ猫、読書のふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-4.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "OpenAI、SpaceXと新たに合意しGrok Build（旧Cursor）へのモデル提供を継続　8月の打ち切り方針を撤回、「Astra」も利用拡大へ",
+    "category": "業界動向",
+    "source": "OpenAI",
+    "published_at": "2026-12-02",
+    "lede": "OpenAIは12月2日、SpaceXと新たな契約を結び、SpaceX傘下の開発ツール「Grok Build」（旧Cursor）でOpenAIのモデルを引き続き使えるようにすると発表した。8月にはCursorへのモデル提供を打ち切る方針を示していたが、これを改めた。",
+    "links": [
+      "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+    ],
+    "keypoints": [
+      "新契約で、Grok BuildでのOpenAIモデルの提供を続ける",
+      "上位モデル「Astra」も、より多くの開発者と企業が使えるようにするという",
+      "モデルと出力の使い方について、より強い保護策を契約に盛り込んだ",
+      "OpenAIは8月28日、SpaceXによる買収を受けて提供を11月12日で終える方針を示していた",
+      "11月12日には提供を一時延長していた"
+    ],
+    "body": [
+      {
+        "heading": "打ち切りから一転",
+        "paragraphs": [
+          "OpenAIは8月28日の発表で、SpaceXが利用規約を守るか確信できないとして、Cursorへのモデル提供契約を終える方針を示し、停止日を11月12日としていた。11月12日には、その期限を越えて一時的に提供を延ばすと更新していた。",
+          "12月2日の更新では、SpaceXと新しい合意に達し、Grok BuildでOpenAIのモデルを使い続けられるようにするとした。合意には、モデルと出力の使い方に関するより強い保護策が含まれる。契約の条件や期間の詳細は公表されていない（未確認）。"
+        ]
+      },
+      {
+        "heading": "Astraの提供も広げる",
+        "paragraphs": [
+          "OpenAIは、今回の合意で上位モデルAstraの利用も、より多くの開発者と企業に広げるとしている。8月時点では、Cursorに今後のモデルは提供しない方針だった。",
+          "CursorはSpaceXの傘下に入り、本誌12月2日号で伝えたとおり、名称をGrok Buildに統一している。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜開発ツールは「使えるモデル」が突然変わりうる",
+        "paragraphs": [
+          "これは本誌の解釈だが、今回の件は、開発ツールとAIモデルの提供会社が別々の場合、会社同士の関係しだいで使えるモデルが変わりうることを示した。結果的に継続となったが、3か月以上、利用者は先行きが見えない状態に置かれた。",
+          "業務で開発AIを使う場合は、特定のモデルや特定のツールが使えなくなったときの代わりを、平時に一度試しておくと安心だ。"
+        ]
+      }
+    ],
+    "actions": [
+      "チームで使う開発ツールと、その中で使っているモデルを一覧にする",
+      "主力モデルが使えなくなった場合の代替モデルを一度試しておく",
+      "Grok Build利用中なら、利用できるOpenAIモデルの一覧を確認する"
+    ],
+    "service": "fde",
+    "pull": "ツールとモデルの組み合わせは、契約一つで変わる。",
+    "editorial_diagram": {
+      "kicker": "OpenAIの発表",
+      "title": "Cursor／Grok Buildへの提供をめぐる経緯",
+      "lead": "OpenAIの発表と更新から、3つの時点を整理した。",
+      "examples": [
+        [
+          "8月28日",
+          "SpaceXによる買収を受け、Cursorへの提供を11月12日で終える方針を示した。"
+        ],
+        [
+          "11月12日",
+          "期限を越えて、提供を一時的に延長すると更新した。"
+        ],
+        [
+          "12月2日",
+          "SpaceXと新たに合意。Grok Buildへの提供を続け、Astraの利用も広げる。"
+        ]
+      ],
+      "note": "OpenAIの発表（2026年8月28日、12月2日更新）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+      "wide": "/assets/illustrations/2026-12-04-story-5-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-5-diagram-mobile.webp",
+      "alt": "8月28日：SpaceXによる買収を受け、Cursorへの提供を11月12日で終える方針を示した。、11月12日：期限を越えて、提供を一時的に延長すると更新した。、12月2日：SpaceXと新たに合意。Grok Buildへの提供を続け、Astraの利用も広げる。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-5-cast.webp",
+    "hero_image_alt": "モデル提供の継続を示す紙に驚くラッコと、首をかしげる猫、読書しながら横目で様子をうかがうアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-5.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "NVIDIA、新しいオープンモデル群「Nemotron 4」を予告　最初のSuperは2027年初め、小型の判断用モデルやモデルのリスク評価基準も",
+    "category": "新モデル発表",
+    "source": "NVIDIA",
+    "published_at": "2026-12-01",
+    "lede": "NVIDIAは12月1日、米ワシントンで開いたGTCで、オープンモデルの新シリーズ「Nemotron 4」を発表した。最初の「Nemotron 4 Super」は2027年初めに公開する予定。あわせて、80億パラメーターの判断用モデル「Nemotron 3.5 Decision」や、モデルのリスクを評価する「Model Risk Bench」も示した。",
+    "links": [
+      "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+    ],
+    "keypoints": [
+      "Nemotron 4は、長いコーディングや知的作業をこなすエージェント向けのオープンなマルチモーダルモデル群",
+      "Nemotron 4 Superはコーディング・数学・多言語で最大5倍の処理量を実現するとし、2027年初めに公開予定。UltraとLightningが続く",
+      "Nemotron 3.5 Decisionは80億パラメーター。書類の分類やツールの選択などの判断を速く安く行う。12月中旬公開予定",
+      "Model Risk BenchにはMicrosoft、Cisco、Hugging Face、MITREなどが協力した",
+      "医療向けのCodonFM 5Bは公開済み。ロボット向けGR00T 2なども更新した"
+    ],
+    "body": [
+      {
+        "heading": "エージェント向けの新しい構造",
+        "paragraphs": [
+          "NVIDIAによると、Nemotron 4は新しい構造で、扱う文脈が長くなってもエージェントの速度を保ち、GPU1台あたりでより多くの利用者に対応できる。データセットや学習環境はBaseten、Mistral、NAVER、Perplexityなど「Nemotron連合」の参加企業と共同で整える。今回、ReversingLabsやVeracodeなどセキュリティ企業、CognitionやDatabricksなども連合に加わった。",
+          "同社は、CrowdStrikeやMicrosoft、Salesforceなどが自社データでNemotronを追加学習し、精度が最大60%上がり、推論が最大3倍速くなったと報告しているとした。いずれも同社の発表値で、条件の詳細は記載がない。"
+        ]
+      },
+      {
+        "heading": "小さな「判断役」とリスク評価",
+        "paragraphs": [
+          "Nemotron 3.5 Decisionは、文書やチケットの分類、使うモデルやツールの選択、提案された操作が基準を満たすかといった判断を担う小型モデルだ。難しい判断は大きなモデルや人に回すべきかも見極める。重みが公開され、社内でもクラウドでも動かせる。",
+          "Model Risk Benchは、サイバーセキュリティ、データ保護、人とAIのやり取り、偏りなどの観点でモデルの安全性を評価するための枠組みとしている。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜大きいモデルの前に「仕分け役」を置く",
+        "paragraphs": [
+          "これは本誌の解釈だが、Nemotron 3.5 Decisionのような小型の判断用モデルは、問い合わせの振り分けや承認が必要かの判定など、AI活用の入口で費用を下げる役に向く。全部を最上位モデルに投げる設計は、利用が増えるほどコストが膨らむ。",
+          "どの判断を小さなモデルで済ませ、どこから大きなモデルや人に回すか。その線引きを業務ごとに決めておくことが、AIの運用費を抑える近道になる。"
+        ]
+      }
+    ],
+    "actions": [
+      "AIに投げている依頼のうち、分類や振り分けだけで済むものを洗い出す",
+      "判断を人に回す基準（金額、例外、顧客区分など）を文章にしておく",
+      "Nemotron 3.5 Decisionの公開後、振り分け業務で小さく試す"
+    ],
+    "service": "fde",
+    "pull": "すべてを最上位モデルに渡すと、費用は利用とともに膨らむ。",
+    "editorial_diagram": {
+      "kicker": "NVIDIAの発表 / GTC Washington, D.C.",
+      "title": "NVIDIAが示した3つのオープンな道具",
+      "lead": "NVIDIAの発表から、企業向けの3つを整理した。",
+      "examples": [
+        [
+          "Nemotron 4 Super",
+          "エージェント向けの新シリーズ第1弾。最大5倍の処理量をうたい、2027年初めに公開予定。"
+        ],
+        [
+          "Nemotron 3.5 Decision",
+          "80億パラメーターの判断用モデル。分類や振り分けを担い、12月中旬に公開予定。"
+        ],
+        [
+          "Model Risk Bench",
+          "モデルのリスクを評価する枠組み。Microsoftなどが協力した。"
+        ]
+      ],
+      "note": "NVIDIAの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "wide": "/assets/illustrations/2026-12-04-story-6-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-6-diagram-mobile.webp",
+      "alt": "Nemotron 4 Super：エージェント向けの新シリーズ第1弾。最大5倍の処理量をうたい、2027年初めに公開予定。、Nemotron 3.5 Decision：80億パラメーターの判断用モデル。分類や振り分けを担い、12月中旬に公開予定。、Model Risk Bench：モデルのリスクを評価する枠組み。Microsoftなどが協力した。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-6-cast.webp",
+    "hero_image_alt": "新モデルを示す図に驚くラッコと、指を差して尋ねる茶トラ猫、読書のふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-6.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "Ai2、写真から奥行きや向きを読み取るオープンなAI「Molmo 3」を公開　4Bと8B、学習データとコードも配布",
+    "category": "新モデル発表",
+    "source": "Ai2",
+    "published_at": "2026-12-03",
+    "lede": "米非営利研究機関のAi2は12月3日、画像と言葉を扱うAIの新版「Molmo 3」を公開した。物までの距離や面の向き、別の角度から見た同じ点の位置などを読み取れるのが特徴で、4Bと8Bの2サイズの重みに加え、学習データとコードも配布する。",
+    "links": [
+      "https://huggingface.co/blog/allenai/molmo3"
+    ],
+    "keypoints": [
+      "画像内の物の距離、面の向き、複数の視点での同じ点の対応を推定できる",
+      "言葉で指定した物を、点・領域（マスク）・3Dの枠で示せる",
+      "8Bは点ごとの奥行き推定の評価で83.0を記録し、Gemini 4 Argonの62.0を上回ったという",
+      "11の新しいデータセットと11の評価基準も公開した",
+      "ライセンスの種類は発表文に記載がなく未確認"
+    ],
+    "body": [
+      {
+        "heading": "「何があるか」から「どこにあるか」へ",
+        "paragraphs": [
+          "Ai2によると、従来の画像AIは写真の内容を説明できても、物までの距離や、ある点が別の角度から見えるかといった立体的な理解が苦手だった。Molmo 3はこうした空間の理解を1つのモデルにまとめ、たとえばやかんの写真から、つかむ場所と動かす方向を示せるという。",
+          "Ai2の評価では、8Bは点ごとの奥行き推定（Depth-Eval）で83.0、Gemini 4 Argonは62.0だった。一方、言葉で指定した物を指し示す評価ではGemini 4 Argonの89.0に対し86.8、専用の領域抽出モデルSAM 3に一部の評価で及ばないなど、すべてで上回るわけではないとしている。"
+        ]
+      },
+      {
+        "heading": "ロボットへの応用も",
+        "paragraphs": [
+          "Molmo 3を、見て動作を決めるロボット制御の土台に使うと、4Bは同程度の規模のQwenのモデルと標準的な操作の評価で同等で、空間的に難しい作業ではより良い結果だったという。",
+          "重みのほか、学習データ、学習コード、点の指示と領域抽出に対応したvLLM向けの実装も公開した。Ai2が1週間続けたオープン研究の公開企画「Beyond the Model」の最後の発表となる。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜現場写真の「位置」を読むAIが手元で動く",
+        "paragraphs": [
+          "これは本誌の解釈だが、物流、建設、製造の現場では「写真に何が写っているか」より「どこに、どの向きで置かれているか」が知りたい場面が多い。数十億パラメーター級の小さなモデルで立体的な理解ができれば、社内のサーバーで現場写真を扱う選択肢が広がる。",
+          "まずは公開デモで、自社の現場写真に近い画像を試し、どこまで実用的かを見極めるのがよい。"
+        ]
+      }
+    ],
+    "actions": [
+      "現場写真で「位置」や「向き」の確認に時間を使っている業務を挙げる",
+      "公開デモで、自社に近い写真の距離・向きの推定を試す",
+      "商用で使う前に、モデルとデータのライセンス条件を確認する"
+    ],
+    "pull": "写真のAIは「何が」から「どこに」へ進んだ。",
+    "editorial_diagram": {
+      "kicker": "Ai2の発表",
+      "title": "Molmo 3が写真から読み取れること",
+      "lead": "Ai2の発表から、新しくできるようになった3つを整理した。",
+      "examples": [
+        [
+          "奥行きと向き",
+          "物までの距離や面の向きを推定。8Bは奥行き評価で83.0（Gemini 4 Argonは62.0）。"
+        ],
+        [
+          "複数の視点",
+          "別の角度の写真で同じ点を探し、隠れていて見えない場合も判断する。"
+        ],
+        [
+          "物の指し示し",
+          "言葉で指定した物を、点・領域・3Dの枠で示す。"
+        ]
+      ],
+      "note": "Ai2の発表（2026年12月3日）から編集部が図にしたもの。評価値はAi2によるものです。",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3",
+      "wide": "/assets/illustrations/2026-12-04-story-7-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-7-diagram-mobile.webp",
+      "alt": "奥行きと向き：物までの距離や面の向きを推定。8Bは奥行き評価で83.0（Gemini 4 Argonは62.0）。、複数の視点：別の角度の写真で同じ点を探し、隠れていて見えない場合も判断する。、物の指し示し：言葉で指定した物を、点・領域・3Dの枠で示す。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-7-cast.webp",
+    "hero_image_alt": "写真の奥行きを示す画面に驚くラッコと首をかしげて指す猫、読書のふりで横目を向けるアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-7.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "安川電機、両手で作業する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売　15軸、カメラと力覚センサーを内蔵",
+    "category": "新モデル発表",
+    "source": "安川電機",
+    "published_at": "2026-12-01",
+    "lede": "安川電機は12月1日、人のように両手を使う作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を始めた。左右各7軸の腕と腰の旋回軸の計15軸を持ち、胴体のカメラと各軸のトルクセンサーで対象物の位置や力加減を捉えながら作業する。",
+    "links": [
+      "https://www.yaskawa.co.jp/newsrelease/product/1850260"
+    ],
+    "keypoints": [
+      "左右各7軸の腕と腰部旋回1軸の計15軸。可搬質量は片腕10kg、最大リーチは1091mm",
+      "胴体に内蔵したカメラの「視覚」と、各軸のトルクセンサーの「力覚」を組み合わせる",
+      "新開発のトルクセンサーで、衝突時の反応を速めた",
+      "コントローラー「YNX1000」にAI実行環境を標準搭載し、他社の技術も取り込める",
+      "価格はオープン。12月2〜4日のROBONEXT2026（インテックス大阪）に出展"
+    ],
+    "body": [
+      {
+        "heading": "熟練者の両手作業を自動化",
+        "paragraphs": [
+          "安川電機は、労働力不足の中で熟練者の技能をどう引き継ぐかが製造業の課題になっているとし、両手を自在に使える双腕ロボットの作業力と、AIによる状況判断を組み合わせたと説明する。片手で物を押さえながら、もう一方の手で組み立てや差し込みをするといった作業を、今の作業環境を大きく変えずに自動化することを目指す。",
+          "従来の双腕ロボットで課題だった動作の教え込み（ティーチング）の複雑さは、MOTOMAN NEXTの経路計画機能で軽くした。主な用途は梱包や組み立てなどを想定する。"
+        ]
+      },
+      {
+        "heading": "AIを後から足せるロボット",
+        "paragraphs": [
+          "コントローラーにはAIの実行環境を標準で載せ、外部の技術も取り込めるオープンな仕組みにした。安川電機が提供する機能に加えて、世界の最新技術や顧客・パートナーの独自技術を組み込み、自動化できる範囲を広げるとしている。",
+          "販売開始は12月1日で、価格はオープン。具体的にどのAIモデルや機能が初期搭載されるかの詳細は発表文に記載がない（未確認）。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜「教え込み」が減ると、ロボット導入の相手が変わる",
+        "paragraphs": [
+          "これは本誌の解釈だが、中小の工場でロボット導入が進まない理由の一つは、動きを教え込む専門人材がいないことだ。カメラと力覚で状況に合わせて動き、教え込みの手間を減らす方向は、多品種少量の現場ほど効く。",
+          "導入を考えるなら、まず「両手でしかできない作業」がどれだけあるか、その作業に熟練者がどれだけ時間を使っているかを数えておくと、投資判断がしやすくなる。"
+        ]
+      }
+    ],
+    "actions": [
+      "両手を使う組み立て・梱包作業の工数を工程ごとに数える",
+      "熟練者にしかできない作業と、その理由を書き出す",
+      "ROBONEXT2026などの展示で、実機の動作と教え込みの手間を確かめる"
+    ],
+    "service": "recruitment",
+    "pull": "ロボット導入の壁は、機械より「教える人」にあった。",
+    "editorial_diagram": {
+      "kicker": "安川電機の発表",
+      "title": "双腕AIロボットの3つの特長",
+      "lead": "安川電機の発表から、新製品の要点を整理した。",
+      "examples": [
+        [
+          "15軸の両腕",
+          "左右各7軸と腰の旋回軸。片腕10kgを運べ、最大リーチは1091mm。"
+        ],
+        [
+          "視覚と力覚",
+          "胴体のカメラと各軸のトルクセンサーで、位置の変化や力加減に対応する。"
+        ],
+        [
+          "AI実行環境",
+          "コントローラーYNX1000に標準搭載。外部のAI技術も取り込める。"
+        ]
+      ],
+      "note": "安川電機の発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+      "wide": "/assets/illustrations/2026-12-04-story-8-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-8-diagram-mobile.webp",
+      "alt": "15軸の両腕：左右各7軸と腰の旋回軸。片腕10kgを運べ、最大リーチは1091mm。、視覚と力覚：胴体のカメラと各軸のトルクセンサーで、位置の変化や力加減に対応する。、AI実行環境：コントローラーYNX1000に標準搭載。外部のAI技術も取り込める。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-8-cast.webp",
+    "hero_image_alt": "双腕ロボットの図に驚くラッコと首をかしげる茶トラ猫の隣で、アザラシが読書しながら横目で様子をうかがう。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-8.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "Google、Search ConsoleでAI検索からのクリック数とクリック率を確認可能に　AI OverviewsとAI Modeが対象、世界で提供",
+    "category": "ツール更新",
+    "source": "Google",
+    "published_at": "2026-12-01",
+    "lede": "Googleは12月1日、サイト運営者向けのSearch Consoleで、AI OverviewsやAI ModeといったAI検索機能からのクリック数とクリック率を、表示回数と並べて確認できるようにした。世界のサイトが対象。AI検索で表示された質問の傾向を話題ごとにまとめる「クエリグループ」なども順次提供する。",
+    "links": [
+      "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+    ],
+    "keypoints": [
+      "AI検索機能からのクリック数とクリック率を、表示回数と一緒に見られるようになった",
+      "AI検索で表示された質問を話題ごとにまとめる「クエリグループ」は数週間かけて提供",
+      "話題ごとにAI検索での表示割合がわかる「AIインプレッションシェア」も追加する",
+      "検索の「優先ソース」とDiscoverの「フォロー」を「Favorites」に統合した",
+      "Googleによると、AI検索機能からのクリックの約3分の1は、過去1年に検索から訪れていないサイトへのものだという"
+    ],
+    "body": [
+      {
+        "heading": "AI検索での見え方を数字で",
+        "paragraphs": [
+          "これまでサイト運営者は、AI検索機能に自社のページがどれだけ表示され、どれだけクリックされたかを個別に把握しにくかった。今回からSearch Consoleで、AI OverviewsやAI Modeからのクリック数とクリック率を表示回数と並べて確認できる。",
+          "Googleは、AI検索機能で毎日表示されているサイトの50%は、検索全体よりAI検索機能からのクリック率の方が高いとしている。同社の集計で、算出方法の詳細は記載がない。"
+        ]
+      },
+      {
+        "heading": "読者とのつながりを強める機能も",
+        "paragraphs": [
+          "検索の「優先ソース」とDiscoverの「フォロー」を「Favorites」にまとめ、利用者がお気に入りにした発信元の記事が、トップニュースやAI検索機能、Discoverで見つけやすくなる。既存の設定は自動でFavoritesに移る。",
+          "米国、カナダ、インド、ブラジルで提供していた「Search profile」は世界に広げ、条件を満たす発信者や媒体が登録できるようにした。Web・SNS・動画をまとめて成果を見られる画面も導入する。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜AI検索対策を「感覚」から「数字」へ",
+        "paragraphs": [
+          "これは本誌の解釈だが、AI検索でどれだけ見られ、選ばれているかが測れるようになったことで、記事やサービスページの改善を数字で回せるようになる。AI検索で表示されても読まれていないページは、回答に足りない情報があるのかもしれない。",
+          "まずは今月と来月のAI検索からのクリック率を記録し、どの質問の話題で自社が出ているかを把握するところから始めたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "Search ConsoleでAI検索機能からのクリック数とクリック率を確認する",
+      "クリック率の低いページの見出しと要点を見直す",
+      "クエリグループの提供後、自社が表示される質問の話題を一覧にする"
+    ],
+    "service": "crm",
+    "pull": "AI検索で選ばれているかが、ようやく数字で見える。",
+    "editorial_diagram": {
+      "kicker": "Googleの発表 / Search Console",
+      "title": "AI検索での見え方を測る3つの新しい数字",
+      "lead": "Googleの発表から、サイト運営者向けの新機能を整理した。",
+      "examples": [
+        [
+          "AI検索からのクリック",
+          "AI OverviewsとAI Modeからのクリック数とクリック率。世界で提供を開始した。"
+        ],
+        [
+          "クエリグループ",
+          "AI検索で表示された質問を話題ごとにまとめる。数週間かけて提供。"
+        ],
+        [
+          "AIインプレッションシェア",
+          "話題ごとに、AI検索でどれだけ表示されているかの割合を示す。"
+        ]
+      ],
+      "note": "Googleの発表（2026年12月1日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "wide": "/assets/illustrations/2026-12-04-story-9-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-9-diagram-mobile.webp",
+      "alt": "AI検索からのクリック：AI OverviewsとAI Modeからのクリック数とクリック率。世界で提供を開始した。、クエリグループ：AI検索で表示された質問を話題ごとにまとめる。数週間かけて提供。、AIインプレッションシェア：話題ごとに、AI検索でどれだけ表示されているかの割合を示す。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-9-cast.webp",
+    "hero_image_alt": "検索分析のグラフに驚く眼鏡のラッコと、画面を指して尋ねる茶トラ猫、読書しながら横目で様子をうかがうアザラシ。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-9.png"
+  },
+  {
+    "updated_at": "2026-12-04",
+    "verified_at": "2026-12-04",
+    "article_kind": "news",
+    "title": "Vercel、AI開発キット「AI SDK 7.1」を公開　動作中のエージェントへの追加指示や、どのモデルでも使えるbash・Web取得ツール",
+    "category": "ツール更新",
+    "source": "Vercel",
+    "published_at": "2026-12-03",
+    "lede": "Vercelは12月3日、AIアプリ開発用のライブラリ「AI SDK」の7.1を公開した。長く動くエージェントを実運用で管理するための機能を加え、動作中のエージェントへの修正指示、多数のツールの扱い、途中のエラーからの復旧、処理全体の追跡などに対応した。",
+    "links": [
+      "https://vercel.com/blog/ai-sdk-7-1"
+    ],
+    "keypoints": [
+      "Cline、Cursor、fx、GitHub Copilot、Grok Buildの5つの開発エージェントを同じ仕組みで扱えるようになった",
+      "動作中のエージェントに、修正指示や次の依頼を差し込める",
+      "特定のモデルに依存しないbashツールとWeb取得ツールを追加した",
+      "選択・点数・はい／いいえなどの判断を型付きで返すexperimental_decideを追加",
+      "今後は毎月の小規模更新と年1回（6月）の大型更新に固定。AI SDK 5のサポートは2026年末で終了"
+    ],
+    "body": [
+      {
+        "heading": "9分野の機能追加",
+        "paragraphs": [
+          "Vercelによると、7.1は9つの分野で機能を追加した。Claude CodeやCodexなどの開発エージェントを1つのAPIで動かすHarnessAgentに、5つの対応先が加わり、Codexでは実行中の作業に追加のメッセージを送れるようになった。",
+          "このほか、文章や画像の生成をまとめて後で受け取るバッチ処理、音声の読み上げ・文字起こし・翻訳のストリーミング、必要なときにツールを探して使う仕組み、動画生成の非同期処理、エラー時の再試行などを加えた。中断しても続きから再開できるエージェントは、1回の実行を1本の記録（OpenTelemetryのトレース）で追えるようになった。"
+        ]
+      },
+      {
+        "heading": "更新の予定を固定",
+        "paragraphs": [
+          "AI SDKは今後、1月を除く毎月1日に最も近い月曜日に小規模な更新を出し、大型更新は年1回、6月に出す。前の大型版は1年間すべての不具合修正を受け、その後6か月は重大なセキュリティ修正のみとなる。",
+          "これに伴い、AI SDK 5のサポートは2026年末で、AI SDK 6のサポートは2027年6月1日で終わる。"
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "heading": "Lakkanの視点｜AI SDK 5を使っているなら年内に計画を",
+        "paragraphs": [
+          "これは本誌の解釈だが、今回いちばん実務に効くのは、サポート期間が明文化された点だ。AI SDK 5を使い続けている案件は、あと1か月足らずで修正が届かなくなる。",
+          "新機能では、動作中のエージェントに口を挟める「ステアリング」が、人が途中で方向を直す運用に向く。長い作業をAIに任せる画面を作るなら、止める・直すボタンを最初から設計に入れておきたい。"
+        ]
+      }
+    ],
+    "actions": [
+      "自社の案件で使っているAI SDKのバージョンを確認する",
+      "AI SDK 5の案件は、年内に移行の見積もりと日程を決める",
+      "長い作業をAIに任せる画面に、途中で止める・直す操作を入れる"
+    ],
+    "service": "fde",
+    "pull": "サポート期限は、新機能より先に確かめる。",
+    "editorial_diagram": {
+      "kicker": "Vercelの発表",
+      "title": "AI SDK 7.1で押さえたい3つの変更",
+      "lead": "Vercelの発表から、開発現場に関係の深い変更を整理した。",
+      "examples": [
+        [
+          "ステアリング",
+          "動作中のエージェントに、修正指示や次の依頼を差し込める。"
+        ],
+        [
+          "共通ツール",
+          "どのモデルでも使えるbashとWeb取得のツールを追加した。"
+        ],
+        [
+          "更新とサポート",
+          "毎月の小規模更新と年1回の大型更新に固定。AI SDK 5は2026年末でサポート終了。"
+        ]
+      ],
+      "note": "Vercelの発表（2026年12月3日）から編集部が図にしたもの。図は模式表現です。",
+      "source_url": "https://vercel.com/blog/ai-sdk-7-1",
+      "wide": "/assets/illustrations/2026-12-04-story-10-diagram-wide.webp",
+      "mobile": "/assets/illustrations/2026-12-04-story-10-diagram-mobile.webp",
+      "alt": "ステアリング：動作中のエージェントに、修正指示や次の依頼を差し込める。、共通ツール：どのモデルでも使えるbashとWeb取得のツールを追加した。、更新とサポート：毎月の小規模更新と年1回の大型更新に固定。AI SDK 5は2026年末でサポート終了。"
+    },
+    "hero_image": "/assets/illustrations/2026-12-04-story-10-cast.webp",
+    "hero_image_alt": "動作中の処理に指示を加える画面にラッコが驚き、猫が手を上げ、読書中のアザラシが横目で見ている。",
+    "hero_image_credit": "編集イメージ / AI生成（Racco・むちむち猫・アザラシ）",
+    "social_image": "/assets/og/2026-12-04-story-10.png"
+  }
+]

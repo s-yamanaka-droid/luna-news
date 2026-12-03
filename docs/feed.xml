@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>米大手8社、耐量子暗号への早期移行を求める米政府勧告を「強く支持」　Cloudflareは完全移行を2029年から2027年に前倒し</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-1/</guid>
+    <description>Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日、量子コンピューターでも解読されにくい「耐量子暗号」への移行を急ぐよう求める米政府の勧告を強く支持する共同声明を出した。Cloudflareは翌3日、自社の全製品を耐量子暗号へ移す期限を2029年から2027年に早めると発表した。</description>
+  </item>
+  <item>
+    <title>AWSとAnthropic、自社データセンターでClaudeを動かせる「AWS AI Factories」対応を発表　Bedrockで「Claude Managed Agents」もプレビュー</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-2/</guid>
+    <description>AWSとAnthropicは12月2日、提携の拡大を発表した。AWSが顧客のデータセンター内に設置・運用する「AWS AI Factories」で、Claudeのモデルを初めて社内（オンプレミス）で動かせるようにする。あわせて、Anthropicのエージェント実行基盤をAWSが運用する「Claude Managed Agents for Amazon Bedrock」のプレビューを始めた。</description>
+  </item>
+  <item>
+    <title>開発AI「Devin」のCognition、評価額780億ドルで30億ドル超を調達　年換算売上は9億ドル弱から14億ドル超に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-3/</guid>
+    <description>ソフトウェア開発を代行するAI「Devin」を手がける米Cognitionは12月3日、評価額780億ドルで30億ドルを超える資金を調達したと発表した。9月の前回調達から、年換算の売上は9億ドル弱から14億ドル超に伸びたという。</description>
+  </item>
+  <item>
+    <title>Gemini API、会話の途中でルールやツールを差し替えられる機能をプレビュー公開　キャッシュを保ったまま、追加料金なし</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-4/</guid>
+    <description>Googleは12月3日、Gemini APIのInteractions APIで、会話の途中にシステム指示や使えるツールを変更できる機能のプレビュー提供を始めた。これまでの会話をキャッシュしたまま新しいルールを足せるため、長く動くAIエージェントの費用と待ち時間を抑えられるという。</description>
+  </item>
+  <item>
+    <title>OpenAI、SpaceXと新たに合意しGrok Build（旧Cursor）へのモデル提供を継続　8月の打ち切り方針を撤回、「Astra」も利用拡大へ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-5/</guid>
+    <description>OpenAIは12月2日、SpaceXと新たな契約を結び、SpaceX傘下の開発ツール「Grok Build」（旧Cursor）でOpenAIのモデルを引き続き使えるようにすると発表した。8月にはCursorへのモデル提供を打ち切る方針を示していたが、これを改めた。</description>
+  </item>
+  <item>
+    <title>NVIDIA、新しいオープンモデル群「Nemotron 4」を予告　最初のSuperは2027年初め、小型の判断用モデルやモデルのリスク評価基準も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-6/</guid>
+    <description>NVIDIAは12月1日、米ワシントンで開いたGTCで、オープンモデルの新シリーズ「Nemotron 4」を発表した。最初の「Nemotron 4 Super」は2027年初めに公開する予定。あわせて、80億パラメーターの判断用モデル「Nemotron 3.5 Decision」や、モデルのリスクを評価する「Model Risk Bench」も示した。</description>
+  </item>
+  <item>
+    <title>Ai2、写真から奥行きや向きを読み取るオープンなAI「Molmo 3」を公開　4Bと8B、学習データとコードも配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-7/</guid>
+    <description>米非営利研究機関のAi2は12月3日、画像と言葉を扱うAIの新版「Molmo 3」を公開した。物までの距離や面の向き、別の角度から見た同じ点の位置などを読み取れるのが特徴で、4Bと8Bの2サイズの重みに加え、学習データとコードも配布する。</description>
+  </item>
+  <item>
+    <title>安川電機、両手で作業する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売　15軸、カメラと力覚センサーを内蔵</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-8/</guid>
+    <description>安川電機は12月1日、人のように両手を使う作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を始めた。左右各7軸の腕と腰の旋回軸の計15軸を持ち、胴体のカメラと各軸のトルクセンサーで対象物の位置や力加減を捉えながら作業する。</description>
+  </item>
+  <item>
+    <title>Google、Search ConsoleでAI検索からのクリック数とクリック率を確認可能に　AI OverviewsとAI Modeが対象、世界で提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-9/</guid>
+    <description>Googleは12月1日、サイト運営者向けのSearch Consoleで、AI OverviewsやAI ModeといったAI検索機能からのクリック数とクリック率を、表示回数と並べて確認できるようにした。世界のサイトが対象。AI検索で表示された質問の傾向を話題ごとにまとめる「クエリグループ」なども順次提供する。</description>
+  </item>
+  <item>
+    <title>Vercel、AI開発キット「AI SDK 7.1」を公開　動作中のエージェントへの追加指示や、どのモデルでも使えるbash・Web取得ツール</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-04/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-10/</guid>
+    <description>Vercelは12月3日、AIアプリ開発用のライブラリ「AI SDK」の7.1を公開した。長く動くエージェントを実運用で管理するための機能を加え、動作中のエージェントへの修正指示、多数のツールの扱い、途中のエラーからの復旧、処理全体の追跡などに対応した。</description>
+  </item>
+  <item>
     <title>Google、リアルタイム音声AI「Gemini 4 Live」と同時通訳の「Gemini 4 Live Translate」を発表　70超の言語に対応、最初の応答は0.39秒に</title>
     <link>https://nowonair.vercel.app/articles/2026-12-03/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-02/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-6/</guid>
     <description>AWSは12月1日、AIでセキュリティ作業を自動で進めるサービス「AWS Continuum」の対象を広げると発表した。悪意あるパッケージの混入を防ぐ機能や、AWS・Azure・Google Cloudで動くAIエージェントを見つけ出す機能を加え、エージェントを守るWAFのルールや、監査用の証拠を集める「AWS Assurance」も一般提供した。</description>
-  </item>
-  <item>
-    <title>SHIFT、AIが警告を一次分析する次世代SOCサービス「SOC-AQ」を開始　影響範囲の把握や対応依頼まで支援を広げる</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-7/</guid>
-    <description>SHIFTは12月1日、AIとセキュリティの専門家が協力して企業のセキュリティ運用を支える次世代SOCサービス「SOC-AQ」の提供を始めたと発表した。AIが警告（アラート）を一次分析して対応の要否を見分け、監視・分析・通知にとどまらず、影響範囲の把握や対応の支援までを担うとしている。</description>
-  </item>
-  <item>
-    <title>AWS、AIエージェントにできることを規則で縛る「AWS Greenlight」をプレビュー提供　エージェントごとのIAMや、モデルを自動で選ぶBedrockのルーティングも</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-8/</guid>
-    <description>AWSは12月1日、社内の方針や手順をAIエージェントが守るべき規則に変え、エージェントの外側からその規則を強制する「AWS Greenlight」をプレビュー提供すると発表した。エージェント1つずつに身元を持たせる「IAM for agents」や、依頼ごとに使うモデルを選ぶAmazon Bedrockの新機能もあわせて示した。</description>
-  </item>
-  <item>
-    <title>IBM、文書の画像を構造化データに変える小型モデル「Granite Docling V2」を公開　2Bと500Mの2種類、Apache 2.0</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-9/</guid>
-    <description>IBMのDoclingチームは11月30日、文書のページ画像を1回の処理で構造化された文書に変換する小型の視覚言語モデル「Granite Docling V2」を公開した。精度重視の2Bと、より速い500Mの2種類で、Apache 2.0ライセンスでHugging Faceから入手できる。</description>
-  </item>
-  <item>
-    <title>リクルート、好みの画像を選ぶと住まいのプランをAIで作る無料アプリ「おうちメーカー by SUUMO」を提供開始　外観・内観・間取りを生成、iOS向け</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-10/</guid>
-    <description>リクルートは11月30日、注文住宅を検討する人向けに、好みの外観や内観の写真を選ぶだけで生成AIが住まいのプランを作る無料アプリ「おうちメーカー by SUUMO」の提供を始めた。外観・内観・間取りのイメージを作り、変えたい点を言葉で伝えて描き直せる。iOS向けで、画像生成にはGoogle Cloudの「Gemini 3.1 Flash Image（Nano Banana 2）」を使う。</description>
-  </item>
-  <item>
-    <title>Anthropic、次世代モデルの事前学習を少なくとも6週間延期　アモデイCEOがエッセイで公表、安全対策へさらに100人超を移す</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-1/</guid>
-    <description>AnthropicのDario Amodei CEOは11月30日、自身のサイトで公開したエッセイ「We Must Pace the Frontier, Part 2」で、次のモデルの事前学習を11月から1月へ、少なくとも6週間遅らせたと明らかにした。あわせて、AI開発のペースを法律で管理するための5つの原則を提案した。</description>
-  </item>
-  <item>
-    <title>OpenAI、「人が未来の主導権を保つべき」と安全方針を公表　超知能の能力に段階的な上限、能力指標perplexityの推移も公開へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-2/</guid>
-    <description>OpenAIは11月30日、Sam Altman氏とGreg Brockman氏の連名で「People must remain in control of the future」を公開し、超知能の能力に人間との比較で段階的な上限を設けるべきだとする考えを示した。人間の主導権を手放す形で超知能を作るくらいなら、作らない方がよいとしている。</description>
-  </item>
-  <item>
-    <title>AWS、AIエージェントと人が共同編集する文書・表計算・スライド「Quick Docs／Sheets／Slides」を発表　Docsは12月、SheetsとSlidesは2027年1月にプレビュー</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-3/</guid>
-    <description>AWSは11月30日、業務向けAIワークスペース「AWS Quick」に、文書作成の「Quick Docs」、表計算の「Quick Sheets」、プレゼン資料の「Quick Slides」を加えると発表した。人とAIエージェントがクラウド上で一緒に作業する前提で作られ、Quick Docsは12月、残る2つは2027年1月にプレビュー提供を始める。</description>
-  </item>
-  <item>
-    <title>Apple、Siri AIの回答にAP・CNN・BBCなど報道機関の記事を活用　回答に出典リンク、日本語にも対応</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-4/</guid>
-    <description>Appleは11月30日、AP通信、CNN、BBCなどの報道機関と商業的な提携を結び、Siri AIの回答に各社の記事を取り込むと発表した。過去の記事とリアルタイムの報道を、一般的な知識を答える機能に組み込み、回答には出典へのリンクを付ける。</description>
-  </item>
-  <item>
-    <title>Google、検索などの利用履歴を生成AIの学習に使わない設定を追加　履歴は残したまま学習だけ除外、数カ月かけて世界で提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-5/</guid>
-    <description>Googleは11月30日、「検索サービスの履歴（Search Services History）」に新しい設定を加えると発表した。履歴をオンにしたまま、Google検索・マップ・ショッピングでの今後の利用内容を生成AIモデルの学習に使わないよう選べる。</description>
-  </item>
-  <item>
-    <title>Salesforce、AWSのAI作業環境「AWS Quick」向けプラグインをベータ公開　TableauとInformaticaは一般提供、AWSのエージェントはSlackへ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-01/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-01/story-6/</guid>
-    <description>Salesforceは11月30日、AWSの年次イベントre:Inventに合わせ、AWSのAI作業環境「AWS Quick」からSalesforceのデータや操作を使えるプラグインをベータ版で公開したと発表した。あわせて、AWSの監視・FinOpsのエージェントとKiroをSlackで使える連携も一般提供した。</description>
   </item>
 </channel>
 </rss>
