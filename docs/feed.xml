@@ -7,6 +7,60 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>富士通、既存のLLMを変換して推論を約10倍速くする「Fujitsu Kozuchi PHOTON」を発表　フルスクラッチの国産35Bモデルや、機密を外に出さないLLM使い分け技術も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-1/</guid>
+    <description>富士通は12月4日、Transformerベースのオープンウェイトモデルを独自の構造に変換し、長文を扱う推論の処理量を約10倍に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表した。この構造でゼロから学習した350億パラメータの国産LLMと、社内のLLMと外部AIを安全に使い分ける技術「Fujitsu Kozuchi Multi LLM Orchestrator」もあわせて公開し、実証実験を始める。</description>
+  </item>
+  <item>
+    <title>NEC、Anthropicの「Claude Code」を使ったシステム刷新サービスを12月に開始　日本総研への先行適用でコーディングとテストの工数を約70%削減</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-2/</guid>
+    <description>NECは12月4日、Anthropicの「Claude Code」と、その拡張機能「Code Modernization Plugin」を使い、古い業務システムの分析からコード変換、テストまでをAIで支援するモダナイゼーションサービスを12月から提供すると発表した。日本総合研究所への先行適用では、従来の手法に比べて工数を約70%減らし、期間を3分の1に縮めたという。</description>
+  </item>
+  <item>
+    <title>OpenAI、カリフォルニア州と州・地方の職員向けにAI提供で合意　ChatGPT Enterpriseを月額の基本料なし、利用料半額で</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-3/</guid>
+    <description>OpenAIは12月4日、カリフォルニア州と、州や市・郡など地方の行政職員がOpenAIのAIツールを使えるようにする州全体の契約を結んだと発表した。対象の行政機関は「ChatGPT Enterprise」を1人あたりの月額基本料なしで使え、利用料は50%引きになる。最低席数や支出額の約束もいらない。</description>
+  </item>
+  <item>
+    <title>パナソニック コネクト、CMの放映前審査をAIで支援する「AI広告審査サポートサービス」を開始　薬機法などのリスク箇所を29分の通販番組でも平均15分で抽出</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-4/</guid>
+    <description>パナソニック コネクトは12月2日、放送局などがCMの放映前に行う表現の審査をAIで支援する「AI広告審査サポートサービス」の提供を始めた。動画をクラウドにアップロードすると、映像・テロップ・音声を解析し、業界の自主基準や薬機法、景品表示法などに触れるおそれのある箇所と、事実確認が必要な箇所を抜き出してレポートする。</description>
+  </item>
+  <item>
+    <title>Microsoft、音声文字起こしAI「MAI Transcribe 2.5」を公開　65言語・1万語の専門用語指定に対応、1時間の音声を6秒未満で処理し料金は1時間0.10ドル</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-5/</guid>
+    <description>Microsoftは音声文字起こしモデルの新版「MAI Transcribe 2.5」を公開した。65言語に対応し、製品名や薬品名などの専門用語を最大1万語まで指定して聞き取りの精度を上げられる。1時間の音声を6秒未満で処理し、料金は音声1時間あたり0.10ドル。Microsoft Foundry、OpenRouter、Vercelなどで使える。</description>
+  </item>
+  <item>
+    <title>アリババのQwenチーム、次世代モデル「Qwen4-35B-A3B」を公開　画像・動画も読めて100万トークンを扱えるMoE、Apache 2.0で配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-6/</guid>
+    <description>アリババのQwenチームは、次世代モデル「Qwen4」の最初のモデル「Qwen4-35B-A3B」をHugging Faceで公開した。テキスト・画像・動画を入力でき、100万トークンの文脈を扱えるMixture-of-Experts（MoE）モデルで、1トークンあたりに使うパラメータは約38億と軽い。ライセンスはApache 2.0。</description>
+  </item>
+  <item>
+    <title>Google Labs、AIと一緒に2D・3Dゲームを作る「Pillowfort」を試験公開　日本など7か国で18歳以上から、手描きのスケッチから始めることも</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-7/</guid>
+    <description>Google Labsは12月3日、AIと一緒に遊べる2D・3Dゲームを作り、共有できる試験的なWebツール「Pillowfort」を公開した。Gemini 4ファミリーで作られ、アイデアや手描きのスケッチから始めて、画面上に丸をつけたり書き込んだりして修正を指示できる。米国、インド、日本など7か国で18歳以上から順次使えるようにする。</description>
+  </item>
+  <item>
+    <title>Mistral AI、車の衝突時の変形を数秒で予測する物理AIモデル「Crashtral」をプレビュー公開　4万回の衝突シミュレーションで学習、重みは2027年1月に公開予定</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-8/</guid>
+    <description>仏Mistral AIは、車が正面衝突したときに車体がどう変形するかを数秒で予測する物理の基盤モデル「Mistral Crash Dynamics（通称Crashtral）」を発表した。8車種・4万回以上の衝突シミュレーションで学習し、ミリ単位の精度で変形を予測するという。現在は早期プレビューで、重みは2027年1月にHugging Faceで公開する予定だ。</description>
+  </item>
+  <item>
+    <title>博報堂、対話しながら利用者の「深層欲求」を探るAIエージェントのモデルを開発　16の欲求データで思わぬ商品を提案、試作「もしもカタログ」も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-05/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-9/</guid>
+    <description>博報堂は12月4日、ブランドの視点や知識を持たせたAIエージェント「Branded AI Agent」の新モデルとして、雑談のような対話から利用者自身も言葉にできていない欲求を探り、思いがけない商品を提案する「欲求探索モデル」を開発したと発表した。商品向けに調整した試作「もしもカタログ」を11月のフォーラムで限定公開している。</description>
+  </item>
+  <item>
     <title>米大手8社、耐量子暗号への早期移行を求める米政府勧告を「強く支持」　Cloudflareは完全移行を2029年から2027年に前倒し</title>
     <link>https://nowonair.vercel.app/articles/2026-12-04/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-1/</guid>
@@ -101,60 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-03/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-6/</guid>
     <description>Sakana AIは12月3日、創業初期のスタートアップが同社のモデルで開発を始められる「Sakana Startup Program」を始めた。最初のパートナーは投資会社のAntlerで、その投資先企業に1社あたり最大1,500米ドル分のAPIクレジットを6か月間提供する。</description>
-  </item>
-  <item>
-    <title>メルカリ、新しいAIサービスを試せる場「mercari0」を開始　AIが商品を提案する「Q」と、トレカの相場がわかる「T」をベータ提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-7/</guid>
-    <description>メルカリは12月2日、AIを使った新しいサービスをいち早く試してもらう場「mercari0」を始めた。第1弾として、利用履歴をもとにAIが商品を提案する「Q by mercari0」と、トレーディングカードの相場を調べられる「T by mercari0」をベータ版で提供する。</description>
-  </item>
-  <item>
-    <title>三菱地所、人型ロボットによる荷役作業の初期検証を開始　AGIBOTの二足歩行型と車輪型を本社と物流施設で、2027年2月下旬まで</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-8/</guid>
-    <description>三菱地所は12月2日、人型ロボット（ヒューマノイド）で荷物の運搬や受け渡しを行う初期検証を始めたと発表した。TMIP、INSOL-HIGH、芙蓉総合リースと組み、AGIBOT製の二足歩行型と車輪型のロボットを、本社の執務室とグループの物流施設で試す。期間は2026年11月16日から2027年2月下旬までの予定。</description>
-  </item>
-  <item>
-    <title>OpenAI、企業の高性能モデルの利用が7か月で約3倍と報告　業務利用者1人あたりの週の依頼が3.5倍に、ChatGPT BusinessとEnterpriseで分析</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-9/</guid>
-    <description>OpenAIの経済調査チームは12月2日、企業の利用者が高性能な推論モデル（フロンティアモデル）に送る依頼が、7か月前の約3倍になったとする報告を公表した。ChatGPT BusinessとEnterpriseの利用を分析したもので、モデルの性能が上がった分野ほど利用も伸びる傾向があったとしている。</description>
-  </item>
-  <item>
-    <title>AWS、オープンウェイトの推論モデル「Amazon Ergo」を一般提供　ソフトウェア開発とAIエージェント向け、Bedrockで出力100万トークン3ドル</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-1/</guid>
-    <description>AWSは12月1日、ソフトウェア開発やAIエージェントの作業向けに作った自社の推論モデル「Amazon Ergo」を発表した。重み（学習済みのモデルデータ）を公開するオープンウェイト型で、Amazon Bedrockでは一般提供を始めた。Bedrockでの料金は入力100万トークンあたり1ドル、出力は3ドル。</description>
-  </item>
-  <item>
-    <title>OpenAI、AWSとの提携を拡大　サイバー防御向けモデルをBedrockで提供、重要インフラ業種の企業に1社5万ドルのクレジット</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-2/</guid>
-    <description>OpenAIは12月1日、AWSとの協業を広げると発表した。サイバー防御向けのモデルをAmazon Bedrockで提供し、重要インフラなど「エッセンシャルサービス」業種の対象企業に総額最大2,500万ドルのAWSクレジットを用意する。両社の技術者が顧客の現場に入って導入を支援する取り組みも始める。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、細胞が薬などにどう反応するかを予測するオープンモデル「CellGemma」を公開　Gemma 4ベース、Apache 2.0で重みも配布</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-3/</guid>
-    <description>Google DeepMindは12月1日、候補となる治療に対してヒトの細胞がどう反応するかを予測するオープンな基盤モデル「CellGemma」を公開した。Gemma 4 E4Bの構造をもとに5億6400万を超える細胞の状態で学習し、Apache 2.0ライセンスでHugging Faceなどから重みを入手できる。</description>
-  </item>
-  <item>
-    <title>Cursor、「Grok Build」に名称を統一　SpaceX傘下で開発ツールを一本化、エージェント管理画面は作り直してオープンベータ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-4/</guid>
-    <description>SpaceX傘下のSpaceX Super Intelligence（SpaceXSI）は11月30日、AIコーディングツール「Cursor」と自社の「Grok Build」を、Grok Buildの名前に統一すると発表した。CursorはGrok Buildのデスクトップアプリになり、IDEやエージェントのセッション、他社モデルの利用はこれまでどおり使えるという。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、Antigravityに論文のデータ抽出と引用確認のエージェント機能を追加　「Dataset Curator」と「Citation Checker」を公開</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-5/</guid>
-    <description>Google DeepMindは12月1日、エージェント型の開発環境「Google Antigravity」向けの「Scientific Literature」プラグインとして、論文からデータを集めて表にする「Dataset Curator」と、参考文献や引用の正しさを確かめる「Citation Checker」を公開した。オープンアクセスの論文本文を取ってくる「Paper Finder」スキルもあわせて提供する。</description>
-  </item>
-  <item>
-    <title>AWS、AIで脆弱性の発見から修正まで担う「AWS Continuum」を拡張　社内外のAIエージェントを洗い出す機能や、エージェント向けWAFルールも</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-02/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-02/story-6/</guid>
-    <description>AWSは12月1日、AIでセキュリティ作業を自動で進めるサービス「AWS Continuum」の対象を広げると発表した。悪意あるパッケージの混入を防ぐ機能や、AWS・Azure・Google Cloudで動くAIエージェントを見つけ出す機能を加え、エージェントを守るWAFのルールや、監査用の証拠を集める「AWS Assurance」も一般提供した。</description>
   </item>
 </channel>
 </rss>
