@@ -7,6 +7,36 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAIとAnthropic、未公開のAIモデルがネットの暗号の弱点を見つけたと共同声明　自社の耐量子暗号への移行を2027年前半に前倒し</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-06/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-1/</guid>
+    <description>OpenAIとAnthropicは12月5日、両社の研究者が未公開のAIモデルを試す中で、インターネットを守る暗号の一部に弱点を見つけたとする共同声明を出した。差し迫った脅威ではないとしつつ、両社は自社の耐量子暗号（PQC）への移行を数年先から2027年前半に前倒しする。</description>
+  </item>
+  <item>
+    <title>YouTube、完全にAIで作った曲をサブスクの収益分配から外す　AIによる歌声のなりすましを見つける機能もアーティストに提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-06/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-2/</guid>
+    <description>YouTubeは12月4日、完全にAIで作られた曲を、有料サブスクリプションの収益分配の対象から外す変更を順次進めていると公式ブログで発表した。アーティストの歌声をAIでまねた曲を見つける機能も、希望するアーティスト向けに提供する。</description>
+  </item>
+  <item>
+    <title>Multiverse Computing、ロボット向けAI「Ash」を公開　元のモデルを約4割の大きさに圧縮し、Jetsonやラズパイでも動作</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-06/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-3/</guid>
+    <description>スペインのMultiverse Computingは12月4日、ロボットを動かすAIモデル「Ash」をHugging Faceで公開した。Physical Intelligenceの「π0.5」を自社技術で圧縮したもので、パラメータ数を約4割に減らしながら、シミュレーションでの成功率は元のモデルを上回ったとしている。</description>
+  </item>
+  <item>
+    <title>SmartHRの開発チーム、AIエージェント「Devin」で設計の判断記録と仕様書を自動更新　記録の数は導入前の約1.8倍に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-06/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-4/</guid>
+    <description>SmartHRは12月4日、社内の1つの開発チームが、AIエージェント「Devin」を使って、設計の判断理由を残す記録（ADR）と仕様書を最新に保つ運用を始めたと技術ブログで紹介した。導入後88日間で作られた記録は83件で、週あたりの件数は導入前の約1.8倍になったという。</description>
+  </item>
+  <item>
+    <title>サイバーエージェントのタップル、企画担当がAIから社内情報を引ける「TappleDB」を試行　過去の施策や用語をNotionにまとめClaude Codeで参照</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-06/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-5/</guid>
+    <description>サイバーエージェントのマッチングアプリ「タップル」のプロダクトマネージャー（PM）は12月4日、施策を考えるときに使う社内情報をNotionにまとめ、AIから直接参照できるようにする「TappleDB」の構想と試行を技術ブログで紹介した。</description>
+  </item>
+  <item>
     <title>富士通、既存のLLMを変換して推論を約10倍速くする「Fujitsu Kozuchi PHOTON」を発表　フルスクラッチの国産35Bモデルや、機密を外に出さないLLM使い分け技術も</title>
     <link>https://nowonair.vercel.app/articles/2026-12-05/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-1/</guid>
@@ -125,36 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-03/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-1/</guid>
     <description>Googleは12月2日、リアルタイムで会話する音声モデル「Gemini 4 Live」と、話し言葉をそのまま別の言語の音声に訳す「Gemini 4 Live Translate」を発表した。翻訳は70を超える言語に対応し、Geminiアプリや翻訳アプリ、Google Meetなどで順次使えるようになる。</description>
-  </item>
-  <item>
-    <title>OpenAI、常時働くAIアシスタント「dots」をChatGPT Plusにも提供　Salesforceとの連携も拡大、営業の顧客情報を音声で確認</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-2/</guid>
-    <description>OpenAIは12月2日、利用者の代わりに継続的な仕事を引き受けるAIアシスタント「dots」を、ChatGPT Plusでも世界で使えるようにした。同日、Salesforceとの提携拡大も発表し、強化したSalesforceプラグイン（ベータ）で、営業チームが顧客情報を音声で確認し、続きの作業をdotsに任せられるようにした。</description>
-  </item>
-  <item>
-    <title>AWS、社内データの意味をAIエージェントに教える「AWS Context」を一般提供　AthenaはDuckDBで最大2倍速く、Auroraにはデータベースの分岐機能</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-3/</guid>
-    <description>AWSは12月2日、AIエージェントが社内のデータの意味や業務ルールを理解できるようにする「AWS Context」の一般提供を始めた。あわせて、分析サービスAmazon AthenaをDuckDBで動かすプレビューや、Aurora PostgreSQLで本番データベースの分岐を作れるプレビューも発表した。</description>
-  </item>
-  <item>
-    <title>Ai2、画面を見てWebを操作するオープンなAIエージェント「MolmoWeb 2」を公開　4Bから27Bの3サイズ、重みと学習データも配布</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-4/</guid>
-    <description>米国の非営利研究機関Ai2は12月2日、人と同じようにWebページの画面を見て操作するAIエージェント「MolmoWeb 2」を公開した。4Bから27Bまでの3サイズで、モデルの重み、学習データ、学習コード、評価の仕組みまでまとめて配布する。</description>
-  </item>
-  <item>
-    <title>Sakana AI、公式スマホアプリ「Sakana AIアプリ」をiOSとAndroidで公開　Web版チャットと同じ機能を無料で、日本など8地域から</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-5/</guid>
-    <description>Sakana AIは12月2日、公式のスマートフォンアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Webで提供してきた「Sakana Chat」と同じ機能をスマホで使え、ダウンロードも今の機能も無料。今後は有料プランも予定している。</description>
-  </item>
-  <item>
-    <title>Sakana AI、スタートアップ支援「Sakana Startup Program」を開始　初のパートナーはAntler、投資先に最大1,500ドル分のAPIクレジット</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-6/</guid>
-    <description>Sakana AIは12月3日、創業初期のスタートアップが同社のモデルで開発を始められる「Sakana Startup Program」を始めた。最初のパートナーは投資会社のAntlerで、その投資先企業に1社あたり最大1,500米ドル分のAPIクレジットを6か月間提供する。</description>
   </item>
 </channel>
 </rss>
