@@ -7,6 +7,42 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAI、AIモデルで「4次元の滑らかなポアンカレ予想」を否定する証明を公開　論文6本とLeanの形式証明、専門家の検証はこれから</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-1/</guid>
+    <description>OpenAIは12月4日付で、数学の未解決問題「4次元の滑らかなポアンカレ予想」が成り立たないとする論文6本を、自社の数学成果の公開リポジトリに載せた。証明の一部は証明支援ソフトLeanで形式化されているが、論文は査読前で、数学者による検証はまだ始まったばかりだ。</description>
+  </item>
+  <item>
+    <title>Anthropic、自社の事前学習の損失の推移を初めて公開　「損失だけではAIの能力を測れない」と、開発ペースの管理に複数の指標を提案</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-2/</guid>
+    <description>Anthropicの共同創業者で最高科学責任者のJared Kaplan氏は12月4日、AIモデルの事前学習でどれだけ予測が当たるようになったかを示す「損失」の推移グラフを、Claude 1から社内の未公開モデルまで公開した。OpenAIが先月出した、損失を開発ペースの共通の上限に使う案に応えたもので、損失だけでは能力の伸びを見落とすとして、複数の指標を組み合わせるよう提案している。</description>
+  </item>
+  <item>
+    <title>英MI6のメトレウェリ長官、AIの「再帰的自己改善」が目前と警告　開発企業に公開前テストなど3つの要請</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-3/</guid>
+    <description>英国の秘密情報部（SIS、通称MI6）のブレイズ・メトレウェリ長官は12月5日、カタールで開かれた第24回ドーハ・フォーラムで演説し、AIが自らの能力を高める「再帰的自己改善」が目前に迫っていると警告した。AI開発企業には、公開前のテスト受け入れ、防御側の優先、人間による最終判断という3つを求めた。演説全文は英国政府のサイトGOV.UKに掲載されている。</description>
+  </item>
+  <item>
+    <title>Amazon、文章で予測を調整できる時系列モデル「Chronos-3」を公開　2,500万〜15億パラメータの5サイズ、Apache 2.0で無償配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-4/</guid>
+    <description>Amazonの研究チームは12月4日、売上や電力需要などの数値の推移を予測する時系列の基盤モデル「Chronos-3」を公開した。祝日や新店の開業といった予定を文章で伝えると、それを予測に反映できるのが最大の特徴だ。5つのサイズをApache 2.0ライセンスで無償公開している。</description>
+  </item>
+  <item>
+    <title>AIアプリ作成サービス「Anything」、アプリ作成とホスティングを終了　12月11日に編集停止、1月4日に公開アプリも停止</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-5/</guid>
+    <description>話しかけるだけでWebやスマホのアプリをAIが作る米国のサービス「Anything」が、アプリ作成とホスティングの終了を告知した。12月11日に編集画面を止め、2027年1月4日には公開中のアプリもオフラインになる。データを移さないと3月4日に完全に消える。</description>
+  </item>
+  <item>
+    <title>富士通研究所とJAXA、衛星の雨データをAIで補正する共同研究を開始　日本域の初版を2026年度末に目指す</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-07/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-6/</guid>
+    <description>富士通研究所は12月4日、公式技術ブログで、JAXA（宇宙航空研究開発機構）第一宇宙技術部門と、衛星で測った世界の雨のデータをAIで補正する共同研究を2026年度から2カ年で始めたと明らかにした。精度の高い衛星観測を「お手本」にAIが学び、無償で公開されている全球の雨データを補正する。まず日本域で評価し、年度末に初版の提供を目指す。</description>
+  </item>
+  <item>
     <title>OpenAIとAnthropic、未公開のAIモデルがネットの暗号の弱点を見つけたと共同声明　自社の耐量子暗号への移行を2027年前半に前倒し</title>
     <link>https://nowonair.vercel.app/articles/2026-12-06/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-1/</guid>
@@ -119,42 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-04/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-5/</guid>
     <description>OpenAIは12月2日、SpaceXと新たな契約を結び、SpaceX傘下の開発ツール「Grok Build」（旧Cursor）でOpenAIのモデルを引き続き使えるようにすると発表した。8月にはCursorへのモデル提供を打ち切る方針を示していたが、これを改めた。</description>
-  </item>
-  <item>
-    <title>NVIDIA、新しいオープンモデル群「Nemotron 4」を予告　最初のSuperは2027年初め、小型の判断用モデルやモデルのリスク評価基準も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-6/</guid>
-    <description>NVIDIAは12月1日、米ワシントンで開いたGTCで、オープンモデルの新シリーズ「Nemotron 4」を発表した。最初の「Nemotron 4 Super」は2027年初めに公開する予定。あわせて、80億パラメーターの判断用モデル「Nemotron 3.5 Decision」や、モデルのリスクを評価する「Model Risk Bench」も示した。</description>
-  </item>
-  <item>
-    <title>Ai2、写真から奥行きや向きを読み取るオープンなAI「Molmo 3」を公開　4Bと8B、学習データとコードも配布</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-7/</guid>
-    <description>米非営利研究機関のAi2は12月3日、画像と言葉を扱うAIの新版「Molmo 3」を公開した。物までの距離や面の向き、別の角度から見た同じ点の位置などを読み取れるのが特徴で、4Bと8Bの2サイズの重みに加え、学習データとコードも配布する。</description>
-  </item>
-  <item>
-    <title>安川電機、両手で作業する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」を発売　15軸、カメラと力覚センサーを内蔵</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-8/</guid>
-    <description>安川電機は12月1日、人のように両手を使う作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を始めた。左右各7軸の腕と腰の旋回軸の計15軸を持ち、胴体のカメラと各軸のトルクセンサーで対象物の位置や力加減を捉えながら作業する。</description>
-  </item>
-  <item>
-    <title>Google、Search ConsoleでAI検索からのクリック数とクリック率を確認可能に　AI OverviewsとAI Modeが対象、世界で提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-9/</guid>
-    <description>Googleは12月1日、サイト運営者向けのSearch Consoleで、AI OverviewsやAI ModeといったAI検索機能からのクリック数とクリック率を、表示回数と並べて確認できるようにした。世界のサイトが対象。AI検索で表示された質問の傾向を話題ごとにまとめる「クエリグループ」なども順次提供する。</description>
-  </item>
-  <item>
-    <title>Vercel、AI開発キット「AI SDK 7.1」を公開　動作中のエージェントへの追加指示や、どのモデルでも使えるbash・Web取得ツール</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-10/</guid>
-    <description>Vercelは12月3日、AIアプリ開発用のライブラリ「AI SDK」の7.1を公開した。長く動くエージェントを実運用で管理するための機能を加え、動作中のエージェントへの修正指示、多数のツールの扱い、途中のエラーからの復旧、処理全体の追跡などに対応した。</description>
-  </item>
-  <item>
-    <title>Google、リアルタイム音声AI「Gemini 4 Live」と同時通訳の「Gemini 4 Live Translate」を発表　70超の言語に対応、最初の応答は0.39秒に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-03/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-03/story-1/</guid>
-    <description>Googleは12月2日、リアルタイムで会話する音声モデル「Gemini 4 Live」と、話し言葉をそのまま別の言語の音声に訳す「Gemini 4 Live Translate」を発表した。翻訳は70を超える言語に対応し、Geminiアプリや翻訳アプリ、Google Meetなどで順次使えるようになる。</description>
   </item>
 </channel>
 </rss>
