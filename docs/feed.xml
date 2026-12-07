@@ -7,6 +7,54 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>政府のAI・デジタル改革推進会議、「中間整理」を決定　AIが人と同等以上なら原則活用、高性能AIの事業者に事故防止と報告の義務を課す法改正の方向も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-1/</guid>
+    <description>政府のAI・デジタル改革推進会議は12月7日の第2回会合で、「AI・デジタル改革中間整理」と5つの「AI・デジタル改革原則」などを決めた。AIが人と同等以上の水準なら原則として活用する方針を掲げ、「人」を前提にした規制の見直し方針を2027年3月までにまとめる。</description>
+  </item>
+  <item>
+    <title>OpenAI・Microsoft・NVIDIA・Notion、AIの「文脈」を道具をまたいで使える標準づくりで協力　スキルや指示書を一度作れば別のAIでも</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-2/</guid>
+    <description>OpenAI、Microsoft、NVIDIA、Notionの4社は、AIに渡す指示やスキル、知識ベースなどの「文脈」を、別のAIツールでも使えるようにする取り組み「Interoperable Context」を公表した。既存の標準を採用・拡張し、足りない部分は共同で新しい標準を作る。</description>
+  </item>
+  <item>
+    <title>LINEヤフー、トークルームで「@Agent i」を呼べる「お願い」機能を開始　直近300件の会話を読んで要約や予定登録、回答は参加者全員に表示</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-3/</guid>
+    <description>LINEヤフーは12月7日、「LINE」のトークルームでAIエージェント「Agent i」を呼び出し、友だちや家族と一緒に使える「お願い」機能の提供を始めた。直近最大300件のメッセージを参照して、未読の要約や旅行の計画、カレンダー登録などを手伝う。</description>
+  </item>
+  <item>
+    <title>GitHub、複数のAIモデルを自動で使い分ける「Copilot Fusion」を全プランで提供　外部のコーディングエージェント評価で17件中1位、1タスクの費用は約4ドル</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-4/</guid>
+    <description>GitHubは、コーディングエージェントの作業ごとに使うモデルや進め方、考える量を自動で選ぶ「Copilot Fusion」を、GitHub Copilotの全プランで一般提供した。第三者のArtificial Analysisの指標で17のエージェント中1位になり、費用は比較対象より大幅に安かったとしている。</description>
+  </item>
+  <item>
+    <title>Cohere、音声文字起こしAI「Transcribe 2」を公開　日本語を含む14言語、20億パラメータ版と4.5億の軽量版をApache 2.0で配布</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-5/</guid>
+    <description>カナダのCohereは、音声を文字にするAIモデル「Cohere Transcribe 2」と軽量版「Transcribe 2 Nano」を公開した。日本語を含む14言語に対応し、重みはApache 2.0ライセンスでHugging Faceから入手できる。英語の評価では、前の版より誤り率を下げたとしている。</description>
+  </item>
+  <item>
+    <title>UKG調査、AIを使う会社の現場で働くZ世代の58%が「仕事が悪くなった」と離職を予定　経営層の91%は「楽になった」と認識</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-6/</guid>
+    <description>人事・勤怠管理ソフトの米UKGは、Workplace Intelligenceと行った調査で、AIを使う会社で現場の仕事に就くZ世代の58%が、AIで仕事が悪くなったと感じて離職を予定していると発表した。経営層の91%はAIで現場の仕事が楽になったと考えており、認識の差が大きい。</description>
+  </item>
+  <item>
+    <title>川崎重工、高齢者を支えるロボット「Home LEO」を神戸の介護施設で実証　生成AIで会話し、移動の付き添いや生活の記録も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-7/</guid>
+    <description>川崎重工業は12月7日、ヘルスケア向けのソーシャルロボット「Home LEO」の実証を、神戸市の介護付有料老人ホーム「ディアージュ神戸」で始めた。生成AIなどを使った会話、移動の付き添い、生活の記録を試し、見守りや記録の負担を減らして職員が直接のケアに集中できるようにする狙いだ。</description>
+  </item>
+  <item>
+    <title>Hugging Face、AIエージェントの「道具の使い方」に合わせてモデルを調整する小さな追加部品を公開　Codex CLIなど6種類、ツール呼び出しが2割少なく</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-08/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-8/</guid>
+    <description>Hugging Faceは、オープンなモデルを特定のエージェント用ソフト（ハーネス）に合わせて効率よく動かすための追加部品「ハーネスアダプター」を公開した。Codex CLIやOpenCodeなど6種類のハーネス向けで、時間の制約がある課題で解ける割合が上がり、使うトークンやツール呼び出しが減ったという。</description>
+  </item>
+  <item>
     <title>OpenAI、AIモデルで「4次元の滑らかなポアンカレ予想」を否定する証明を公開　論文6本とLeanの形式証明、専門家の検証はこれから</title>
     <link>https://nowonair.vercel.app/articles/2026-12-07/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-07/story-1/</guid>
@@ -107,54 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-05/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-6/</guid>
     <description>アリババのQwenチームは、次世代モデル「Qwen4」の最初のモデル「Qwen4-35B-A3B」をHugging Faceで公開した。テキスト・画像・動画を入力でき、100万トークンの文脈を扱えるMixture-of-Experts（MoE）モデルで、1トークンあたりに使うパラメータは約38億と軽い。ライセンスはApache 2.0。</description>
-  </item>
-  <item>
-    <title>Google Labs、AIと一緒に2D・3Dゲームを作る「Pillowfort」を試験公開　日本など7か国で18歳以上から、手描きのスケッチから始めることも</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-7/</guid>
-    <description>Google Labsは12月3日、AIと一緒に遊べる2D・3Dゲームを作り、共有できる試験的なWebツール「Pillowfort」を公開した。Gemini 4ファミリーで作られ、アイデアや手描きのスケッチから始めて、画面上に丸をつけたり書き込んだりして修正を指示できる。米国、インド、日本など7か国で18歳以上から順次使えるようにする。</description>
-  </item>
-  <item>
-    <title>Mistral AI、車の衝突時の変形を数秒で予測する物理AIモデル「Crashtral」をプレビュー公開　4万回の衝突シミュレーションで学習、重みは2027年1月に公開予定</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-8/</guid>
-    <description>仏Mistral AIは、車が正面衝突したときに車体がどう変形するかを数秒で予測する物理の基盤モデル「Mistral Crash Dynamics（通称Crashtral）」を発表した。8車種・4万回以上の衝突シミュレーションで学習し、ミリ単位の精度で変形を予測するという。現在は早期プレビューで、重みは2027年1月にHugging Faceで公開する予定だ。</description>
-  </item>
-  <item>
-    <title>博報堂、対話しながら利用者の「深層欲求」を探るAIエージェントのモデルを開発　16の欲求データで思わぬ商品を提案、試作「もしもカタログ」も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-9/</guid>
-    <description>博報堂は12月4日、ブランドの視点や知識を持たせたAIエージェント「Branded AI Agent」の新モデルとして、雑談のような対話から利用者自身も言葉にできていない欲求を探り、思いがけない商品を提案する「欲求探索モデル」を開発したと発表した。商品向けに調整した試作「もしもカタログ」を11月のフォーラムで限定公開している。</description>
-  </item>
-  <item>
-    <title>米大手8社、耐量子暗号への早期移行を求める米政府勧告を「強く支持」　Cloudflareは完全移行を2029年から2027年に前倒し</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-1/</guid>
-    <description>Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日、量子コンピューターでも解読されにくい「耐量子暗号」への移行を急ぐよう求める米政府の勧告を強く支持する共同声明を出した。Cloudflareは翌3日、自社の全製品を耐量子暗号へ移す期限を2029年から2027年に早めると発表した。</description>
-  </item>
-  <item>
-    <title>AWSとAnthropic、自社データセンターでClaudeを動かせる「AWS AI Factories」対応を発表　Bedrockで「Claude Managed Agents」もプレビュー</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-2/</guid>
-    <description>AWSとAnthropicは12月2日、提携の拡大を発表した。AWSが顧客のデータセンター内に設置・運用する「AWS AI Factories」で、Claudeのモデルを初めて社内（オンプレミス）で動かせるようにする。あわせて、Anthropicのエージェント実行基盤をAWSが運用する「Claude Managed Agents for Amazon Bedrock」のプレビューを始めた。</description>
-  </item>
-  <item>
-    <title>開発AI「Devin」のCognition、評価額780億ドルで30億ドル超を調達　年換算売上は9億ドル弱から14億ドル超に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-3/</guid>
-    <description>ソフトウェア開発を代行するAI「Devin」を手がける米Cognitionは12月3日、評価額780億ドルで30億ドルを超える資金を調達したと発表した。9月の前回調達から、年換算の売上は9億ドル弱から14億ドル超に伸びたという。</description>
-  </item>
-  <item>
-    <title>Gemini API、会話の途中でルールやツールを差し替えられる機能をプレビュー公開　キャッシュを保ったまま、追加料金なし</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-4/</guid>
-    <description>Googleは12月3日、Gemini APIのInteractions APIで、会話の途中にシステム指示や使えるツールを変更できる機能のプレビュー提供を始めた。これまでの会話をキャッシュしたまま新しいルールを足せるため、長く動くAIエージェントの費用と待ち時間を抑えられるという。</description>
-  </item>
-  <item>
-    <title>OpenAI、SpaceXと新たに合意しGrok Build（旧Cursor）へのモデル提供を継続　8月の打ち切り方針を撤回、「Astra」も利用拡大へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-04/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-04/story-5/</guid>
-    <description>OpenAIは12月2日、SpaceXと新たな契約を結び、SpaceX傘下の開発ツール「Grok Build」（旧Cursor）でOpenAIのモデルを引き続き使えるようにすると発表した。8月にはCursorへのモデル提供を打ち切る方針を示していたが、これを改めた。</description>
   </item>
 </channel>
 </rss>
