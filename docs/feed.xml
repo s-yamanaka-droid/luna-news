@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Google、画像モデル「Nano Banana 3」を公開　写真を背景・物体・文字の層に分けて編集、透明背景や編集できるSVGも出力</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-1/</guid>
+    <description>Googleは12月8日、画像の生成・編集モデル「Nano Banana 3」を公開した。1枚の画像を背景や物体、文字の層に分けて直せるほか、透明背景の画像や編集できるSVGも出せる。GeminiアプリやGoogle検索などで世界向けに順次提供する。</description>
+  </item>
+  <item>
+    <title>政府、日本成長戦略実行計画の案を示す　半導体は2030年に国内生産の売上高15兆円、データセンターは2031年度までに10GW超を追加</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-2/</guid>
+    <description>政府は12月8日の第11回日本成長戦略会議で「日本成長戦略実行計画（案）」を示した。今後おおむね5年間を集中投資期間とし、17の戦略分野で40項目の計画を立てた。半導体では2030年に国内で生産する半導体の売上高15兆円、データセンターは2031年度までに10GW超の追加を目標に掲げる。</description>
+  </item>
+  <item>
+    <title>Anthropic、Claudeで暗号を破る研究を禁止　広く使われる暗号への新しい攻撃手法の開発が対象、Opus 5.5など3モデルで即日適用</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-3/</guid>
+    <description>Anthropicは12月8日、利用ポリシーを改め、Claudeを使って広く使われている暗号を破る新しい手法を開発することなどを禁止した。Claude Opus 5.5、Fable 5.2、Mythos 5.2に即日適用し、セキュリティ研究者向けの認定プログラム参加者も対象に含める。</description>
+  </item>
+  <item>
+    <title>OpenAI、AIで見つけた重大な脆弱性への対応を公表　ExchangeとSharePointの弱点の連鎖をCodexとDaybreakで発見、修正まで各社と調整</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-4/</guid>
+    <description>OpenAIは12月8日、AIを使って見つかった重大な脆弱性への対応の進め方を公表した。セキュリティ企業のSearchlight CyberがCodexと「Daybreak」モデルで、Microsoft ExchangeとSharePointが共通で使うソフトウェアの脆弱性の連鎖を見つけ、Microsoftが更新を公開したという。</description>
+  </item>
+  <item>
+    <title>Canva、新しいAI「Cora」を公開　1つの会話でチラシからキャンペーン一式まで作成、無料・Proプランから世界で提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-5/</guid>
+    <description>Canvaは、これまでの複数のAI機能を1つにまとめた新しいAI「Cora」の提供を始めた。指示を読み取ってCanvaの道具を選び、細かな編集からキャンペーン一式の制作まで進める。無料プランとProプランから世界で順次提供する。</description>
+  </item>
+  <item>
+    <title>Googleアナリティクス、対話で数字の理由を探る「Ask Advisor」をベータ提供　売上の推移や購入率が落ちた段階を質問、英語設定のプロパティに限る</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-6/</guid>
+    <description>Googleは12月8日、Googleアナリティクスで、対話しながら数字の変化とその理由を調べられる「Ask Advisor」を紹介した。Geminiの機能を使ったエージェント型の機能で、現在は英語設定のプロパティ向けにベータ版として提供している。</description>
+  </item>
+  <item>
+    <title>Supabase、AIエージェントに渡す権限をプロジェクト単位で絞れるように　危険なSQLや有料の操作の前に確認、接続した人の権限に連動</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-7/</guid>
+    <description>データベースサービスのSupabaseは12月8日、MCP経由でつなぐAIエージェントの権限を、プロジェクト単位で絞れるようにした。エージェントは接続した人と同じ権限で動き、データを壊すSQLや有料の操作の前には確認を求める。まずはn8n Cloudなどで使え、ClaudeやCodexの標準接続への対応は予定段階だ。</description>
+  </item>
+  <item>
+    <title>Cloudflare、サイトの更新情報を検索・AIサービスへ共有する設定を導入　ページの中身は渡さず、既存サイトは2027年1月15日から初期設定でオン</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-8/</guid>
+    <description>Cloudflareは12月8日、利用サイトのページが存在するか、読み込めるか、更新されたかといった情報を、検索サービスやAIサービスに共有する設定を導入した。ページの中身は共有しない。新しく登録するサイトは同日から、既存サイトは2027年1月15日から初期設定で有効になり、それまでにオフにもできる。</description>
+  </item>
+  <item>
+    <title>三井物産グローバルロジスティクス、データXの「kpiee」で顧客別・組織別の損益を分析　物量や人員などのデータも一元化し、拠点の報告をAIで要約</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-9/</guid>
+    <description>データXは12月8日、三井物産グローバルロジスティクスがAI経営管理システム「kpiee」を導入したと発表した。財務データと、物量・人員数・面積などのデータを一元化し、顧客別・事業区分別・組織別に損益を分析できるようにする。</description>
+  </item>
+  <item>
+    <title>AGRIST、茨城の自社農場にAI収穫ロボット10台を2027年春から導入予定　キュウリとピーマンで複数台の協調運用と人との分担を検証</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-09/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-10/</guid>
+    <description>農業ロボットのAGRISTは12月8日、茨城県常総市の自社農場で、AIを載せた収穫ロボットなど計10台を2027年春から順次導入する予定だと発表した。キュウリとピーマンの栽培棟で、複数台の協調運用や、人とロボットの作業分担を検証する。</description>
+  </item>
+  <item>
     <title>政府のAI・デジタル改革推進会議、「中間整理」を決定　AIが人と同等以上なら原則活用、高性能AIの事業者に事故防止と報告の義務を課す法改正の方向も</title>
     <link>https://nowonair.vercel.app/articles/2026-12-08/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-06/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-1/</guid>
     <description>OpenAIとAnthropicは12月5日、両社の研究者が未公開のAIモデルを試す中で、インターネットを守る暗号の一部に弱点を見つけたとする共同声明を出した。差し迫った脅威ではないとしつつ、両社は自社の耐量子暗号（PQC）への移行を数年先から2027年前半に前倒しする。</description>
-  </item>
-  <item>
-    <title>YouTube、完全にAIで作った曲をサブスクの収益分配から外す　AIによる歌声のなりすましを見つける機能もアーティストに提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-06/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-2/</guid>
-    <description>YouTubeは12月4日、完全にAIで作られた曲を、有料サブスクリプションの収益分配の対象から外す変更を順次進めていると公式ブログで発表した。アーティストの歌声をAIでまねた曲を見つける機能も、希望するアーティスト向けに提供する。</description>
-  </item>
-  <item>
-    <title>Multiverse Computing、ロボット向けAI「Ash」を公開　元のモデルを約4割の大きさに圧縮し、Jetsonやラズパイでも動作</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-06/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-3/</guid>
-    <description>スペインのMultiverse Computingは12月4日、ロボットを動かすAIモデル「Ash」をHugging Faceで公開した。Physical Intelligenceの「π0.5」を自社技術で圧縮したもので、パラメータ数を約4割に減らしながら、シミュレーションでの成功率は元のモデルを上回ったとしている。</description>
-  </item>
-  <item>
-    <title>SmartHRの開発チーム、AIエージェント「Devin」で設計の判断記録と仕様書を自動更新　記録の数は導入前の約1.8倍に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-06/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-4/</guid>
-    <description>SmartHRは12月4日、社内の1つの開発チームが、AIエージェント「Devin」を使って、設計の判断理由を残す記録（ADR）と仕様書を最新に保つ運用を始めたと技術ブログで紹介した。導入後88日間で作られた記録は83件で、週あたりの件数は導入前の約1.8倍になったという。</description>
-  </item>
-  <item>
-    <title>サイバーエージェントのタップル、企画担当がAIから社内情報を引ける「TappleDB」を試行　過去の施策や用語をNotionにまとめClaude Codeで参照</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-06/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-06/story-5/</guid>
-    <description>サイバーエージェントのマッチングアプリ「タップル」のプロダクトマネージャー（PM）は12月4日、施策を考えるときに使う社内情報をNotionにまとめ、AIから直接参照できるようにする「TappleDB」の構想と試行を技術ブログで紹介した。</description>
-  </item>
-  <item>
-    <title>富士通、既存のLLMを変換して推論を約10倍速くする「Fujitsu Kozuchi PHOTON」を発表　フルスクラッチの国産35Bモデルや、機密を外に出さないLLM使い分け技術も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-1/</guid>
-    <description>富士通は12月4日、Transformerベースのオープンウェイトモデルを独自の構造に変換し、長文を扱う推論の処理量を約10倍に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表した。この構造でゼロから学習した350億パラメータの国産LLMと、社内のLLMと外部AIを安全に使い分ける技術「Fujitsu Kozuchi Multi LLM Orchestrator」もあわせて公開し、実証実験を始める。</description>
-  </item>
-  <item>
-    <title>NEC、Anthropicの「Claude Code」を使ったシステム刷新サービスを12月に開始　日本総研への先行適用でコーディングとテストの工数を約70%削減</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-2/</guid>
-    <description>NECは12月4日、Anthropicの「Claude Code」と、その拡張機能「Code Modernization Plugin」を使い、古い業務システムの分析からコード変換、テストまでをAIで支援するモダナイゼーションサービスを12月から提供すると発表した。日本総合研究所への先行適用では、従来の手法に比べて工数を約70%減らし、期間を3分の1に縮めたという。</description>
-  </item>
-  <item>
-    <title>OpenAI、カリフォルニア州と州・地方の職員向けにAI提供で合意　ChatGPT Enterpriseを月額の基本料なし、利用料半額で</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-3/</guid>
-    <description>OpenAIは12月4日、カリフォルニア州と、州や市・郡など地方の行政職員がOpenAIのAIツールを使えるようにする州全体の契約を結んだと発表した。対象の行政機関は「ChatGPT Enterprise」を1人あたりの月額基本料なしで使え、利用料は50%引きになる。最低席数や支出額の約束もいらない。</description>
-  </item>
-  <item>
-    <title>パナソニック コネクト、CMの放映前審査をAIで支援する「AI広告審査サポートサービス」を開始　薬機法などのリスク箇所を29分の通販番組でも平均15分で抽出</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-4/</guid>
-    <description>パナソニック コネクトは12月2日、放送局などがCMの放映前に行う表現の審査をAIで支援する「AI広告審査サポートサービス」の提供を始めた。動画をクラウドにアップロードすると、映像・テロップ・音声を解析し、業界の自主基準や薬機法、景品表示法などに触れるおそれのある箇所と、事実確認が必要な箇所を抜き出してレポートする。</description>
-  </item>
-  <item>
-    <title>Microsoft、音声文字起こしAI「MAI Transcribe 2.5」を公開　65言語・1万語の専門用語指定に対応、1時間の音声を6秒未満で処理し料金は1時間0.10ドル</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-5/</guid>
-    <description>Microsoftは音声文字起こしモデルの新版「MAI Transcribe 2.5」を公開した。65言語に対応し、製品名や薬品名などの専門用語を最大1万語まで指定して聞き取りの精度を上げられる。1時間の音声を6秒未満で処理し、料金は音声1時間あたり0.10ドル。Microsoft Foundry、OpenRouter、Vercelなどで使える。</description>
-  </item>
-  <item>
-    <title>アリババのQwenチーム、次世代モデル「Qwen4-35B-A3B」を公開　画像・動画も読めて100万トークンを扱えるMoE、Apache 2.0で配布</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-05/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-05/story-6/</guid>
-    <description>アリババのQwenチームは、次世代モデル「Qwen4」の最初のモデル「Qwen4-35B-A3B」をHugging Faceで公開した。テキスト・画像・動画を入力でき、100万トークンの文脈を扱えるMixture-of-Experts（MoE）モデルで、1トークンあたりに使うパラメータは約38億と軽い。ライセンスはApache 2.0。</description>
   </item>
 </channel>
 </rss>
