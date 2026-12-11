@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAI、「GPT-6.3 Astra」を公開　ChatGPTの利用上限は前版の3倍、API料金は据え置き</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-1/</guid>
+    <description>OpenAIは12月11日、新しいモデル「GPT-6.3 Astra」を公開し、ChatGPTとCodexでPlus・Pro・Business・Edu・Enterpriseの利用者に順次提供を始めた。Plus・Pro・BusinessのChatGPTでの利用上限はGPT-6.2 Astraの3倍になり、APIの料金は据え置いた。Astraとして初めて、動きと音を直接認識できるという。</description>
+  </item>
+  <item>
+    <title>Google Cloud、業務向け「Gemini エージェント」の段階的な世界展開を開始　Claudeも管理者の許可で利用可能に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-2/</guid>
+    <description>Google Cloudは米国時間12月9日、企業向けの「Gemini エージェント」について、規模を問わず組織が使えるよう世界で段階的な展開を始めたと発表した。ウェブとモバイルから順に提供し、デスクトップアプリは「まもなく」としている。AnthropicのClaude Opus 5.5とSonnet 5.5も、管理者が有効にすれば当日から使える。</description>
+  </item>
+  <item>
+    <title>Anthropic、AIのリスク評価を2点で引き上げ　次の最先端モデルの事前学習を1月まで遅らせる</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-3/</guid>
+    <description>Anthropicは12月10日、8月に公表したリスク報告書を2点で更新した。AIが意図と違う目標で動くことによる壊滅的なリスクの評価を「非常に低い」から「低い」に、AIの研究開発の自動化によるリスクを「低い」から「不確か」に変えた。次の最先端モデルの事前学習は1月まで遅らせる。</description>
+  </item>
+  <item>
+    <title>三井不動産、警備ロボットとAIカメラの新しい警備体制を8拠点で順次導入　日本橋三井タワーなど</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-4/</guid>
+    <description>三井不動産は12月10日、警備ロボットとAIカメラを使った新しい警備体制を、日本橋三井タワー・三井二号館をはじめとする8拠点で順次導入すると発表した。AIカメラが通常と異なる動きを検知して知らせ、防災センターと警備スタッフが対応の要否を判断する。運用状況を見ながら、ほかのオフィスビルにも広げるという。</description>
+  </item>
+  <item>
+    <title>NTTデータ、信用金庫向けの共同利用型生成AIを提供　42金庫が利用、規程やマニュアルを根拠付きで検索</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-5/</guid>
+    <description>NTTデータは12月11日、信用金庫が共同で使う生成AIサービス「LITRON Generative Assistant on finposs」を、しんきん共同センターを通じて提供していると発表した。11月16日に始め、12月1日時点で42の信用金庫が使っている。各金庫の規程やマニュアルを参照し、根拠の文書と一緒に答えを示す。</description>
+  </item>
+  <item>
+    <title>TOPPAN、AIで脆弱性診断から事故対応まで支援するセキュリティサービスを開始　診断は1回50万円から</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-6/</guid>
+    <description>TOPPANは12月10日、システムの開発から運用までをカバーする「AIを活用したセキュリティ対策支援ソリューション」の提供を始めた。生成AIがソースコードやクラウドの設定を読み、脆弱性や設定の不備、OSSのライセンス違反を見つけて修正コードを示す。5つのメニューを単独でもまとめても提供し、2030年度までに関連受注を含め約10億円の売り上げを目指す。</description>
+  </item>
+  <item>
+    <title>OpenAIとマツダ、AIエージェントで車の部品設計を検証　衝突時の吸収エネルギーは初期形状の約2倍に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-7/</guid>
+    <description>OpenAIは12月9日、マツダと共同で、AIエージェントに自動車部品の設計と解析をさせた検証の結果を公表した。衝突安全の部品では、初期の四角い形状と同じピーク荷重のまま、吸収するエネルギーがほぼ2倍で、より軽い設計にたどり着いた。結果はすべてシミュレーションで、実車での試験ではない。</description>
+  </item>
+  <item>
+    <title>リコー、米国のヒューマノイドロボット企業Noble Machinesに出資　建設・製造・物流で協業を検証</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-8/</guid>
+    <description>リコーは12月10日、CVCファンド「RICOH Innovation Fund Ⅱ」を通じて、米国のヒューマノイドロボット企業Noble Machinesに出資したと発表した。出資額は公表していない。両社は建設・製造・物流の分野で新しい価値を共同で検証し、将来はロボットの導入・運用・保守まで含めたサービスの展開を検討する。</description>
+  </item>
+  <item>
+    <title>OpenAI、ChatGPTで暴力に関わる害を防ぐ新たな対策　懸念が続くとアカウントを24時間停止する場合も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-9/</guid>
+    <description>OpenAIは12月9日、ChatGPTで暴力に関わる害を防ぐ新しい対策を発表した。利用者が暴力に執着しているように見える場合にチャット内で警告を出し、他人の安全に懸念がある会話は打ち切ることがある。懸念のある使い方が複数の会話にわたって続けば、アカウントを24時間停止する場合もある。</description>
+  </item>
+  <item>
+    <title>Sakana AI、データから物理シミュレーターのプログラムをAIエージェントに書かせる「AutoSim」を公開</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-12/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-10/</guid>
+    <description>Sakana AIは12月9日、観測データやシミュレーションの結果から、その現象を再現するシミュレーターのプログラムをAIエージェントに書かせる研究「AutoSim」を公開した。20件の物理データセットで8つの手法と比べ、9件で長い先の予測誤差が最も小さかった。コードはApache 2.0ライセンスでGitHubに公開している。</description>
+  </item>
+  <item>
     <title>Google、Geminiアプリに「プラグイン」を追加　業務効率化・旅行・ビジネスの3種を18歳以上に提供</title>
     <link>https://nowonair.vercel.app/articles/2026-12-11/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-09/story-8/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-8/</guid>
     <description>Cloudflareは12月8日、利用サイトのページが存在するか、読み込めるか、更新されたかといった情報を、検索サービスやAIサービスに共有する設定を導入した。ページの中身は共有しない。新しく登録するサイトは同日から、既存サイトは2027年1月15日から初期設定で有効になり、それまでにオフにもできる。</description>
-  </item>
-  <item>
-    <title>三井物産グローバルロジスティクス、データXの「kpiee」で顧客別・組織別の損益を分析　物量や人員などのデータも一元化し、拠点の報告をAIで要約</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-9/</guid>
-    <description>データXは12月8日、三井物産グローバルロジスティクスがAI経営管理システム「kpiee」を導入したと発表した。財務データと、物量・人員数・面積などのデータを一元化し、顧客別・事業区分別・組織別に損益を分析できるようにする。</description>
-  </item>
-  <item>
-    <title>AGRIST、茨城の自社農場にAI収穫ロボット10台を2027年春から導入予定　キュウリとピーマンで複数台の協調運用と人との分担を検証</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-10/</guid>
-    <description>農業ロボットのAGRISTは12月8日、茨城県常総市の自社農場で、AIを載せた収穫ロボットなど計10台を2027年春から順次導入する予定だと発表した。キュウリとピーマンの栽培棟で、複数台の協調運用や、人とロボットの作業分担を検証する。</description>
-  </item>
-  <item>
-    <title>政府のAI・デジタル改革推進会議、「中間整理」を決定　AIが人と同等以上なら原則活用、高性能AIの事業者に事故防止と報告の義務を課す法改正の方向も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-1/</guid>
-    <description>政府のAI・デジタル改革推進会議は12月7日の第2回会合で、「AI・デジタル改革中間整理」と5つの「AI・デジタル改革原則」などを決めた。AIが人と同等以上の水準なら原則として活用する方針を掲げ、「人」を前提にした規制の見直し方針を2027年3月までにまとめる。</description>
-  </item>
-  <item>
-    <title>OpenAI・Microsoft・NVIDIA・Notion、AIの「文脈」を道具をまたいで使える標準づくりで協力　スキルや指示書を一度作れば別のAIでも</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-2/</guid>
-    <description>OpenAI、Microsoft、NVIDIA、Notionの4社は、AIに渡す指示やスキル、知識ベースなどの「文脈」を、別のAIツールでも使えるようにする取り組み「Interoperable Context」を公表した。既存の標準を採用・拡張し、足りない部分は共同で新しい標準を作る。</description>
-  </item>
-  <item>
-    <title>LINEヤフー、トークルームで「@Agent i」を呼べる「お願い」機能を開始　直近300件の会話を読んで要約や予定登録、回答は参加者全員に表示</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-3/</guid>
-    <description>LINEヤフーは12月7日、「LINE」のトークルームでAIエージェント「Agent i」を呼び出し、友だちや家族と一緒に使える「お願い」機能の提供を始めた。直近最大300件のメッセージを参照して、未読の要約や旅行の計画、カレンダー登録などを手伝う。</description>
-  </item>
-  <item>
-    <title>GitHub、複数のAIモデルを自動で使い分ける「Copilot Fusion」を全プランで提供　外部のコーディングエージェント評価で17件中1位、1タスクの費用は約4ドル</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-4/</guid>
-    <description>GitHubは、コーディングエージェントの作業ごとに使うモデルや進め方、考える量を自動で選ぶ「Copilot Fusion」を、GitHub Copilotの全プランで一般提供した。第三者のArtificial Analysisの指標で17のエージェント中1位になり、費用は比較対象より大幅に安かったとしている。</description>
-  </item>
-  <item>
-    <title>Cohere、音声文字起こしAI「Transcribe 2」を公開　日本語を含む14言語、20億パラメータ版と4.5億の軽量版をApache 2.0で配布</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-5/</guid>
-    <description>カナダのCohereは、音声を文字にするAIモデル「Cohere Transcribe 2」と軽量版「Transcribe 2 Nano」を公開した。日本語を含む14言語に対応し、重みはApache 2.0ライセンスでHugging Faceから入手できる。英語の評価では、前の版より誤り率を下げたとしている。</description>
-  </item>
-  <item>
-    <title>UKG調査、AIを使う会社の現場で働くZ世代の58%が「仕事が悪くなった」と離職を予定　経営層の91%は「楽になった」と認識</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-6/</guid>
-    <description>人事・勤怠管理ソフトの米UKGは、Workplace Intelligenceと行った調査で、AIを使う会社で現場の仕事に就くZ世代の58%が、AIで仕事が悪くなったと感じて離職を予定していると発表した。経営層の91%はAIで現場の仕事が楽になったと考えており、認識の差が大きい。</description>
-  </item>
-  <item>
-    <title>川崎重工、高齢者を支えるロボット「Home LEO」を神戸の介護施設で実証　生成AIで会話し、移動の付き添いや生活の記録も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-7/</guid>
-    <description>川崎重工業は12月7日、ヘルスケア向けのソーシャルロボット「Home LEO」の実証を、神戸市の介護付有料老人ホーム「ディアージュ神戸」で始めた。生成AIなどを使った会話、移動の付き添い、生活の記録を試し、見守りや記録の負担を減らして職員が直接のケアに集中できるようにする狙いだ。</description>
-  </item>
-  <item>
-    <title>Hugging Face、AIエージェントの「道具の使い方」に合わせてモデルを調整する小さな追加部品を公開　Codex CLIなど6種類、ツール呼び出しが2割少なく</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-08/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-08/story-8/</guid>
-    <description>Hugging Faceは、オープンなモデルを特定のエージェント用ソフト（ハーネス）に合わせて効率よく動かすための追加部品「ハーネスアダプター」を公開した。Codex CLIやOpenCodeなど6種類のハーネス向けで、時間の制約がある課題で解ける割合が上がり、使うトークンやツール呼び出しが減ったという。</description>
   </item>
 </channel>
 </rss>
