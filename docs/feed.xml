@@ -7,6 +7,60 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Anthropic、「Claude Duet」が研究プレビューを終了　待機リストなしで日本を含む153か国に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-1/</guid>
+    <description>Anthropicは12月10日、自分から仕事を見つけて進めるAIエージェント「Claude Duet」が研究プレビューを終えたと発表した。待機リストはなくなり、Pro、Max、Ultra、Teamの各プランで使える。ヘルプセンターによると、対象は日本を含む153か国で、追加料金はかからない。</description>
+  </item>
+  <item>
+    <title>Google、文字起こしモデル「Gemini Transcribe Live 1」「Gemini Transcribe 1」を公開　8時間の音声や話者8人の聞き分けに対応</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-2/</guid>
+    <description>Googleは12月10日、音声を文字にする新しいモデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表した。Live 1はリアルタイムの文字起こし用で88言語、Transcribe 1は録音済みの音声用で93言語に対応する。開発者はGemini APIとGoogle AI Studioから当日から使える。</description>
+  </item>
+  <item>
+    <title>Google、SynthID DetectorでC2PAのコンテンツ認証情報も確認可能に　画像向け「Verify AI API」をGoogle Cloudで一般提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-3/</guid>
+    <description>Googleは12月10日、AIが作ったコンテンツかどうかを調べる「SynthID Detector」が、目に見えない電子透かし「SynthID」に加えて、C2PAのコンテンツ認証情報（作成・編集の履歴を記録する仕組み）も確認するようになったと発表した。あわせてGoogle Cloudは、画像向けの「Verify AI API」を一般提供にした。</description>
+  </item>
+  <item>
+    <title>日立とSakana AI、サイバーセキュリティとソブリンAIで戦略的アライアンス　AIで脆弱性の発見から修復までを支援</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-4/</guid>
+    <description>日立製作所とSakana AIは12月11日、サイバーセキュリティとソブリンAI（国内で管理・運用するAI）の分野で戦略的アライアンスを結んだと発表した。工場の設備やロボット、社会インフラでAIを動かす「フィジカルAI」を安全に使うことが狙いだ。セキュリティ向けのLLM基盤「Sakana Fugu Cyber」と日立の制御システムの知見を組み合わせ、脆弱性の発見から修復までを支援する仕組みづくりをめざす。</description>
+  </item>
+  <item>
+    <title>GitHub、Copilotの画像生成を一般提供　チャットで頼むと画像ファイルをプロジェクトに保存</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-5/</guid>
+    <description>GitHubは12月10日、GitHub Copilotの画像生成機能を一般提供（GA）にしたと発表した。チャットで欲しい画像を説明すると、GPT Image 2.5 Flareが画像を作り、会話の中で見せたうえでプロジェクトにファイルとして保存する。対象はCopilot Pro、Pro+、Business、Enterpriseで、料金はAIクレジットから差し引かれる。</description>
+  </item>
+  <item>
+    <title>OpenAI、MozillaがGPT-6 CyberでFirefoxのバグ146件を発見と紹介　約3週間の試験で17件が高深刻度</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-6/</guid>
+    <description>OpenAIは12月11日、Mozillaがセキュリティ向けモデル「GPT-6 Cyber」を使い、Firefoxのバグを見つけた事例を公開した。現在のFirefoxのコードを約3週間試験し、146件のバグを見つけたとMozillaが報告し、うち17件が高深刻度だった。見つかったバグをAIが2段階で確かめ、最後は人の技術者が修正を判断する仕組みも紹介している。</description>
+  </item>
+  <item>
+    <title>サイバーエージェント、ChatGPTとClaudeの全社運用をデータで管理　各組織が上限を自分で変える「GroupHub」</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-7/</guid>
+    <description>サイバーエージェントは12月11日、公式エンジニアブログで、ChatGPT EnterpriseとClaude Enterpriseの全社運用の仕組みを公開した。ライセンスを「配って終わり」にせず、人事データと利用額のデータをもとに、各組織の管理者が利用区分や月額上限を自分で変えられる社内ツール「GroupHub」を作った。管理画面の設定の変化を毎日記録する仕組みも紹介している。</description>
+  </item>
+  <item>
+    <title>ディグロス、シリーズAで3億円を調達　AIが電話の受付を通り担当者へつなぐ「AIテレアポ」を拡大</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-8/</guid>
+    <description>営業支援のディグロスは12月10日、シリーズAで3億円を調達したと発表した。第三者割当増資で、リード投資家はニッセイ・キャピタル。AIが企業に電話をかけ、受付とのやりとりから担当者への取り次ぎまでを自動で行う「AIテレアポ」の導入拡大と開発に充てる。同社にとって初めてのエクイティ（株式）による調達だという。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、送電網の混雑を数ミリ秒で和らげるAI「CANOS-PST」「CANOS-Switch」　シミュレーションで成果、実運用はまだ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-13/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-9/</guid>
+    <description>Google DeepMindは12月11日、送電網の混雑（送電線が運べる量を超えて電気が流れようとする状態）を和らげる機械学習モデル「CANOS-PST」と「CANOS-Switch」を発表した。シミュレーションでは、電気の流れ方の調整案を数ミリ秒で出した。実際の制御室ではまだ使われていない。</description>
+  </item>
+  <item>
     <title>OpenAI、「GPT-6.3 Astra」を公開　ChatGPTの利用上限は前版の3倍、API料金は据え置き</title>
     <link>https://nowonair.vercel.app/articles/2026-12-12/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-1/</guid>
@@ -101,60 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-11/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-6/</guid>
     <description>富士通は12月9日、業務に合った画像AIの仕組みを設計・検証する作業を自動化する技術「Fujitsu Kozuchi Amalgamation AI for Vision」を研究ブログで紹介した。画像と言葉を扱うモデル（VLM）、特定の処理に強い画像モデル、位置や時間のルールを組み合わせた「Blueprint（設計図）」を自動で組み立てる。</description>
-  </item>
-  <item>
-    <title>ABEJA、ClaudeとGAS・Notionでアカウント棚卸の準備を約56時間から約3時間に　情シス担当が手順を公開</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-7/</guid>
-    <description>ABEJAの情報システム担当者は12月10日、Slack・Notion・GitHubのアカウント棚卸の準備を、ClaudeとGoogle Apps Script（GAS）、Notionで仕組み化した事例を同社の技術ブログで公開した。前回は約56時間（7人日）かかった準備が、今回は約3時間になったという。</description>
-  </item>
-  <item>
-    <title>Google、画像モデル「Nano Banana 3」を公開　写真を背景・物体・文字の層に分けて編集、透明背景や編集できるSVGも出力</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-1/</guid>
-    <description>Googleは12月8日、画像の生成・編集モデル「Nano Banana 3」を公開した。1枚の画像を背景や物体、文字の層に分けて直せるほか、透明背景の画像や編集できるSVGも出せる。GeminiアプリやGoogle検索などで世界向けに順次提供する。</description>
-  </item>
-  <item>
-    <title>政府、日本成長戦略実行計画の案を示す　半導体は2030年に国内生産の売上高15兆円、データセンターは2031年度までに10GW超を追加</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-2/</guid>
-    <description>政府は12月8日の第11回日本成長戦略会議で「日本成長戦略実行計画（案）」を示した。今後おおむね5年間を集中投資期間とし、17の戦略分野で40項目の計画を立てた。半導体では2030年に国内で生産する半導体の売上高15兆円、データセンターは2031年度までに10GW超の追加を目標に掲げる。</description>
-  </item>
-  <item>
-    <title>Anthropic、Claudeで暗号を破る研究を禁止　広く使われる暗号への新しい攻撃手法の開発が対象、Opus 5.5など3モデルで即日適用</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-3/</guid>
-    <description>Anthropicは12月8日、利用ポリシーを改め、Claudeを使って広く使われている暗号を破る新しい手法を開発することなどを禁止した。Claude Opus 5.5、Fable 5.2、Mythos 5.2に即日適用し、セキュリティ研究者向けの認定プログラム参加者も対象に含める。</description>
-  </item>
-  <item>
-    <title>OpenAI、AIで見つけた重大な脆弱性への対応を公表　ExchangeとSharePointの弱点の連鎖をCodexとDaybreakで発見、修正まで各社と調整</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-4/</guid>
-    <description>OpenAIは12月8日、AIを使って見つかった重大な脆弱性への対応の進め方を公表した。セキュリティ企業のSearchlight CyberがCodexと「Daybreak」モデルで、Microsoft ExchangeとSharePointが共通で使うソフトウェアの脆弱性の連鎖を見つけ、Microsoftが更新を公開したという。</description>
-  </item>
-  <item>
-    <title>Canva、新しいAI「Cora」を公開　1つの会話でチラシからキャンペーン一式まで作成、無料・Proプランから世界で提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-5/</guid>
-    <description>Canvaは、これまでの複数のAI機能を1つにまとめた新しいAI「Cora」の提供を始めた。指示を読み取ってCanvaの道具を選び、細かな編集からキャンペーン一式の制作まで進める。無料プランとProプランから世界で順次提供する。</description>
-  </item>
-  <item>
-    <title>Googleアナリティクス、対話で数字の理由を探る「Ask Advisor」をベータ提供　売上の推移や購入率が落ちた段階を質問、英語設定のプロパティに限る</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-6/</guid>
-    <description>Googleは12月8日、Googleアナリティクスで、対話しながら数字の変化とその理由を調べられる「Ask Advisor」を紹介した。Geminiの機能を使ったエージェント型の機能で、現在は英語設定のプロパティ向けにベータ版として提供している。</description>
-  </item>
-  <item>
-    <title>Supabase、AIエージェントに渡す権限をプロジェクト単位で絞れるように　危険なSQLや有料の操作の前に確認、接続した人の権限に連動</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-7/</guid>
-    <description>データベースサービスのSupabaseは12月8日、MCP経由でつなぐAIエージェントの権限を、プロジェクト単位で絞れるようにした。エージェントは接続した人と同じ権限で動き、データを壊すSQLや有料の操作の前には確認を求める。まずはn8n Cloudなどで使え、ClaudeやCodexの標準接続への対応は予定段階だ。</description>
-  </item>
-  <item>
-    <title>Cloudflare、サイトの更新情報を検索・AIサービスへ共有する設定を導入　ページの中身は渡さず、既存サイトは2027年1月15日から初期設定でオン</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-09/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-09/story-8/</guid>
-    <description>Cloudflareは12月8日、利用サイトのページが存在するか、読み込めるか、更新されたかといった情報を、検索サービスやAIサービスに共有する設定を導入した。ページの中身は共有しない。新しく登録するサイトは同日から、既存サイトは2027年1月15日から初期設定で有効になり、それまでにオフにもできる。</description>
   </item>
 </channel>
 </rss>
