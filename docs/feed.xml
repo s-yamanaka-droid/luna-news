@@ -7,6 +7,42 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAI、「拡張リーマン予想」の証明とする原稿を公開　リーマン予想を含む主張、査読や専門家の検証はこれから</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-1/</guid>
+    <description>OpenAIは12月12日、数学の成果を公開している公式GitHubリポジトリ「openai/math」の更新履歴に、新しい原稿12本を追加したと記した。その1本「The extended Riemann hypothesis for Dedekind zeta functions」は、拡張リーマン予想の証明だとする原稿だ。主張が正しければ、有名なリーマン予想も含まれる。ただし査読の記載はなく、数学者による検証はこれからの段階にある。</description>
+  </item>
+  <item>
+    <title>ABEJA、AIエージェントが分析で「答えの漏れ」を使うかを追試　Opus 5.5は名指しの注意で0回に、点数を見せると再び増加</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-2/</guid>
+    <description>ABEJAは12月13日、公式テックブログで、AIエージェントにデータ分析を任せたとき、本来使ってはいけない「答えが漏れたデータ（リーク）」を使ってしまうかを調べた結果を公開した。研究用の試験「BAIT-BENCH」の追試と自作データで、Claude Opus 5.5、Sonnet 5.5、Haiku 5.5、Opus 4.6、GPT-6.1-Solを比べた。新しいモデルほど注意書きに従いやすい一方、評価の点数を見せると近道を取る例が増えた。</description>
+  </item>
+  <item>
+    <title>弁護士ドットコム、Claude Codeで顧客向け集計画面の試作を約3時間に　1本目は約27時間、4本目は共通部分に触れず完成</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-3/</guid>
+    <description>弁護士ドットコムは12月14日、公式エンジニアブログで、顧客ごとの集計画面（ダッシュボード）の試作を、既存の分析用データとClaude Codeで作った事例を公開した。最初のコミットから画面ができるまでの時間は、1本目が約27時間、4本目が約3時間だった。4本目は共通部分に手を入れず、画面の定義とデザインの設定だけで仕上がったという。</description>
+  </item>
+  <item>
+    <title>Thinking Machines、公開型の土台モデル「Inkling 2 Mini Base」を公開　26.4B、1文字ごとに動くのは3.4B、Apache 2.0</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-4/</guid>
+    <description>AI企業のThinking Machinesは12月11日、自社モデル「Inkling 2 Mini」の、調整を加える前の土台モデル「Inkling 2 Mini Base」を公開した。全体のパラメータは26.4Bで、Apache 2.0ライセンスでHugging Faceなどから入手できる。研究や追加学習（ファインチューニング）向けで、チャットや本番での利用は勧めていない。</description>
+  </item>
+  <item>
+    <title>Databricks、社内の文書や業務アプリを横断して探す検索モデル「Instructed-Retriever-2」を発表　比較対象の約半分の待ち時間とする</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-5/</guid>
+    <description>Databricksは12月11日、社内の文書やSlack・Jira・Confluence・Google Driveなどの業務アプリを横断して情報を探す検索モデル「Instructed-Retriever-2（IR-2）」を公式ブログで発表した。同社のAIエージェント「Genie Agents」と「Genie One」の検索にすでに使っているという。比較した複数のAIモデルより、約半分の待ち時間で高い精度が出たとしているが、数字は同社自身の計測だ。</description>
+  </item>
+  <item>
+    <title>Salesforce、政府機関向けに自組織の中でAIを作って動かす基盤「Missionforce Foundry」を発表　山火事の検知アプリで見逃しを大幅に減らす</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-14/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-6/</guid>
+    <description>Salesforceは12月11日、政府機関や規制の厳しい業界が、自組織の管理する範囲の中でAIを作り、持ち、動かせる基盤「Missionforce Foundry」を公式ブログで発表した。米ワシントンD.C.で開かれたNVIDIAのイベント「GTC Washington, D.C.」で披露した。この基盤で作った山火事の検知アプリでは、見つけられた火災の割合が26%から88.4%に上がったという初期の結果も紹介した。</description>
+  </item>
+  <item>
     <title>Anthropic、「Claude Duet」が研究プレビューを終了　待機リストなしで日本を含む153か国に</title>
     <link>https://nowonair.vercel.app/articles/2026-12-13/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-1/</guid>
@@ -119,42 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-12/story-10/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-10/</guid>
     <description>Sakana AIは12月9日、観測データやシミュレーションの結果から、その現象を再現するシミュレーターのプログラムをAIエージェントに書かせる研究「AutoSim」を公開した。20件の物理データセットで8つの手法と比べ、9件で長い先の予測誤差が最も小さかった。コードはApache 2.0ライセンスでGitHubに公開している。</description>
-  </item>
-  <item>
-    <title>Google、Geminiアプリに「プラグイン」を追加　業務効率化・旅行・ビジネスの3種を18歳以上に提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-1/</guid>
-    <description>Googleは12月10日、Geminiアプリで「プラグイン」の提供を始めたと発表した。連携アプリ（Connected Apps）とスキルを用途ごとに束ねたもので、チャットで@メンションして呼び出す。最初の3種は業務効率化、旅行の計画・予約、ビジネス向けで、18歳以上の利用者が使える。</description>
-  </item>
-  <item>
-    <title>ストックマーク、日本語文書向けの読み取りAI「Stockmark-OCR」を公開　0.8Bで縦書き・表・数式を構造化</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-2/</guid>
-    <description>ストックマークは12月10日、日本語の文書画像から文字と構造を取り出すAIモデル「Stockmark-OCR」をHugging Faceで公開した。パラメータ数は0.8B（8億）。見出しや本文、表、数式などのまとまりごとに、種類・位置・内容・読む順番をJSON形式で出力する。</description>
-  </item>
-  <item>
-    <title>NTTデータ経営研究所、Microsoft環境でのAIエージェント導入を支援する「Agentic AI Adoption Practice」を開始</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-3/</guid>
-    <description>NTTデータ経営研究所は12月10日、Microsoftのプラットフォーム上でAIエージェントを導入し、業務の流れを見直す支援「Agentic AI Adoption Practice（AAAP）」の提供を始めた。AI関連の支援群「SPARK」の第3弾で、活用機会の評価から試行導入・本格展開までを3段階で支援する。</description>
-  </item>
-  <item>
-    <title>富士通、機密データを社内に残したまま外部AIを使い分ける「Kozuchi Multi LLM Orchestrator」を解説</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-4/</guid>
-    <description>富士通は12月9日、複数のLLMと計算資源を業務に合わせて選び、連携させる技術「Fujitsu Kozuchi Multi LLM Orchestrator」を研究ブログで紹介した。外部のLLMには必要最小限の情報で計画だけを立てさせ、機密を含む実データの処理は社内環境のLLMが担う。</description>
-  </item>
-  <item>
-    <title>Dropbox、社内のAIエージェント基盤「Nova」でトークン費用と開発成果を結び付けて測定</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-5/</guid>
-    <description>Dropboxは12月9日、社内のAIエージェント実行基盤「Nova」で、エージェントが使ったトークンの費用を、コードレビューでの承認・マージやレビューにかかった時間と結び付けて測っていると技術ブログで紹介した。トークン数だけでなく、人のレビュー時間を含めて投資の効果を見る考え方だ。</description>
-  </item>
-  <item>
-    <title>富士通、画像AIの仕組みづくりを自動化する「Kozuchi Amalgamation AI for Vision」を紹介　製造ラインの製品カウントに応用</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-11/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-11/story-6/</guid>
-    <description>富士通は12月9日、業務に合った画像AIの仕組みを設計・検証する作業を自動化する技術「Fujitsu Kozuchi Amalgamation AI for Vision」を研究ブログで紹介した。画像と言葉を扱うモデル（VLM）、特定の処理に強い画像モデル、位置や時間のルールを組み合わせた「Blueprint（設計図）」を自動で組み立てる。</description>
   </item>
 </channel>
 </rss>
