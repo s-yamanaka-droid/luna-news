@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>OpenAI、ChatGPTの「Chat」と「Work」を1つの画面に統合　質問から資料作成まで同じ会話で、利用枠はCodexと共通に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-1/</guid>
+    <description>OpenAIは12月14日（米国時間）、ChatGPTの「Chat」と「Work」のタブをなくし、1つの会話にまとめると発表した。ちょっとした質問から、ファイルの作成やウェブ上の操作を伴う仕事まで、画面を切り替えずに頼めるようになる。Plus、Pro、Businessで同日から順次提供し、Enterpriseはベータ版から始める。</description>
+  </item>
+  <item>
+    <title>NEC、約200体の「AI社員」を人が統治する運用センター「AIOC」を開始　担当・権限・費用をまとめて管理し、異常時は人が止める</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-2/</guid>
+    <description>NECは12月14日、社内で働く約200体の「AI社員」を人が統治する「AI-Workforce Intelligence Operations Center（AIOC）」を新設し、12月に運用を始めたと発表した。AI社員の担当、権限、成果、費用を一元的に把握し、稼働や品質を常時監視する。重要な判断は人が担い、問題が起きたときは緊急停止もできる。</description>
+  </item>
+  <item>
+    <title>Google、判定専用モデル「Gemini Decision 2」を公開　画像・音声・動画・PDFもそのまま判定し、応答は120〜170ミリ秒</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-3/</guid>
+    <description>Googleは12月15日（米国時間）、選択や判定だけを返すAIモデル「Gemini Decision 2」を公開した。文章に加えて画像、音声、動画、PDFを受け取り、「はい・いいえ」や選択肢ごとの確率を返す。前モデルより速く正確になったとし、料金は入力100万トークンあたり0.10ドル、出力は無料のまま据え置いた。</description>
+  </item>
+  <item>
+    <title>Sakana AI、AIエージェント「Sakana Code」を公開　中核部分はオープンソース、複数のAIを束ねる新モデル「Fugu Max v2」を標準搭載</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-4/</guid>
+    <description>Sakana AIは12月15日、プログラミングや資料づくりを手伝うAIエージェント「Sakana Code」と、複数のAIモデルに仕事を割り振る新モデル「Fugu Max v2」を公開した。Sakana Codeの中核部分とコマンド版は、Apache 2.0ライセンスでGitHubに公開している。macOS向けのアプリと、macOS・Linux向けのコマンド版がある。</description>
+  </item>
+  <item>
+    <title>ドコモFG、「dカード」の不正利用調査にAIを導入　10月の申告の約75%で、AIの判定をもとに補償などの対応へ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-5/</guid>
+    <description>NTTドコモ・フィナンシャルグループ（ドコモFG）は12月15日、「dカード」の不正利用を調べる業務の一部にAIを導入したと発表した。身に覚えのない利用の申告を受けると、AIが取引情報や申告内容を分析し、「不正判定」と「要確認判定」に分ける。10月に受け付けた案件の約75%で、AIの判定をもとに補償などの対応へ進んだという。</description>
+  </item>
+  <item>
+    <title>Anthropic、求人を装いロシア軍へ勧誘する組織のClaude悪用を公表　OpenAI・Metaもそれぞれ関係アカウントを停止</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-6/</guid>
+    <description>Anthropicは12月15日（米国時間）、外国人をだましてロシア軍に勧誘する組織がClaudeを悪用していたとする報告書を公表した。OpenAIとMetaもそれぞれ自社サービスでの活動を見つけ、関係するアカウントを停止した。1回ごとの依頼は普通の開発や事務に見え、全体をつなげて初めて目的が分かったとしている。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、音楽生成モデル「Lyria 4」を発表　自分の録音から曲を広げ、気になる部分だけ直せる　最長5分</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-7/</guid>
+    <description>Googleは12月15日（米国時間）、音楽を作るAIの新モデル「Lyria 4」を発表した。音を出す前に曲の設計図を作り、自分の録音を出発点に曲を広げたり、一部の区間や楽器だけを直したりできる。Google Flow Music、Gemini API、Google AI Studioなどで同日から順次提供する。</description>
+  </item>
+  <item>
+    <title>大阪府とNTTドコモビジネス、生活保護の審査請求の事務を国産AI「tsuzumi 2」で支援する実証　庁内のサーバーで完結し、外部に送信しない</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-8/</guid>
+    <description>NTTドコモビジネスは12月15日、大阪府福祉部と連携し、生活保護の審査請求の事務をAIで支援する実証を12月に始めたと発表した。NTTの大規模言語モデル「tsuzumi 2」が資料をもとに審理を助ける文書の案を作り、職員が従来の文書と比べて評価する。処理は府のサーバーの中で完結し、外部にデータを送らない。</description>
+  </item>
+  <item>
+    <title>Google、Mac版GeminiのPC操作を無料に　日本も対象、別の仮想画面で動くので自分の作業は止まらない</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-9/</guid>
+    <description>Googleは12月15日、Mac版Geminiアプリの「コンピュータ操作」機能を、無料の利用者にも広げると発表した。パソコンのファイル、アプリ、ウェブをまたぐ繰り返し作業をGeminiに任せられる。対象は米国、インド、日本、韓国の18歳以上の個人アカウントで、対応言語は英語となる。</description>
+  </item>
+  <item>
+    <title>トレンドマイクロ、中小事業者向け「TrendLife Business」を提供開始　AIエージェントの危険な操作を実行前に止める機能を全プランに</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-16/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-10/</guid>
+    <description>トレンドマイクロは12月15日、中小規模の事業者向けセキュリティ製品「TrendLife Business」の提供を始めた。パソコンやスマホの保護に加え、従業員が使うAIエージェントの動きを監視し、危険な操作を実行前に止める「AIガードレール」を全プランに入れた。この機能の対象はWindows搭載のAI PCに限られる。</description>
+  </item>
+  <item>
     <title>Anthropic、Claudeの「リセラープログラム」を日本と韓国で開始　クラスメソッド・NEC・NRIなど国内5社から日本円で購入可能に</title>
     <link>https://nowonair.vercel.app/articles/2026-12-15/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-14/story-6/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-6/</guid>
     <description>Salesforceは12月11日、政府機関や規制の厳しい業界が、自組織の管理する範囲の中でAIを作り、持ち、動かせる基盤「Missionforce Foundry」を公式ブログで発表した。米ワシントンD.C.で開かれたNVIDIAのイベント「GTC Washington, D.C.」で披露した。この基盤で作った山火事の検知アプリでは、見つけられた火災の割合が26%から88.4%に上がったという初期の結果も紹介した。</description>
-  </item>
-  <item>
-    <title>Anthropic、「Claude Duet」が研究プレビューを終了　待機リストなしで日本を含む153か国に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-1/</guid>
-    <description>Anthropicは12月10日、自分から仕事を見つけて進めるAIエージェント「Claude Duet」が研究プレビューを終えたと発表した。待機リストはなくなり、Pro、Max、Ultra、Teamの各プランで使える。ヘルプセンターによると、対象は日本を含む153か国で、追加料金はかからない。</description>
-  </item>
-  <item>
-    <title>Google、文字起こしモデル「Gemini Transcribe Live 1」「Gemini Transcribe 1」を公開　8時間の音声や話者8人の聞き分けに対応</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-2/</guid>
-    <description>Googleは12月10日、音声を文字にする新しいモデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表した。Live 1はリアルタイムの文字起こし用で88言語、Transcribe 1は録音済みの音声用で93言語に対応する。開発者はGemini APIとGoogle AI Studioから当日から使える。</description>
-  </item>
-  <item>
-    <title>Google、SynthID DetectorでC2PAのコンテンツ認証情報も確認可能に　画像向け「Verify AI API」をGoogle Cloudで一般提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-3/</guid>
-    <description>Googleは12月10日、AIが作ったコンテンツかどうかを調べる「SynthID Detector」が、目に見えない電子透かし「SynthID」に加えて、C2PAのコンテンツ認証情報（作成・編集の履歴を記録する仕組み）も確認するようになったと発表した。あわせてGoogle Cloudは、画像向けの「Verify AI API」を一般提供にした。</description>
-  </item>
-  <item>
-    <title>日立とSakana AI、サイバーセキュリティとソブリンAIで戦略的アライアンス　AIで脆弱性の発見から修復までを支援</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-4/</guid>
-    <description>日立製作所とSakana AIは12月11日、サイバーセキュリティとソブリンAI（国内で管理・運用するAI）の分野で戦略的アライアンスを結んだと発表した。工場の設備やロボット、社会インフラでAIを動かす「フィジカルAI」を安全に使うことが狙いだ。セキュリティ向けのLLM基盤「Sakana Fugu Cyber」と日立の制御システムの知見を組み合わせ、脆弱性の発見から修復までを支援する仕組みづくりをめざす。</description>
-  </item>
-  <item>
-    <title>GitHub、Copilotの画像生成を一般提供　チャットで頼むと画像ファイルをプロジェクトに保存</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-5/</guid>
-    <description>GitHubは12月10日、GitHub Copilotの画像生成機能を一般提供（GA）にしたと発表した。チャットで欲しい画像を説明すると、GPT Image 2.5 Flareが画像を作り、会話の中で見せたうえでプロジェクトにファイルとして保存する。対象はCopilot Pro、Pro+、Business、Enterpriseで、料金はAIクレジットから差し引かれる。</description>
-  </item>
-  <item>
-    <title>OpenAI、MozillaがGPT-6 CyberでFirefoxのバグ146件を発見と紹介　約3週間の試験で17件が高深刻度</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-6/</guid>
-    <description>OpenAIは12月11日、Mozillaがセキュリティ向けモデル「GPT-6 Cyber」を使い、Firefoxのバグを見つけた事例を公開した。現在のFirefoxのコードを約3週間試験し、146件のバグを見つけたとMozillaが報告し、うち17件が高深刻度だった。見つかったバグをAIが2段階で確かめ、最後は人の技術者が修正を判断する仕組みも紹介している。</description>
-  </item>
-  <item>
-    <title>サイバーエージェント、ChatGPTとClaudeの全社運用をデータで管理　各組織が上限を自分で変える「GroupHub」</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-7/</guid>
-    <description>サイバーエージェントは12月11日、公式エンジニアブログで、ChatGPT EnterpriseとClaude Enterpriseの全社運用の仕組みを公開した。ライセンスを「配って終わり」にせず、人事データと利用額のデータをもとに、各組織の管理者が利用区分や月額上限を自分で変えられる社内ツール「GroupHub」を作った。管理画面の設定の変化を毎日記録する仕組みも紹介している。</description>
-  </item>
-  <item>
-    <title>ディグロス、シリーズAで3億円を調達　AIが電話の受付を通り担当者へつなぐ「AIテレアポ」を拡大</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-8/</guid>
-    <description>営業支援のディグロスは12月10日、シリーズAで3億円を調達したと発表した。第三者割当増資で、リード投資家はニッセイ・キャピタル。AIが企業に電話をかけ、受付とのやりとりから担当者への取り次ぎまでを自動で行う「AIテレアポ」の導入拡大と開発に充てる。同社にとって初めてのエクイティ（株式）による調達だという。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、送電網の混雑を数ミリ秒で和らげるAI「CANOS-PST」「CANOS-Switch」　シミュレーションで成果、実運用はまだ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-13/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-13/story-9/</guid>
-    <description>Google DeepMindは12月11日、送電網の混雑（送電線が運べる量を超えて電気が流れようとする状態）を和らげる機械学習モデル「CANOS-PST」と「CANOS-Switch」を発表した。シミュレーションでは、電気の流れ方の調整案を数ミリ秒で出した。実際の制御室ではまだ使われていない。</description>
-  </item>
-  <item>
-    <title>OpenAI、「GPT-6.3 Astra」を公開　ChatGPTの利用上限は前版の3倍、API料金は据え置き</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-12/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-12/story-1/</guid>
-    <description>OpenAIは12月11日、新しいモデル「GPT-6.3 Astra」を公開し、ChatGPTとCodexでPlus・Pro・Business・Edu・Enterpriseの利用者に順次提供を始めた。Plus・Pro・BusinessのChatGPTでの利用上限はGPT-6.2 Astraの3倍になり、APIの料金は据え置いた。Astraとして初めて、動きと音を直接認識できるという。</description>
   </item>
 </channel>
 </rss>
