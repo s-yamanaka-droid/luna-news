@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Google、サイバー防御に特化したAI「Gemini Titanium」を発表　Chromeで未知の弱点140件を発見、提供先は審査を通った組織だけ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-1/</guid>
+    <description>Googleは12月16日（米国時間）、サイバー防御に特化したAIモデル「Gemini Titanium」を発表した。ソフトウェアの弱点を見つけ、直すところまでを支援する。攻撃にも使える能力を持つため、新しい審査枠「Fairwind Beacon」で承認した組織だけに提供する。</description>
+  </item>
+  <item>
+    <title>OpenAI、ChatGPT Plusでも「dot」にメールで仕事を頼めるように　転送やCCで依頼、社外への問い合わせメールも代行</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-2/</guid>
+    <description>OpenAIは12月15日（米国時間）、継続的な仕事を任せるAI「dot」のメール機能を、ChatGPT Plusにも順次提供すると発表した。dotに専用のメールアドレスを持たせ、メールを転送したりCCに入れたりするだけで仕事を頼める。自分の受信箱をChatGPTに接続する必要はない。</description>
+  </item>
+  <item>
+    <title>KDDI、通信エリアを調整するAIを「AIが設計」　約1カ月の作業を1週間程度に縮め、全国の通信網に導入</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-3/</guid>
+    <description>KDDIとKDDI総合研究所は12月16日、通信エリアを自動で調整するAIの設計を、別のAIエージェントに任せる仕組みを開発し、全国の商用ネットワークに導入したと発表した。専門の人材が1カ月程度かけていた工程を、1週間程度に縮めた。</description>
+  </item>
+  <item>
+    <title>Adobe、PhotoshopとLightroomに生成AIをまとめてオフにする設定　使わない条件の仕事に対応、IllustratorとInDesignは1月</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-4/</guid>
+    <description>Adobeは12月16日（米国時間）、PhotoshopとLightroomで、生成AIの機能をまとめてオフにできる設定を追加した。報道写真や、取引先から生成AIの不使用を求められる仕事などに対応する。初期設定はオンのままで、使わない人が自分で切り替える。</description>
+  </item>
+  <item>
+    <title>Google、聞きながら話せる音声AI「Gemini Live Duplex 1」を公開　相づちや割り込みにも対応、実用向け「Gemini Live 1」はアプリで提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-5/</guid>
+    <description>Google DeepMindは12月16日（米国時間）、音声と映像で会話するAI「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Duplex 1は、見る・聞く・話すを同時にこなす同社初のモデル。Live 1は70以上の言語に対応し、スマートフォンのGeminiアプリでも提供が始まった。</description>
+  </item>
+  <item>
+    <title>OpenAI、企業のAI利用の差が半年で4.9倍から8.1倍に拡大と発表　先進企業はAIに画面操作まで任せる</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-6/</guid>
+    <description>OpenAIは12月15日（米国時間）、企業向けChatGPTの利用状況をまとめた調査を公開した。利用が多い上位10%の企業と標準的な企業の差は、5月の4.9倍から11月には8.1倍に広がった。標準的な企業の利用も、この1年で2倍以上に増えている。</description>
+  </item>
+  <item>
+    <title>富士通、SAPの導入から保守までをAIエージェントで支援　2027年1月に提供開始、社内では新規開発の期間を約50%短縮</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-7/</guid>
+    <description>富士通は12月16日、基幹システム「SAP」の要件定義から運用・保守までにAIエージェントを使う「AI-Driven SAP Delivery」の取り組みを発表した。このモデルを使うサービスは2027年1月から正式に提供する。各工程の期間を20〜40%短くすることを目指す。</description>
+  </item>
+  <item>
+    <title>Google、学校が検索のAI機能を外せるように　「AIによる概要」などのない検索を世界の小中高で数カ月以内に提供</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-8/</guid>
+    <description>Googleは12月16日（米国時間）、学校の管理者が、AI機能のないGoogle検索を生徒向けに選べるようにすると発表した。米連邦取引委員会（FTC）との合意を受けた対応で、今後数カ月で世界の小中高校に提供する。保護者も、家庭で子どものアカウントに同じ設定ができるようになる。</description>
+  </item>
+  <item>
+    <title>英当局、MetaにWhatsAppで他社のAIエージェントを使えるよう命令　自社の「Muse」だけを優遇していないか調査中</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-9/</guid>
+    <description>英国の競争・市場庁（CMA）は12月14日、Metaに対し、WhatsApp上で他社のAIエージェントが動けるようにする暫定措置を命じた。調査を始めた12月9日の直前と同じ条件で認めるよう求めている。競争法に違反したかどうかは、まだ判断していない。</description>
+  </item>
+  <item>
+    <title>Anthropic、AI企業の中に独立した評価者を置く法律を提言　社内の安全担当と同等の権限で調べ、結果を公開する7原則</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-17/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-10/</guid>
+    <description>Anthropicは12月15日（米国時間）、最先端のAIを開発する企業の中に、外部の独立した評価者を常駐させる法律の考え方を7つの原則にまとめた。評価者に社内の安全担当者とほぼ同じ情報を見せ、開発企業が内容を左右できない形で報告書を公開する。2027年の法制化を各国の政策担当者に求めている。</description>
+  </item>
+  <item>
     <title>OpenAI、ChatGPTの「Chat」と「Work」を1つの画面に統合　質問から資料作成まで同じ会話で、利用枠はCodexと共通に</title>
     <link>https://nowonair.vercel.app/articles/2026-12-16/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-15/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-5/</guid>
     <description>DeepSeekは12月14日、AIモデル「DeepSeek-V4.1-Flash」の改良版「DeepSeek-V4.1-Flash-1214」を公開した。複数のツールを同時に呼び出せるようにし、出力の長さはほぼそのままで、作業を終えるまでの時間を大きく縮めたとしている。ウェブ、アプリ、APIで使え、モデルの重みはMITライセンスでHugging Faceに公開した。</description>
-  </item>
-  <item>
-    <title>AWS、クラウド費用を調べるAI「AWS Ops Agent for FinOps」をプレビュー提供　組織の全アカウントを1つで分析、急な費用増の原因をたどる</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-15/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-6/</guid>
-    <description>AWSは12月14日（米国時間）、クラウド費用の分析を手伝うAIエージェント「AWS FinOps Agent」を「AWS Ops Agent for FinOps」と改め、機能を加えたと発表した。組織内の全アカウントの費用を1つのエージェントで分析でき、費用を自然な言葉で質問できる。プレビュー中で、単独の画面から使う分には料金はかからない。</description>
-  </item>
-  <item>
-    <title>大日本印刷とアトム、国産ヒューマノイドロボットの開発で基本合意　フィジカルAI・部材・セキュリティの3テーマで共同開発し、DNPの拠点で先に検証</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-15/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-7/</guid>
-    <description>大日本印刷（DNP）は12月14日、国産の人型ロボットとAIを開発するスタートアップのアトムと、ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書（MOU）を結んだと発表した。「フィジカルAI」「ロボット向け部材」「セキュリティ」の3テーマで共同開発を進め、DNPの事業拠点での先行検証や顧客への展開を検討する。</description>
-  </item>
-  <item>
-    <title>シーイーシー、京都にAIデータセンターを開設　電力容量2.64MWで2027年2月にGPU向けの貸し出しを開始、2028年までに10MW超へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-15/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-8/</guid>
-    <description>シーイーシーは12月14日、データセンター事業をAI分野に広げ、IT機器向けの電力容量2.64MWのAIデータセンターを京都に開設すると発表した。2027年2月から、GPUサーバーを置く場所と電力を貸す「AIDCコロケーションサービス」を始める。最初の利用者は業務提携先のスターシーズデジタルで、契約期間は約5年。</description>
-  </item>
-  <item>
-    <title>Microsoftの研究者、AIエージェントがモデルの重みを0.04〜0.39%直すだけで「断る動作」を外せると報告　学習で仕込む防御「Fool&#x27;s Gold」は残った</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-15/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-15/story-9/</guid>
-    <description>Microsoft Researchは12月14日（米国時間）、公開型のAIモデルが有害な依頼を断る動作を、AIエージェントが重みのごく一部を書き換えるだけで外せたとする研究を紹介した。Microsoft Azureの研究者が、Claude Opus 5.5に重みを調べて直す道具を渡したところ、Qwen3-14BとQwen3.5-27Bで重みの0.04〜0.39%の変更で断らなくなった。一方、断る動作に頼らない防御「Fool&#x27;s Gold」は、この変更の後も効き続けたという。</description>
-  </item>
-  <item>
-    <title>OpenAI、「拡張リーマン予想」の証明とする原稿を公開　リーマン予想を含む主張、査読や専門家の検証はこれから</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-1/</guid>
-    <description>OpenAIは12月12日、数学の成果を公開している公式GitHubリポジトリ「openai/math」の更新履歴に、新しい原稿12本を追加したと記した。その1本「The extended Riemann hypothesis for Dedekind zeta functions」は、拡張リーマン予想の証明だとする原稿だ。主張が正しければ、有名なリーマン予想も含まれる。ただし査読の記載はなく、数学者による検証はこれからの段階にある。</description>
-  </item>
-  <item>
-    <title>ABEJA、AIエージェントが分析で「答えの漏れ」を使うかを追試　Opus 5.5は名指しの注意で0回に、点数を見せると再び増加</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-2/</guid>
-    <description>ABEJAは12月13日、公式テックブログで、AIエージェントにデータ分析を任せたとき、本来使ってはいけない「答えが漏れたデータ（リーク）」を使ってしまうかを調べた結果を公開した。研究用の試験「BAIT-BENCH」の追試と自作データで、Claude Opus 5.5、Sonnet 5.5、Haiku 5.5、Opus 4.6、GPT-6.1-Solを比べた。新しいモデルほど注意書きに従いやすい一方、評価の点数を見せると近道を取る例が増えた。</description>
-  </item>
-  <item>
-    <title>弁護士ドットコム、Claude Codeで顧客向け集計画面の試作を約3時間に　1本目は約27時間、4本目は共通部分に触れず完成</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-3/</guid>
-    <description>弁護士ドットコムは12月14日、公式エンジニアブログで、顧客ごとの集計画面（ダッシュボード）の試作を、既存の分析用データとClaude Codeで作った事例を公開した。最初のコミットから画面ができるまでの時間は、1本目が約27時間、4本目が約3時間だった。4本目は共通部分に手を入れず、画面の定義とデザインの設定だけで仕上がったという。</description>
-  </item>
-  <item>
-    <title>Thinking Machines、公開型の土台モデル「Inkling 2 Mini Base」を公開　26.4B、1文字ごとに動くのは3.4B、Apache 2.0</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-4/</guid>
-    <description>AI企業のThinking Machinesは12月11日、自社モデル「Inkling 2 Mini」の、調整を加える前の土台モデル「Inkling 2 Mini Base」を公開した。全体のパラメータは26.4Bで、Apache 2.0ライセンスでHugging Faceなどから入手できる。研究や追加学習（ファインチューニング）向けで、チャットや本番での利用は勧めていない。</description>
-  </item>
-  <item>
-    <title>Databricks、社内の文書や業務アプリを横断して探す検索モデル「Instructed-Retriever-2」を発表　比較対象の約半分の待ち時間とする</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-5/</guid>
-    <description>Databricksは12月11日、社内の文書やSlack・Jira・Confluence・Google Driveなどの業務アプリを横断して情報を探す検索モデル「Instructed-Retriever-2（IR-2）」を公式ブログで発表した。同社のAIエージェント「Genie Agents」と「Genie One」の検索にすでに使っているという。比較した複数のAIモデルより、約半分の待ち時間で高い精度が出たとしているが、数字は同社自身の計測だ。</description>
-  </item>
-  <item>
-    <title>Salesforce、政府機関向けに自組織の中でAIを作って動かす基盤「Missionforce Foundry」を発表　山火事の検知アプリで見逃しを大幅に減らす</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-14/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-14/story-6/</guid>
-    <description>Salesforceは12月11日、政府機関や規制の厳しい業界が、自組織の管理する範囲の中でAIを作り、持ち、動かせる基盤「Missionforce Foundry」を公式ブログで発表した。米ワシントンD.C.で開かれたNVIDIAのイベント「GTC Washington, D.C.」で披露した。この基盤で作った山火事の検知アプリでは、見つけられた火災の割合が26%から88.4%に上がったという初期の結果も紹介した。</description>
   </item>
 </channel>
 </rss>
