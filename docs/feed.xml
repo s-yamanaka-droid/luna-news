@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Google、新モデル「Gemini Helium」を公開　Hydrogenと同等の賢さで出力を4割以上削減、コーディング費用は2〜3割安く</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-1/</guid>
+    <description>Googleは12月18日、新しいAIモデル「Gemini Helium（ヘリウム）」を発表した。大量の処理や、たくさんの道具を呼び出す作業に向けた速いモデルで、同社の「Gemini Hydrogen」と比べて、同じ程度の賢さを少ない出力で出せるという。同日から開発者向けと一般向けのサービスで順次使えるようになる。</description>
+  </item>
+  <item>
+    <title>Anthropic、Claudeが見つけた生物学の「予想」数百件を公開　検証する研究者に最大1億ドルの助成</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-2/</guid>
+    <description>Anthropicは12月17日、AIのClaudeが公開データから見つけた分子生物学の「発見の候補」を、「Claude Conjectures（クロード・コンジェクチャーズ、予想集）」として公開した。約2か月で数万件の候補を出し、その中から選んだ数百件を載せている。外部の研究者が実験で確かめるための助成金を、総額で最大1億ドル用意する。</description>
+  </item>
+  <item>
+    <title>OpenAI、音声対話モデル「GPT-Live-1.2」を公開　ChatGPTで話しながらカメラ映像と画面を同時に理解、有料プランのスマホアプリで利用可能に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-3/</guid>
+    <description>OpenAIは12月18日、音声で会話するAIの新モデル「GPT-Live-1.2」を発表した。聞く・話す・見るを同時にこなす「全二重（フルデュプレックス、相手の話を聞きながら同時に話せる仕組み）」の映像対応が特徴で、ChatGPTではスマホのカメラ映像や画面を見せながら質問できる。</description>
+  </item>
+  <item>
+    <title>国産AI開発のNoetra、初の大規模言語モデル2種を公開　最大2260億パラメーター、国内の法人・団体に非商用で提供し申請受付を開始</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-4/</guid>
+    <description>国産AI開発会社のNoetra（ノエトラ）は12月18日、初の大規模言語モデル（LLM、文章を理解して書くAI）「Noetra-110B」と「Noetra-226B-A20B」を公開した。経済産業省とNEDOが進める「FRONTiaプロジェクト」の初の成果で、日本国内の法人・団体に非商用で提供する。</description>
+  </item>
+  <item>
+    <title>Perplexity、コーディングAI「Perplexity for Engineering」を発表　作業の途中で各社のAIを切り替え、書く役と確かめる役を別のモデルに</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-5/</guid>
+    <description>AI検索のPerplexityは12月17日、プログラムを書くAIエージェント「Perplexity for Engineering」を発表した。各社の最先端AIモデルを作業の途中で切り替えられ、1つのモデルが書いたコードを別のモデルが確かめる使い方もできる。Pro・Maxプランの利用者は、Mac用アプリとCLI（文字で操作する道具）で使える。</description>
+  </item>
+  <item>
+    <title>Microsoft、CopilotでOpenAIの新モデル「GPT-6.3 Astra」を選べるように　Word・Excel・PowerPointやCopilot Coworkで、利用量に応じた課金</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-6/</guid>
+    <description>Microsoftは12月17日（米国時間）、OpenAIのAIモデル「GPT-6.3 Astra」をMicrosoft Copilotで使えるようにしたと発表した。対象の利用者は、Word、Excel、PowerPointのCopilotなどでモデルを選べる。料金は使った分だけ払う「従量課金」となる。</description>
+  </item>
+  <item>
+    <title>Databricks、分類・採点・振り分け専用の「Decisions API」を一般提供　小型の汎用AIより平均28倍速く10倍安いと説明、比較は自社ベンチマーク</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-7/</guid>
+    <description>データ基盤大手のDatabricksは12月17日、文章・表データ・画像について「はい・いいえ」「どれに当たるか」「何点か」を答える「Decisions API」を一般提供（正式提供）にしたと発表した。画像にも対応した。同社は、比較した小型の汎用AIより平均で28倍速く、10倍安いと説明するが、比べたのは同社が作ったテストだ。</description>
+  </item>
+  <item>
+    <title>大塚商会、営業支援センターでAIエージェントを実装　AVILENが「AI FDE」で技術支援、メール処理や通話分析から見積・受発注へ広げる</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-8/</guid>
+    <description>AI企業のAVILENは12月18日、大塚商会の営業支援センターが進める「SSC Smart Work AI Project」で、AIエージェント（指示を受けて仕事を自分で進めるAI）の開発と実装を技術面から支えていると発表した。2026年度はメール処理や通話の分析などに取り組み、2027年度は見積・受発注業務の自動化へ広げる計画だ。</description>
+  </item>
+  <item>
+    <title>OpenAI、社内研究でAIが下す判断の「人の見張り」を調査　Codexの設計判断は4月の16倍に、異議は約6%どまり</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-9/</guid>
+    <description>OpenAIは12月18日、社内の研究でAIエージェントがどれだけ判断を下し、人がそれをどこまで見張れているかを測った調査を公開した。同社のAI「Codex」が研究の進め方について下した判断は、11月には4月の16倍に増えた。一方で、研究者が異議を唱えたのは約6%で、研究者がAIの作業内容を正しく答えられた割合は半分ほどだった。</description>
+  </item>
+  <item>
+    <title>Google、日本の子どもの安全なAI活用に3つの施策　Google.orgがソーシャルメディア研究会に100万ドル、小中高生3万人に3年で学びの場</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-19/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-10/</guid>
+    <description>Googleは12月18日、日本の子どもや若者とその家族が、AIを含むデジタルの世界を安全に使えるようにする3つの取り組みを発表した。慈善部門のGoogle.orgが一般社団法人ソーシャルメディア研究会に100万米ドルを支援し、AIを学ぶ日本語の教材も公開した。</description>
+  </item>
+  <item>
     <title>Anthropic、ほとんどのアプリで声で書ける「クイックライト」を公開　Claudeがその場で清書、スマホ1台の通訳機能も</title>
     <link>https://nowonair.vercel.app/articles/2026-12-18/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-17/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-5/</guid>
     <description>Google DeepMindは12月16日（米国時間）、音声と映像で会話するAI「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Duplex 1は、見る・聞く・話すを同時にこなす同社初のモデル。Live 1は70以上の言語に対応し、スマートフォンのGeminiアプリでも提供が始まった。</description>
-  </item>
-  <item>
-    <title>OpenAI、企業のAI利用の差が半年で4.9倍から8.1倍に拡大と発表　先進企業はAIに画面操作まで任せる</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-6/</guid>
-    <description>OpenAIは12月15日（米国時間）、企業向けChatGPTの利用状況をまとめた調査を公開した。利用が多い上位10%の企業と標準的な企業の差は、5月の4.9倍から11月には8.1倍に広がった。標準的な企業の利用も、この1年で2倍以上に増えている。</description>
-  </item>
-  <item>
-    <title>富士通、SAPの導入から保守までをAIエージェントで支援　2027年1月に提供開始、社内では新規開発の期間を約50%短縮</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-7/</guid>
-    <description>富士通は12月16日、基幹システム「SAP」の要件定義から運用・保守までにAIエージェントを使う「AI-Driven SAP Delivery」の取り組みを発表した。このモデルを使うサービスは2027年1月から正式に提供する。各工程の期間を20〜40%短くすることを目指す。</description>
-  </item>
-  <item>
-    <title>Google、学校が検索のAI機能を外せるように　「AIによる概要」などのない検索を世界の小中高で数カ月以内に提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-8/</guid>
-    <description>Googleは12月16日（米国時間）、学校の管理者が、AI機能のないGoogle検索を生徒向けに選べるようにすると発表した。米連邦取引委員会（FTC）との合意を受けた対応で、今後数カ月で世界の小中高校に提供する。保護者も、家庭で子どものアカウントに同じ設定ができるようになる。</description>
-  </item>
-  <item>
-    <title>英当局、MetaにWhatsAppで他社のAIエージェントを使えるよう命令　自社の「Muse」だけを優遇していないか調査中</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-9/</guid>
-    <description>英国の競争・市場庁（CMA）は12月14日、Metaに対し、WhatsApp上で他社のAIエージェントが動けるようにする暫定措置を命じた。調査を始めた12月9日の直前と同じ条件で認めるよう求めている。競争法に違反したかどうかは、まだ判断していない。</description>
-  </item>
-  <item>
-    <title>Anthropic、AI企業の中に独立した評価者を置く法律を提言　社内の安全担当と同等の権限で調べ、結果を公開する7原則</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-10/</guid>
-    <description>Anthropicは12月15日（米国時間）、最先端のAIを開発する企業の中に、外部の独立した評価者を常駐させる法律の考え方を7つの原則にまとめた。評価者に社内の安全担当者とほぼ同じ情報を見せ、開発企業が内容を左右できない形で報告書を公開する。2027年の法制化を各国の政策担当者に求めている。</description>
-  </item>
-  <item>
-    <title>OpenAI、ChatGPTの「Chat」と「Work」を1つの画面に統合　質問から資料作成まで同じ会話で、利用枠はCodexと共通に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-16/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-1/</guid>
-    <description>OpenAIは12月14日（米国時間）、ChatGPTの「Chat」と「Work」のタブをなくし、1つの会話にまとめると発表した。ちょっとした質問から、ファイルの作成やウェブ上の操作を伴う仕事まで、画面を切り替えずに頼めるようになる。Plus、Pro、Businessで同日から順次提供し、Enterpriseはベータ版から始める。</description>
-  </item>
-  <item>
-    <title>NEC、約200体の「AI社員」を人が統治する運用センター「AIOC」を開始　担当・権限・費用をまとめて管理し、異常時は人が止める</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-16/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-2/</guid>
-    <description>NECは12月14日、社内で働く約200体の「AI社員」を人が統治する「AI-Workforce Intelligence Operations Center（AIOC）」を新設し、12月に運用を始めたと発表した。AI社員の担当、権限、成果、費用を一元的に把握し、稼働や品質を常時監視する。重要な判断は人が担い、問題が起きたときは緊急停止もできる。</description>
-  </item>
-  <item>
-    <title>Google、判定専用モデル「Gemini Decision 2」を公開　画像・音声・動画・PDFもそのまま判定し、応答は120〜170ミリ秒</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-16/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-3/</guid>
-    <description>Googleは12月15日（米国時間）、選択や判定だけを返すAIモデル「Gemini Decision 2」を公開した。文章に加えて画像、音声、動画、PDFを受け取り、「はい・いいえ」や選択肢ごとの確率を返す。前モデルより速く正確になったとし、料金は入力100万トークンあたり0.10ドル、出力は無料のまま据え置いた。</description>
-  </item>
-  <item>
-    <title>Sakana AI、AIエージェント「Sakana Code」を公開　中核部分はオープンソース、複数のAIを束ねる新モデル「Fugu Max v2」を標準搭載</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-16/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-4/</guid>
-    <description>Sakana AIは12月15日、プログラミングや資料づくりを手伝うAIエージェント「Sakana Code」と、複数のAIモデルに仕事を割り振る新モデル「Fugu Max v2」を公開した。Sakana Codeの中核部分とコマンド版は、Apache 2.0ライセンスでGitHubに公開している。macOS向けのアプリと、macOS・Linux向けのコマンド版がある。</description>
-  </item>
-  <item>
-    <title>ドコモFG、「dカード」の不正利用調査にAIを導入　10月の申告の約75%で、AIの判定をもとに補償などの対応へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-16/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-16/story-5/</guid>
-    <description>NTTドコモ・フィナンシャルグループ（ドコモFG）は12月15日、「dカード」の不正利用を調べる業務の一部にAIを導入したと発表した。身に覚えのない利用の申告を受けると、AIが取引情報や申告内容を分析し、「不正判定」と「要確認判定」に分ける。10月に受け付けた案件の約75%で、AIの判定をもとに補償などの対応へ進んだという。</description>
   </item>
 </channel>
 </rss>
