@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を公開　料金は据え置き、無料プランの標準もSonnet 5.6に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-1/</guid>
+    <description>Anthropicは12月21日、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表した。どちらも前の世代と同じ料金で、コーディングや分析、図や画面を読み取る力を高めたという。無料プランの標準モデルもSonnet 5.6に変わる。話しかけて立体の設計図を作る新機能も、有料プランで試験提供を始めた。</description>
+  </item>
+  <item>
+    <title>文科省、学校の生成AIガイドライン改定の素案を示す　心の依存や、考える過程が抜け落ちるリスクを明記、AIを提供する会社の責任も新たに記載</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-2/</guid>
+    <description>文部科学省は12月23日、小中高校などでの生成AIの使い方を示すガイドラインの改定素案を、中央教育審議会の特別委員会（第12回）に示した。AIは使い方によって人の力を補い、広げる道具にもなり得るとしたうえで、子どもの心理的な依存や、自分で考える過程が抜け落ちるリスクを具体的に書き込んだ。まだ素案で、決定ではない。</description>
+  </item>
+  <item>
+    <title>メルカリ、MetaのAI「Muse」から出品まで可能に　下書きはAI、最後の承認は本人　値段の変更は上下20%まで</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-3/</guid>
+    <description>メルカリは12月22日、Metaの個人向けAIエージェント「Muse」から、メルカリへの出品や出品の管理ができるようになったと発表した。商品の情報を伝えると、AIが出品の下書きを作る。出品の前には必ず本人の承認が必要で、購入と支払いはMuseの中ではできない。</description>
+  </item>
+  <item>
+    <title>電話の一次対応をAIに任せる「rusubot.ai」、BBIXが提供開始　月額39,800円の固定料金、応対の内容は文章で設定</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-4/</guid>
+    <description>BBIXは12月24日、AIが電話に出て用件を聞き取る「rusubot.ai（るすぼっと・えーあい）」の提供を始めた。応対のしかたは文章で設定でき、プログラミングの知識は要らない。通話の内容は自動で要約され、担当者にメールなどで届く。料金は1番号あたり月額39,800円（税抜）の固定だ。</description>
+  </item>
+  <item>
+    <title>OpenAI、守る側の専門家向けAI「GPT-6.2 Cyber」を発表　設計図がない完成品のソフトも調べて修正、提供先は審査制</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-5/</guid>
+    <description>OpenAIは12月21日、サイバー防御向けのAIモデル「GPT-6.2 Cyber」を発表した。ソフトの弱点を見つけ、直し、その直し方に抜け道がないかまで確かめる。元の設計図にあたるソースコードがなくても、完成したソフトや機器を調べられるという。審査を通った一部の顧客だけに提供する。</description>
+  </item>
+  <item>
+    <title>ChatGPTの「dot」、会議を聞いて議事録と宿題リストを作成　参加者として入らず、パソコンの音声から文字起こし</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-6/</guid>
+    <description>OpenAIは12月22日、ChatGPTの担当AI「dot」が会議を聞き取り、文字に起こす機能の提供を始めた。会議が終わると、議事録とやることの一覧を作る。使うには参加者全員の許可が前提だ。まずは法人向けのBusinessとEnterpriseの対象者が、macOSのデスクトップアプリで使えるようになる。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、AIエージェントの「見張り役」を発表　隠れた命令による乗っ取りを減らし、社内では99%近い操作を止めずに通す</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-7/</guid>
+    <description>Google DeepMindは12月21日、自分で作業を進めるAIエージェントを見張る仕組みを発表した。AIが行動を起こす直前に中身を調べ、怪しい動きを止める。Webページや文書に隠された命令で、AIが乗っ取られる攻撃を防ぐのが狙いだ。Google社内ではすでに数千万件の作業を守っているという。</description>
+  </item>
+  <item>
+    <title>LINEヤフーの「Agent i」、気になる話題をAIが追いかけて届ける　300以上のテーマを毎日更新、出典も表示</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-8/</guid>
+    <description>LINEヤフーは12月21日、AIエージェント「Agent i」で、気になるテーマの情報を集めて整理する「情報収集」エージェントの提供を始めた。300以上のテーマから選ぶと、AIが複数の記事やWebの情報を一つにまとめる。内容は新しい情報に応じて毎日更新され、元の記事もたどれる。</description>
+  </item>
+  <item>
+    <title>OpenAI、社内の研究も「安全の説明書」がないと実行できない仕組みに　3カ月で41回以上停止、実際の書類も一部伏せて公開</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-9/</guid>
+    <description>OpenAIは12月22日、AIの研究を始める前に安全性を書類で説明し、承認を受ける「セーフティケース」の運用状況を公表した。AIモデルを動かす社内の研究は、すべて承認が必要になった。実際の訓練で使った書類も、機密部分を伏せて公開している。研究の速さには大きな負担が出たと認めた。</description>
+  </item>
+  <item>
+    <title>OpenAI、金融機関向けChatGPTを強化　条件に合う会社探しや、決算説明会の発言から録音の該当箇所へ移動も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-24/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-10/</guid>
+    <description>OpenAIは12月22日、銀行や運用会社向けの「ChatGPT for Financial Services」を更新した。最新モデル「GPT-6.3 Astra」に合わせて資料の検索を作り直し、条件に合う会社を探す機能や、決算説明会の文字起こしから録音の該当部分へ移る機能を加えた。金融機関向けに同日から提供する。</description>
+  </item>
+  <item>
     <title>Google、新モデル「Gemini Helium」を公開　Hydrogenと同等の賢さで出力を4割以上削減、コーディング費用は2〜3割安く</title>
     <link>https://nowonair.vercel.app/articles/2026-12-19/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-18/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-5/</guid>
     <description>フランスのMistral AIは12月17日、新しいAIモデル群「Mistral 5」から「Nano」と「Flash」のプレビュー版を公開した。モデルの中身（重み）をダウンロードでき、自社の設備でも動かせる。NVIDIAなどと共同で開発した。</description>
-  </item>
-  <item>
-    <title>PayPay、ChatGPTの会話からクーポンを探して獲得できるプラグインを公開　「駅近でランチ」の相談に使える店を提案</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-18/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-6/</guid>
-    <description>PayPayは12月17日、ChatGPTの中で「PayPayクーポン」を探して獲得できるプラグインの提供を始めた。ランチの店などを相談すると、会話の内容に合ったクーポンが使える店を提案する。アカウントをつなげば、その場でクーポンを獲得できる。</description>
-  </item>
-  <item>
-    <title>SmartHR、配置や育成を相談できる「タレントマネジメントAI」を提供　店長候補を根拠つきで提示、最終判断は人に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-18/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-7/</guid>
-    <description>人事労務ソフトのSmartHRは12月17日、従業員のデータをもとに配置や育成を相談できる「タレントマネジメントAI」の提供開始を発表した。普段の言葉で質問すると、候補者とその根拠を示す。「SmartHR」の有償オプションで、2027年1月から新しい顧客を含めて販売を本格化する。</description>
-  </item>
-  <item>
-    <title>東芝、AIを学び直させずに新しい部品を見分ける「図鑑型」の画像認識を開発　熟練者の知識は言葉で書き足せる</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-18/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-8/</guid>
-    <description>東芝は12月17日、見た目がよく似た設備や部品を画像から見分けるAIを開発したと発表した。見本の画像と見分けるための特徴をまとめた「図鑑」をAIが自動で作り、照らし合わせて判断する。新しい種類が増えても、AIを学び直させず、図鑑に追加すれば対応できる。</description>
-  </item>
-  <item>
-    <title>Yahoo!ふるさと納税、AIに相談して返礼品を選べるように　「今年あといくら寄附できる？」に寄附履歴から回答</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-18/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-9/</guid>
-    <description>LINEヤフーは12月17日、「Yahoo!ふるさと納税」で、生成AIに相談しながら返礼品を探せる機能の提供を始めた。寄附できる上限額の目安を計算し、予算に合う返礼品を組み合わせて提案する。ChatGPTからも返礼品を検索できるようになった。</description>
-  </item>
-  <item>
-    <title>名古屋に製造業向けロボットAIの「練習場」　STATION Aiが開設、愛三工業・CKD・東海理化の現場作業からデータを集める</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-18/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-18/story-10/</guid>
-    <description>名古屋市の起業支援拠点を運営するSTATION Aiは12月15日、製造業向けロボットAIのデータ収集・検証拠点「STATION Ai Data Foundry」を開いた。実際の部品や工具を持ち込んで工場の作業を再現し、人とロボットの動きを記録する。愛三工業、CKD、東海理化の課題から検証を始める。</description>
-  </item>
-  <item>
-    <title>Google、サイバー防御に特化したAI「Gemini Titanium」を発表　Chromeで未知の弱点140件を発見、提供先は審査を通った組織だけ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-1/</guid>
-    <description>Googleは12月16日（米国時間）、サイバー防御に特化したAIモデル「Gemini Titanium」を発表した。ソフトウェアの弱点を見つけ、直すところまでを支援する。攻撃にも使える能力を持つため、新しい審査枠「Fairwind Beacon」で承認した組織だけに提供する。</description>
-  </item>
-  <item>
-    <title>OpenAI、ChatGPT Plusでも「dot」にメールで仕事を頼めるように　転送やCCで依頼、社外への問い合わせメールも代行</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-2/</guid>
-    <description>OpenAIは12月15日（米国時間）、継続的な仕事を任せるAI「dot」のメール機能を、ChatGPT Plusにも順次提供すると発表した。dotに専用のメールアドレスを持たせ、メールを転送したりCCに入れたりするだけで仕事を頼める。自分の受信箱をChatGPTに接続する必要はない。</description>
-  </item>
-  <item>
-    <title>KDDI、通信エリアを調整するAIを「AIが設計」　約1カ月の作業を1週間程度に縮め、全国の通信網に導入</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-3/</guid>
-    <description>KDDIとKDDI総合研究所は12月16日、通信エリアを自動で調整するAIの設計を、別のAIエージェントに任せる仕組みを開発し、全国の商用ネットワークに導入したと発表した。専門の人材が1カ月程度かけていた工程を、1週間程度に縮めた。</description>
-  </item>
-  <item>
-    <title>Adobe、PhotoshopとLightroomに生成AIをまとめてオフにする設定　使わない条件の仕事に対応、IllustratorとInDesignは1月</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-4/</guid>
-    <description>Adobeは12月16日（米国時間）、PhotoshopとLightroomで、生成AIの機能をまとめてオフにできる設定を追加した。報道写真や、取引先から生成AIの不使用を求められる仕事などに対応する。初期設定はオンのままで、使わない人が自分で切り替える。</description>
-  </item>
-  <item>
-    <title>Google、聞きながら話せる音声AI「Gemini Live Duplex 1」を公開　相づちや割り込みにも対応、実用向け「Gemini Live 1」はアプリで提供</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-17/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-17/story-5/</guid>
-    <description>Google DeepMindは12月16日（米国時間）、音声と映像で会話するAI「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Duplex 1は、見る・聞く・話すを同時にこなす同社初のモデル。Live 1は70以上の言語に対応し、スマートフォンのGeminiアプリでも提供が始まった。</description>
   </item>
 </channel>
 </rss>
