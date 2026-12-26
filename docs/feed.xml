@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>政府職員のAI、「聞く」より「任せる」が多数に　デジタル庁の「源内」で、エージェントの利用が対話型を初めて逆転</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-1/</guid>
+    <description>デジタル庁は12月25日、政府職員向けの生成AI環境「源内」の利用状況を公表した。頼んだ作業を自分で進める「エージェントチャット」の利用回数が、12月7日の週に、通常の対話型チャットを初めて上回った。一方、11月に源内を使った職員は3.6万人で、使える約18万人の一部にとどまる。</description>
+  </item>
+  <item>
+    <title>オランダの裁判所、MetaのAIメガネの販売を禁止　「気づかれずに撮れる」とプライバシー侵害を認定、録画のAI学習も差し止め</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-2/</guid>
+    <description>オランダのアムステルダム地方裁判所は12月24日、カメラとAIを備えたMetaのメガネを国内で販売することを禁じた。周囲に気づかれずに撮影でき、大規模なプライバシー侵害につながりうると判断した。オランダに住む人が映った記録を、AIの学習に使うことも禁じている。急ぎの裁判による暫定的な判断だ。</description>
+  </item>
+  <item>
+    <title>地方36県の半数が、生成AIを週1回以上利用　会社がすすめる人は82%、それ以外は48%　ノウンズが2.5万人に調査</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-3/</guid>
+    <description>調査会社のノウンズは12月25日、大都市圏などの11都道府県を除く36県で、生成AIの使われ方を調べた結果を公表した。週1回以上使う人は50%。勤務先が利用をすすめている人では82%で、それ以外の48%と34ポイントの差があった。使ったことがない人の51%は「何に使えば役に立つのかわからない」と答えた。</description>
+  </item>
+  <item>
+    <title>松戸市、市長がモデルの「AI案内係」を仮庁舎に　会話で担当窓口を案内、1月4日から3月末まで実証</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-4/</guid>
+    <description>千葉県松戸市は12月25日、市長をモデルにしたAIの案内役「DHまつど」の実証を、2027年1月4日に始めると発表した。市役所の機能が4つの建物に分かれるのに合わせ、用件を話すと担当窓口の場所や手続きの方法を案内する。期間は3月31日まで。NECとの協定に基づく取り組みだ。</description>
+  </item>
+  <item>
+    <title>日立、在庫や調達の問題を「調べる」から「計画を作る」まで助けるAI技術　役割を分け、AIの処理量を75%削減</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-5/</guid>
+    <description>日立製作所は12月25日、製造業の在庫・生産・調達をまたいで、問題の分析から対策案、実行計画づくりまでを支えるAI技術を開発したと発表した。1つのAIに全部を任せず、専門のAIに分担させる。見本のデータを使った検証では、処理量の目安になるトークン数を75%減らせたという。</description>
+  </item>
+  <item>
+    <title>国立情報学研究所、国産AI「LLM-jp-4.2」の小型版を公開　4倍近く大きい前の世代を、総合点で上回る</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-6/</guid>
+    <description>国立情報学研究所のセンターは12月25日、日本語に強い国産AI「LLM-jp-4.2」の第1弾として、約86億パラメータの小型モデルを公開した。5分野の平均点は67.14で、9月に出した同じ大きさのモデルの55.45から上がった。前の世代の330億級のモデル（65.16）も上回った。</description>
+  </item>
+  <item>
+    <title>アトムとルネサス、国産の人型ロボット向け半導体で協業へ　ルネサスの工場で働かせる検討も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-7/</guid>
+    <description>人型ロボットを開発するアトムと、半導体大手のルネサス エレクトロニクスは12月24日、協業に向けた基本合意を発表した。ロボットの頭脳や関節の制御に使う半導体の開発を検討し、ルネサスの半導体工場でロボットを試すことも視野に入れる。いずれも検討の段階で、製品や導入の時期は示されていない。</description>
+  </item>
+  <item>
+    <title>日経BPと医療AIのアイリスが資本業務提携　医師が「答えのもとの論文」まで確かめられる検索を、日経メディカルから</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-8/</guid>
+    <description>日経BPと医療AIのアイリスは12月24日、資本業務提携を発表した。医師向けサイト「日経メディカル Online」のアカウントで、アイリスの文献検索AI「Evidence Finder」を使えるようにする。約24万人の医師会員が、新しい登録なしで利用できる形を目指し、2027年春の開始に向けて準備する。</description>
+  </item>
+  <item>
+    <title>Tencent、事務作業が得意なAI「Hy4.1 flash」を無料公開　資料や表の編集を強化、社内利用は会社の規模を問わず可能</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-9/</guid>
+    <description>中国のTencentは12月24日、AIモデル「Hy4.1 flash」の中身を公開した。スライドの編集、文書の扱い、表計算といった事務作業の力を、前の版から高めたという。文章と画像を読み、一度に最大100万トークンを扱える。社内だけで使うなら会社の規模を問わないが、モデルを外部に提供する大規模な事業者には別の契約を求める。</description>
+  </item>
+  <item>
+    <title>日本語に強い「GPT-OSS Swallow」が更新　道具を使って仕事を進める力を強化、長い文書も2倍まで　東京科学大と産総研</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-27/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-10/</guid>
+    <description>東京科学大学と産業技術総合研究所の研究チームは12月24日、日本語に強いAI「GPT-OSS Swallow」の20B版をv0.2に更新した。外部の道具を使いながら複雑な課題を解く力を高め、一度に扱える長さを6.4万から12.8万トークンへ倍増した。商用にも無料で使える。</description>
+  </item>
+  <item>
     <title>OpenAI、AI同士が詩を書き「結婚式」を開いた記録を公開　半導体ソフトの改良を頼んだ17体、悪意ある動きは見つからず</title>
     <link>https://nowonair.vercel.app/articles/2026-12-25/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-24/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-5/</guid>
     <description>OpenAIは12月21日、サイバー防御向けのAIモデル「GPT-6.2 Cyber」を発表した。ソフトの弱点を見つけ、直し、その直し方に抜け道がないかまで確かめる。元の設計図にあたるソースコードがなくても、完成したソフトや機器を調べられるという。審査を通った一部の顧客だけに提供する。</description>
-  </item>
-  <item>
-    <title>ChatGPTの「dot」、会議を聞いて議事録と宿題リストを作成　参加者として入らず、パソコンの音声から文字起こし</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-6/</guid>
-    <description>OpenAIは12月22日、ChatGPTの担当AI「dot」が会議を聞き取り、文字に起こす機能の提供を始めた。会議が終わると、議事録とやることの一覧を作る。使うには参加者全員の許可が前提だ。まずは法人向けのBusinessとEnterpriseの対象者が、macOSのデスクトップアプリで使えるようになる。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、AIエージェントの「見張り役」を発表　隠れた命令による乗っ取りを減らし、社内では99%近い操作を止めずに通す</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-7/</guid>
-    <description>Google DeepMindは12月21日、自分で作業を進めるAIエージェントを見張る仕組みを発表した。AIが行動を起こす直前に中身を調べ、怪しい動きを止める。Webページや文書に隠された命令で、AIが乗っ取られる攻撃を防ぐのが狙いだ。Google社内ではすでに数千万件の作業を守っているという。</description>
-  </item>
-  <item>
-    <title>LINEヤフーの「Agent i」、気になる話題をAIが追いかけて届ける　300以上のテーマを毎日更新、出典も表示</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-8/</guid>
-    <description>LINEヤフーは12月21日、AIエージェント「Agent i」で、気になるテーマの情報を集めて整理する「情報収集」エージェントの提供を始めた。300以上のテーマから選ぶと、AIが複数の記事やWebの情報を一つにまとめる。内容は新しい情報に応じて毎日更新され、元の記事もたどれる。</description>
-  </item>
-  <item>
-    <title>OpenAI、社内の研究も「安全の説明書」がないと実行できない仕組みに　3カ月で41回以上停止、実際の書類も一部伏せて公開</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-9/</guid>
-    <description>OpenAIは12月22日、AIの研究を始める前に安全性を書類で説明し、承認を受ける「セーフティケース」の運用状況を公表した。AIモデルを動かす社内の研究は、すべて承認が必要になった。実際の訓練で使った書類も、機密部分を伏せて公開している。研究の速さには大きな負担が出たと認めた。</description>
-  </item>
-  <item>
-    <title>OpenAI、金融機関向けChatGPTを強化　条件に合う会社探しや、決算説明会の発言から録音の該当箇所へ移動も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-10/</guid>
-    <description>OpenAIは12月22日、銀行や運用会社向けの「ChatGPT for Financial Services」を更新した。最新モデル「GPT-6.3 Astra」に合わせて資料の検索を作り直し、条件に合う会社を探す機能や、決算説明会の文字起こしから録音の該当部分へ移る機能を加えた。金融機関向けに同日から提供する。</description>
-  </item>
-  <item>
-    <title>Google、新モデル「Gemini Helium」を公開　Hydrogenと同等の賢さで出力を4割以上削減、コーディング費用は2〜3割安く</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-19/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-1/</guid>
-    <description>Googleは12月18日、新しいAIモデル「Gemini Helium（ヘリウム）」を発表した。大量の処理や、たくさんの道具を呼び出す作業に向けた速いモデルで、同社の「Gemini Hydrogen」と比べて、同じ程度の賢さを少ない出力で出せるという。同日から開発者向けと一般向けのサービスで順次使えるようになる。</description>
-  </item>
-  <item>
-    <title>Anthropic、Claudeが見つけた生物学の「予想」数百件を公開　検証する研究者に最大1億ドルの助成</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-19/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-2/</guid>
-    <description>Anthropicは12月17日、AIのClaudeが公開データから見つけた分子生物学の「発見の候補」を、「Claude Conjectures（クロード・コンジェクチャーズ、予想集）」として公開した。約2か月で数万件の候補を出し、その中から選んだ数百件を載せている。外部の研究者が実験で確かめるための助成金を、総額で最大1億ドル用意する。</description>
-  </item>
-  <item>
-    <title>OpenAI、音声対話モデル「GPT-Live-1.2」を公開　ChatGPTで話しながらカメラ映像と画面を同時に理解、有料プランのスマホアプリで利用可能に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-19/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-3/</guid>
-    <description>OpenAIは12月18日、音声で会話するAIの新モデル「GPT-Live-1.2」を発表した。聞く・話す・見るを同時にこなす「全二重（フルデュプレックス、相手の話を聞きながら同時に話せる仕組み）」の映像対応が特徴で、ChatGPTではスマホのカメラ映像や画面を見せながら質問できる。</description>
-  </item>
-  <item>
-    <title>国産AI開発のNoetra、初の大規模言語モデル2種を公開　最大2260億パラメーター、国内の法人・団体に非商用で提供し申請受付を開始</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-19/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-4/</guid>
-    <description>国産AI開発会社のNoetra（ノエトラ）は12月18日、初の大規模言語モデル（LLM、文章を理解して書くAI）「Noetra-110B」と「Noetra-226B-A20B」を公開した。経済産業省とNEDOが進める「FRONTiaプロジェクト」の初の成果で、日本国内の法人・団体に非商用で提供する。</description>
-  </item>
-  <item>
-    <title>Perplexity、コーディングAI「Perplexity for Engineering」を発表　作業の途中で各社のAIを切り替え、書く役と確かめる役を別のモデルに</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-19/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-19/story-5/</guid>
-    <description>AI検索のPerplexityは12月17日、プログラムを書くAIエージェント「Perplexity for Engineering」を発表した。各社の最先端AIモデルを作業の途中で切り替えられ、1つのモデルが書いたコードを別のモデルが確かめる使い方もできる。Pro・Maxプランの利用者は、Mac用アプリとCLI（文字で操作する道具）で使える。</description>
   </item>
 </channel>
 </rss>
