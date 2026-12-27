@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>中小企業のAI活用、国が手引きの案を公開　「狭く・小さく・早く」の4ステップと19業種の手順、1月29日まで意見募集</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-1/</guid>
+    <description>中小企業庁は12月25日、中小企業がAIを仕事に取り入れるための「中小企業AX実装ガイドライン」の案を公開し、意見の募集を始めた。初めて使う会社を想定し、業務の選び方から社内ルールのひな形までをまとめた。飲食、小売、建設、介護など19業種には、業種別の手順書も付く。</description>
+  </item>
+  <item>
+    <title>政府のAIルール、「自分で動くAI」に対応へ　戻せない操作は人の承認を求め、回数や費用にも上限　デジタル庁が改定案</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-2/</guid>
+    <description>デジタル庁は12月25日の有識者会議で、政府が生成AIを買い、使うときのガイドラインの改定方針案を示した。自分で手順を考えて動くAIエージェントを対象に加え、取り消せない操作はAIの判断だけでは実行できないようにする。全府省庁で使うAIの仕組みは305件に増えた。</description>
+  </item>
+  <item>
+    <title>Google DeepMind、Geminiに「暗号破り」を手伝わせない制限　防御や教育の利用は続けられるが、誤って断る場合も</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-3/</guid>
+    <description>Google DeepMindは12月27日、広く使われている暗号を破る目的でGeminiを使えないようにする安全対策を始めたと発表した。AIによって暗号の解読研究が急速に進み、通信や金融を守る仕組みへの危険が高まっているためだ。守る側の作業や、暗号を学ぶ使い方は続けられるとしている。</description>
+  </item>
+  <item>
+    <title>韓国の税関申告サイトに、AIを使ったとみられる不正侵入　約86万人分の情報が流出か、旅行者の名前や生年月日など</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-4/</guid>
+    <description>韓国の関税庁は12月25日、旅行者が使う税関申告サイトが、AIを使ったとみられる不正な侵入を受けたと発表した。約86万人分の個人情報が流出したと推定している。運営を担う韓国関税情報院も、情報の一部が流出したことを認め、サイト上で謝罪した。正確な規模は調査中だ。</description>
+  </item>
+  <item>
+    <title>OpenAIのAI、数学の「100万ドル問題」の証明を公開　数の世界の難問を完全な形で解いたと主張、専門家の確認はこれから</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-5/</guid>
+    <description>OpenAIは12月25日、数学の難問「バーチ・スウィンナートン＝ダイアー予想」を、AIが証明したとする論文を公開した。賞金100万ドルがかかる7つの難問の1つだ。19日に示した一部の証明を、予想の全体に広げた。ただし、第三者の専門家による検証は終わっていない。</description>
+  </item>
+  <item>
+    <title>国産AIとSakana AIの「まとめ役」が連携　国立情報学研究所と協定、2027年に研究者向けの試験提供へ</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-6/</guid>
+    <description>国立情報学研究所とSakana AIは12月25日、AIシステムの共同開発に向けた協定を結んだ。研究所が作る国産AI「LLM-jp」を、複数のAIを使い分けるSakana AIの仕組み「Sakana Fugu」に組み込む。2027年に、大学や研究機関の研究者へ試験的に提供する予定だ。</description>
+  </item>
+  <item>
+    <title>SK hynix、AI向けの新しいメモリ「HBM4E」を量産開始　電力の効率は20%以上向上、需要の変化で8段積みを先に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-7/</guid>
+    <description>韓国の半導体大手SK hynixは12月27日、AI向けの高速メモリ「HBM4E」の開発を終え、量産を始めたと発表した。前の世代のHBM4と比べ、電力の効率が20%以上よくなったという。12段のほかに用意していた8段積みの製品を、予定より早く量産に移した。</description>
+  </item>
+  <item>
+    <title>会社のひな形どおりに、AIが資料を作成・手直し　「Stella Agent」提供開始、集計から報告スライドまで一度に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-8/</guid>
+    <description>SUPERNOVAは12月25日、会社向けの生成AIサービス「Stella AI for Biz」で、資料作りをまとめて頼める「Stella Agent」の提供を始めた。会社のひな形や過去の資料を渡すと、色や文字、ロゴの位置を読み取り、同じ形式で新しい資料を作る。2027年春の予定を前倒しした。</description>
+  </item>
+  <item>
+    <title>店のスタッフがLINEで話しかけると、AIが本部のマニュアルから回答　「NetBot」に新機能、月額10万円から</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-9/</guid>
+    <description>イーコースは12月25日、問い合わせに答えるAI「NetBot」で、フランチャイズの加盟店向けにLINEとの連携を始めた。店のスタッフがLINEから声や文字で質問すると、本部が登録したマニュアルをもとに、手順や申込先を画面に表示する。本部に集まる同じ質問を減らす狙いだ。</description>
+  </item>
+  <item>
+    <title>Vercel、依頼の難しさでAIを自動で使い分け　簡単な仕事は安いモデルへ、会話の途中の切り替え損も計算</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-28/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-10/</guid>
+    <description>Webサービスの開発基盤を提供するVercelは12月26日、頼まれた内容に合わせてAIモデルを自動で選ぶ「Auto Routing」を、試験版として公開した。依頼の難しさを4段階で判定し、力が足りるモデルの中から費用も見て振り分ける。開発者がモデルを1つずつ選ぶ手間を減らす。</description>
+  </item>
+  <item>
     <title>政府職員のAI、「聞く」より「任せる」が多数に　デジタル庁の「源内」で、エージェントの利用が対話型を初めて逆転</title>
     <link>https://nowonair.vercel.app/articles/2026-12-27/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-25/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-5/</guid>
     <description>freeeは12月22日、AIを使ったシステム開発を手がける「AI開発ラボ」（京都市）が子会社として加わったと発表した。中小・中堅企業に向けて、freeeとつながる業務システムの個別開発と、AIの研修・相談を提供する。開発の費用と期間は、従来の受託開発の約3分の1だと説明している。</description>
-  </item>
-  <item>
-    <title>相づちを打ち、割り込みにも応じる日本語の音声AI　国立情報学研究所が「LLM-jp-Moshi-v1.1」を無料公開</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-6/</guid>
-    <description>国立情報学研究所のセンターは12月22日、聞きながら同時に話せる日本語の音声AI「LLM-jp-Moshi-v1.1」を公開した。相手が話している途中の相づちや、割り込みに対応し、人同士に近い会話を目指す。2種類を無料で配り、商用にも使えるライセンスを付けた。ただし試作段階で、応答が不自然になることもある。</description>
-  </item>
-  <item>
-    <title>川崎重工・ミスミ・ugo、ロボット用ソフトの「お店」づくりへ　探して買って使える仕組みを2028年3月に公開目標</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-7/</guid>
-    <description>川崎重工業、ミスミグループ本社、ugoの3社は12月23日、ロボット向けのソフトを探し、買い、使えるようにする流通の仕組みづくりが、国の研究機関NEDOの公募事業に採択されたと発表した。現場ごとに一から作ることが多いロボットのソフトを、別の現場でも使いやすくする。2027年9月に実証を始め、2028年3月の一般公開を目指す。</description>
-  </item>
-  <item>
-    <title>Z.aiの主力AI「GLM-5.4」、中身を無料で配布　同じ層を2回通して深く考える新しい作り、商用利用も可能</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-8/</guid>
-    <description>中国のAI企業Z.aiは12月23日、主力AI「GLM-5.4」の学習済みデータを公開した。だれでもダウンロードして、自社の設備で動かせる。AIの中にある28の計算の層を2回繰り返して使い、サイズを増やさずに深く考えさせる作りが特徴だ。商用利用や改変もできるが、AIを貸し出す大手企業には別の条件がある。</description>
-  </item>
-  <item>
-    <title>Claudeが数学の「間違いを点検できる図書館」づくり　385の定理を収録、他のAI製ライブラリでは約1%に重い誤りの疑い</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-9/</guid>
-    <description>Anthropicは12月23日、Claudeを使って数学の一分野をまるごと、コンピューターで点検できる形に書き直した取り組みを公開した。数学者のデイビッド・ジョーダン氏が同社の技術者と進めたもので、385の主要な定理を収めた。AIが書いた証明は、機械の点検に通っても、前提の書き方が間違っていれば意味を失うと指摘している。</description>
-  </item>
-  <item>
-    <title>OpenAIの技術を使うセキュリティ診断、SB C&amp;Sの販売網でも提供へ　まず「外から侵入されるか」の確認から準備</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-10/</guid>
-    <description>SB OAI JapanとSB C&amp;Sは12月24日、企業のシステムの弱点を調べる「Patching as a Service」の3つの診断について、再販に向けた協業で基本合意したと発表した。まず、インターネットに公開している設備へ外から侵入できるかを確かめる診断を対象に、販売の体制を整える。再販の開始日と価格は示していない。</description>
-  </item>
-  <item>
-    <title>Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を公開　料金は据え置き、無料プランの標準もSonnet 5.6に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-1/</guid>
-    <description>Anthropicは12月21日、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表した。どちらも前の世代と同じ料金で、コーディングや分析、図や画面を読み取る力を高めたという。無料プランの標準モデルもSonnet 5.6に変わる。話しかけて立体の設計図を作る新機能も、有料プランで試験提供を始めた。</description>
-  </item>
-  <item>
-    <title>文科省、学校の生成AIガイドライン改定の素案を示す　心の依存や、考える過程が抜け落ちるリスクを明記、AIを提供する会社の責任も新たに記載</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-2/</guid>
-    <description>文部科学省は12月23日、小中高校などでの生成AIの使い方を示すガイドラインの改定素案を、中央教育審議会の特別委員会（第12回）に示した。AIは使い方によって人の力を補い、広げる道具にもなり得るとしたうえで、子どもの心理的な依存や、自分で考える過程が抜け落ちるリスクを具体的に書き込んだ。まだ素案で、決定ではない。</description>
-  </item>
-  <item>
-    <title>メルカリ、MetaのAI「Muse」から出品まで可能に　下書きはAI、最後の承認は本人　値段の変更は上下20%まで</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-3/</guid>
-    <description>メルカリは12月22日、Metaの個人向けAIエージェント「Muse」から、メルカリへの出品や出品の管理ができるようになったと発表した。商品の情報を伝えると、AIが出品の下書きを作る。出品の前には必ず本人の承認が必要で、購入と支払いはMuseの中ではできない。</description>
-  </item>
-  <item>
-    <title>電話の一次対応をAIに任せる「rusubot.ai」、BBIXが提供開始　月額39,800円の固定料金、応対の内容は文章で設定</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-4/</guid>
-    <description>BBIXは12月24日、AIが電話に出て用件を聞き取る「rusubot.ai（るすぼっと・えーあい）」の提供を始めた。応対のしかたは文章で設定でき、プログラミングの知識は要らない。通話の内容は自動で要約され、担当者にメールなどで届く。料金は1番号あたり月額39,800円（税抜）の固定だ。</description>
-  </item>
-  <item>
-    <title>OpenAI、守る側の専門家向けAI「GPT-6.2 Cyber」を発表　設計図がない完成品のソフトも調べて修正、提供先は審査制</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-24/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-24/story-5/</guid>
-    <description>OpenAIは12月21日、サイバー防御向けのAIモデル「GPT-6.2 Cyber」を発表した。ソフトの弱点を見つけ、直し、その直し方に抜け道がないかまで確かめる。元の設計図にあたるソースコードがなくても、完成したソフトや機器を調べられるという。審査を通った一部の顧客だけに提供する。</description>
   </item>
 </channel>
 </rss>
