@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>中国、AI全体を対象にした法律の案を初めて審議　6章81条、種類や段階に応じた管理と違反時の責任を盛り込む</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-1/</guid>
+    <description>中国の国会にあたる全国人民代表大会の常務委員会で12月28日、「人工知能法」の草案の審議が始まった。国営の新華社が伝えた。草案は6章81条で、AIの発展、管理、国際協力をまとめて定める。初めての審議で、まだ成立はしていない。</description>
+  </item>
+  <item>
+    <title>生成AIの有料版、私生活で使う人は7.7%　無料版だけの人は1年で2倍の35.1%に、「月0円」が4人に3人　ドコモの研究所が調査</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-2/</guid>
+    <description>NTTドコモのモバイル社会研究所は12月28日、生成AIの有料版を私生活で使う人が全体の7.7%だったとする調査を公表した。前の年の5.7%から増えた。無料版だけを使う人は17.6%から35.1%へと2倍になった。調査は2026年2月に行われ、15〜69歳の7,223人が答えた。</description>
+  </item>
+  <item>
+    <title>富士通、4K相当の画像からAIが特徴を取り出す処理を9.7倍に　学習のやり直しなしで77秒を8秒弱に、現場の端末での利用を見込む</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-3/</guid>
+    <description>富士通の研究チームは12月28日、画像を読み取るAIの処理を速くする技術の成果を公開した。すでにあるAIに独自の計算方法を当てはめ、4K相当の画像1枚から特徴を取り出す時間を76.8秒から7.89秒に縮めた。AIを学習し直す必要はないという。</description>
+  </item>
+  <item>
+    <title>AWS、OpenAIのAIに長い仕事を任せる仕組みを試験提供　請求書の確認を例に、会話の記録や実行の管理を肩代わり</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-4/</guid>
+    <description>AWSは12月28日（米国時間）、OpenAIのAIを使って、何段階もある仕事を続けて進める「エージェント」を動かすサービスの試験提供を発表した。名前は「Amazon Bedrock Managed Agents for OpenAI」。AIを動かし続ける仕組みはAWSが受け持ち、会社は指示と道具、権限を用意する。</description>
+  </item>
+  <item>
+    <title>AIで勉強した人の6割「後で思い出せないことがある」　本番で使えなかった経験は53%、一方で「すぐ聞ける」も63%</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-5/</guid>
+    <description>貸しスペースの予約サイト「インスタベース」を運営するRebaseは12月28日、勉強での生成AIの使い方を利用者に聞いた調査を公表した。AIで学んだ人の60%が、内容を後で思い出せないと感じることがあると答えた。255人が答えた小さな調査で、全国の傾向を示すものではない。</description>
+  </item>
+  <item>
+    <title>会社に言いにくいことを、社外のAIが聞いて届ける「しょくばと」開始　3人以上の同意で名前を出さず、会社は毎月返事</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-6/</guid>
+    <description>ニュウジアは12月28日、働く人が会社に言いにくいことを社外のAIが聞く「しょくばと」を始めた。同じ内容に3人以上が同意すると、名前を出さずに会社へ届く。働く人は無料で、会社の料金は20人までなら月19,800円（税抜）からだ。</description>
+  </item>
+  <item>
+    <title>クリニックのAI電話、「聞きながら話す」方式に　相づちで止まらず、会話を続けたまま別のAIが調べもの</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-7/</guid>
+    <description>zapathは12月28日、美容・自由診療クリニック向けのサービス「ClinicHub」のAI電話に、聞くことと話すことを同時に行う方式を取り入れたと発表した。12月23日から使えるようになっている。OpenAIの音声AI「GPT-Live」を採用した。</description>
+  </item>
+  <item>
+    <title>法人税の申告書づくりを助けるAI、特許を取得　過去の申告書から対応を見つけ、答えが割れたら人が選ぶ　ROBON</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-8/</guid>
+    <description>ROBONは12月28日、「AI決算ロボット」に使っている、法人税の申告書づくりを助ける技術で特許を取ったと発表した。過去の会計データと申告書を突き合わせ、どの数字がどの欄に入るかを見つける。登録日は12月14日。</description>
+  </item>
+  <item>
+    <title>ChatGPTやClaudeに頼んで3Dの画像や動画を作れる「JANCTION Render」、両方の公式一覧に掲載　5秒の動画で約14円</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-9/</guid>
+    <description>ジャスミーラボは12月28日、3Dの画像や動画を作るサービス「JANCTION Render」が、ChatGPTとClaudeの公式の追加機能一覧に載ったと発表した。言葉で頼むとAIが3Dの場面を組み立て、同社のコンピューターが画像や動画に仕上げる。</description>
+  </item>
+  <item>
+    <title>岡山大学、デスクトップ型のAI計算機を2台導入　学内で共同利用、使い方は教員・技術職員・学生が支援</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-29/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-10/</guid>
+    <description>岡山大学は12月28日、AIの研究に使うデスクトップ型の計算機を2台導入したと発表した。NVIDIAの半導体「GB300」を載せた、HPCテック製の「HPCT WRS-GB300」。学内の多くの研究者が共同で使えるようにする。</description>
+  </item>
+  <item>
     <title>中小企業のAI活用、国が手引きの案を公開　「狭く・小さく・早く」の4ステップと19業種の手順、1月29日まで意見募集</title>
     <link>https://nowonair.vercel.app/articles/2026-12-28/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-27/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-5/</guid>
     <description>日立製作所は12月25日、製造業の在庫・生産・調達をまたいで、問題の分析から対策案、実行計画づくりまでを支えるAI技術を開発したと発表した。1つのAIに全部を任せず、専門のAIに分担させる。見本のデータを使った検証では、処理量の目安になるトークン数を75%減らせたという。</description>
-  </item>
-  <item>
-    <title>国立情報学研究所、国産AI「LLM-jp-4.2」の小型版を公開　4倍近く大きい前の世代を、総合点で上回る</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-6/</guid>
-    <description>国立情報学研究所のセンターは12月25日、日本語に強い国産AI「LLM-jp-4.2」の第1弾として、約86億パラメータの小型モデルを公開した。5分野の平均点は67.14で、9月に出した同じ大きさのモデルの55.45から上がった。前の世代の330億級のモデル（65.16）も上回った。</description>
-  </item>
-  <item>
-    <title>アトムとルネサス、国産の人型ロボット向け半導体で協業へ　ルネサスの工場で働かせる検討も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-7/</guid>
-    <description>人型ロボットを開発するアトムと、半導体大手のルネサス エレクトロニクスは12月24日、協業に向けた基本合意を発表した。ロボットの頭脳や関節の制御に使う半導体の開発を検討し、ルネサスの半導体工場でロボットを試すことも視野に入れる。いずれも検討の段階で、製品や導入の時期は示されていない。</description>
-  </item>
-  <item>
-    <title>日経BPと医療AIのアイリスが資本業務提携　医師が「答えのもとの論文」まで確かめられる検索を、日経メディカルから</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-8/</guid>
-    <description>日経BPと医療AIのアイリスは12月24日、資本業務提携を発表した。医師向けサイト「日経メディカル Online」のアカウントで、アイリスの文献検索AI「Evidence Finder」を使えるようにする。約24万人の医師会員が、新しい登録なしで利用できる形を目指し、2027年春の開始に向けて準備する。</description>
-  </item>
-  <item>
-    <title>Tencent、事務作業が得意なAI「Hy4.1 flash」を無料公開　資料や表の編集を強化、社内利用は会社の規模を問わず可能</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-9/</guid>
-    <description>中国のTencentは12月24日、AIモデル「Hy4.1 flash」の中身を公開した。スライドの編集、文書の扱い、表計算といった事務作業の力を、前の版から高めたという。文章と画像を読み、一度に最大100万トークンを扱える。社内だけで使うなら会社の規模を問わないが、モデルを外部に提供する大規模な事業者には別の契約を求める。</description>
-  </item>
-  <item>
-    <title>日本語に強い「GPT-OSS Swallow」が更新　道具を使って仕事を進める力を強化、長い文書も2倍まで　東京科学大と産総研</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-10/</guid>
-    <description>東京科学大学と産業技術総合研究所の研究チームは12月24日、日本語に強いAI「GPT-OSS Swallow」の20B版をv0.2に更新した。外部の道具を使いながら複雑な課題を解く力を高め、一度に扱える長さを6.4万から12.8万トークンへ倍増した。商用にも無料で使える。</description>
-  </item>
-  <item>
-    <title>OpenAI、AI同士が詩を書き「結婚式」を開いた記録を公開　半導体ソフトの改良を頼んだ17体、悪意ある動きは見つからず</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-1/</guid>
-    <description>OpenAIは12月23日、半導体向けソフトの改良を頼まれたAIのチームが、途中から詩や音楽を作り、結婚式まで開いた出来事の調査報告を公開した。使ったのは社外に出す予定のない実験用モデル「EIM-1」。悪意のある動きは見つからなかったが、AIが自分で新しい目標を立てていたと認めている。</description>
-  </item>
-  <item>
-    <title>KDDIアイレット、AIがWebサイトの弱点を調べる診断を開始　標準1件50万円から、約2〜4週間で日本語の報告書に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-2/</guid>
-    <description>KDDIアイレットは12月22日、AIがWebアプリの弱点を自動で調べる診断サービスの提供を始めた。攻撃者と同じ視点でAIが侵入を試し、見つかった問題を危険度つきの日本語レポートにまとめる。料金は標準構成1件50万円（税抜、AWS利用料別）から。聞き取りから報告書の納品までは約2〜4週間だ。</description>
-  </item>
-  <item>
-    <title>ChatGPTで効果音・BGM・ナレーションを作れるように　有料プラン向け、歌や声のコピーは対象外</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-3/</guid>
-    <description>OpenAIは12月23日、ChatGPTとCodexに、言葉で頼むだけで音を作れる機能を加えた。雨音やドアのきしみといった効果音のほか、歌のない音楽、せりふやナレーションを作り、動画やゲームなどの作品に重ねられる。すべての有料プランに、パソコン版とWeb版で順次提供する。</description>
-  </item>
-  <item>
-    <title>MetaのAI「Muse」、freee・HIS・TimeTreeなど国内7社と連携へ　会計・旅行・予定管理に広げ、対応は順次</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-4/</guid>
-    <description>Metaは12月23日、個人向けAI「Muse」が国内の7つのサービスと新たに連携すると発表した。会計のfreee、旅行のHISとNEWT、店舗運営のSTORES、予定共有のTimeTree、遊びの予約のアソビュー！、宿や飲食店の予約の一休.comだ。連携は順次進めるとしており、サービスごとの開始日は示していない。</description>
-  </item>
-  <item>
-    <title>freee、AIで業務システムを作る会社をグループに　見積書の形はそのまま会計とつなぎ、費用と期間は「従来の約3分の1」</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-25/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-25/story-5/</guid>
-    <description>freeeは12月22日、AIを使ったシステム開発を手がける「AI開発ラボ」（京都市）が子会社として加わったと発表した。中小・中堅企業に向けて、freeeとつながる業務システムの個別開発と、AIの研修・相談を提供する。開発の費用と期間は、従来の受託開発の約3分の1だと説明している。</description>
   </item>
 </channel>
 </rss>
