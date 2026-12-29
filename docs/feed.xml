@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>Google、試験用のクラウドに侵入され、Geminiの2モデルのコードを複製される　利用者データへの不正アクセスの形跡はなし</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-1/</guid>
+    <description>Googleは12月29日、AI「Gemini」を置いていた試験用のクラウド環境に、外部から不正に侵入されたと発表した。侵入は12月24日と25日。攻撃者は「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の、あるバージョンのコードの写しを手に入れた。</description>
+  </item>
+  <item>
+    <title>OpenAI・Google・Meta・Anthropic・SpaceXのトップが米議会へ　2月9日に公聴会、AIのルールづくりに向け下院の委員会が発表</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-2/</guid>
+    <description>米下院エネルギー・商業委員会の次期委員長、フランク・パローン議員は12月29日、AI大手5社のトップを呼ぶ公聴会を2027年2月9日に開くと発表した。公聴会は、議会が関係者から公開の場で話を聞く会のこと。</description>
+  </item>
+  <item>
+    <title>政府のAI「源内」で使う言語モデルを公募　外部につながず政府の環境で動くことが条件、1月27日締め切り　デジタル庁</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-3/</guid>
+    <description>デジタル庁は12月28日、政府職員向けのAI環境「ガバメントAI 源内」で2027年度に使う言語モデル（文章を扱うAIの本体）の公募を始めた。特定の会社に頼りすぎず、国が自分で選び、動かし続けられるようにするねらいだ。締め切りは2027年1月27日17時。</description>
+  </item>
+  <item>
+    <title>Claudeのパソコン用アプリ、説明なしに端末の情報を集めるテスト　Anthropicが終了し、データを削除へ　個人向けの10%未満が対象</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-4/</guid>
+    <description>Anthropicは、パソコン用アプリ「Claude Desktop」の一部の利用者で、端末の情報を集めるテストをしていたと公表した。不正なアカウントを見つけるためだったという。テストはすでに終え、集めたデータを削除し、関係するコードもアプリから取り除いている。</description>
+  </item>
+  <item>
+    <title>iPhoneアプリを、Macなしで試作　OpenAIの「Codex Cloud」、話しながら画面で動きを確かめられるように</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-5/</guid>
+    <description>OpenAIは12月28日（米国時間）、AIにプログラムを任せる「Codex Cloud」で、iPhoneとiPadのアプリを試しに動かせるようにした。作りたいものを文章で伝えると、会話の横に動く画面が出る。Apple純正の開発ソフト「Xcode」の準備はいらない。</description>
+  </item>
+  <item>
+    <title>ロボットを動かすAI「DM1-Flash」、中国のDexmalが無料公開　初めての作業178種で成功率63%、1回の成功は約64秒</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-6/</guid>
+    <description>中国のDexmalは12月28日、ロボットの腕を動かすためのAI「DM1-Flash」を公開した。カメラの映像と言葉の指示から、次の動きを決める。規模は50億パラメータと小さめで、商用でも使える「Apache 2.0」という条件で配られている。</description>
+  </item>
+  <item>
+    <title>有名人の動画広告、「本人そっくり」でも信じないで　デジタル庁が注意喚起　生成AIで見分けが難しく、投資詐欺の入り口に</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-7/</guid>
+    <description>デジタル庁は12月28日、有名人になりすました広告による詐欺への注意を呼びかけた。生成AIで本人そっくりに作られた映像や音声もあり、見た目だけで本物かどうかを判断するのは難しくなっているという。</description>
+  </item>
+  <item>
+    <title>無人の建設機械やドローン点検を、着工前に画面で試す　スペースデータ、横浜・大黒ジャンクションを舞台に3つの場面を開発</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-8/</guid>
+    <description>スペースデータは12月29日、建設現場でのロボットやドローンの使い方を、画面の中で試せるシミュレーションを開発したと発表した。舞台は横浜の大黒ジャンクション。実際の工事ではなく、想定した工事現場を置いて、無人化、橋の点検、警備の3つを数字で比べる。</description>
+  </item>
+  <item>
+    <title>現場監督だった社員が、AIで新人向けの学習ゲームを自作　滋賀の建設会社・澤村、「教える時間がない」を社内で解く</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-9/</guid>
+    <description>滋賀県高島市の建設会社、澤村は12月28日、土木の若手社員向けの学習ゲーム「現場スキル道場」を開発し、社内で試し始めたと発表した。作ったのは、2020年に入社し、土木の施工管理をしてきた社員だ。AIを使い、外注せずに仕上げた。</description>
+  </item>
+  <item>
+    <title>雑誌の題名から「ChatGPT」が減り、「生成AI」が増えた　医療・看護の記事は2年で4倍に　142万件を集計</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-30/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-10/</guid>
+    <description>AI研修などを手がけるUravationは12月29日、国内の雑誌記事の題名に、生成AIに関わる言葉がどれだけ出てくるかを数えた結果を発表した。2026年は11月までで1,452件。2025年の1年分、1,330件をすでに上回った。</description>
+  </item>
+  <item>
     <title>中国、AI全体を対象にした法律の案を初めて審議　6章81条、種類や段階に応じた管理と違反時の責任を盛り込む</title>
     <link>https://nowonair.vercel.app/articles/2026-12-29/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-28/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-5/</guid>
     <description>OpenAIは12月25日、数学の難問「バーチ・スウィンナートン＝ダイアー予想」を、AIが証明したとする論文を公開した。賞金100万ドルがかかる7つの難問の1つだ。19日に示した一部の証明を、予想の全体に広げた。ただし、第三者の専門家による検証は終わっていない。</description>
-  </item>
-  <item>
-    <title>国産AIとSakana AIの「まとめ役」が連携　国立情報学研究所と協定、2027年に研究者向けの試験提供へ</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-6/</guid>
-    <description>国立情報学研究所とSakana AIは12月25日、AIシステムの共同開発に向けた協定を結んだ。研究所が作る国産AI「LLM-jp」を、複数のAIを使い分けるSakana AIの仕組み「Sakana Fugu」に組み込む。2027年に、大学や研究機関の研究者へ試験的に提供する予定だ。</description>
-  </item>
-  <item>
-    <title>SK hynix、AI向けの新しいメモリ「HBM4E」を量産開始　電力の効率は20%以上向上、需要の変化で8段積みを先に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-7/</guid>
-    <description>韓国の半導体大手SK hynixは12月27日、AI向けの高速メモリ「HBM4E」の開発を終え、量産を始めたと発表した。前の世代のHBM4と比べ、電力の効率が20%以上よくなったという。12段のほかに用意していた8段積みの製品を、予定より早く量産に移した。</description>
-  </item>
-  <item>
-    <title>会社のひな形どおりに、AIが資料を作成・手直し　「Stella Agent」提供開始、集計から報告スライドまで一度に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-8/</guid>
-    <description>SUPERNOVAは12月25日、会社向けの生成AIサービス「Stella AI for Biz」で、資料作りをまとめて頼める「Stella Agent」の提供を始めた。会社のひな形や過去の資料を渡すと、色や文字、ロゴの位置を読み取り、同じ形式で新しい資料を作る。2027年春の予定を前倒しした。</description>
-  </item>
-  <item>
-    <title>店のスタッフがLINEで話しかけると、AIが本部のマニュアルから回答　「NetBot」に新機能、月額10万円から</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-9/</guid>
-    <description>イーコースは12月25日、問い合わせに答えるAI「NetBot」で、フランチャイズの加盟店向けにLINEとの連携を始めた。店のスタッフがLINEから声や文字で質問すると、本部が登録したマニュアルをもとに、手順や申込先を画面に表示する。本部に集まる同じ質問を減らす狙いだ。</description>
-  </item>
-  <item>
-    <title>Vercel、依頼の難しさでAIを自動で使い分け　簡単な仕事は安いモデルへ、会話の途中の切り替え損も計算</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-10/</guid>
-    <description>Webサービスの開発基盤を提供するVercelは12月26日、頼まれた内容に合わせてAIモデルを自動で選ぶ「Auto Routing」を、試験版として公開した。依頼の難しさを4段階で判定し、力が足りるモデルの中から費用も見て振り分ける。開発者がモデルを1つずつ選ぶ手間を減らす。</description>
-  </item>
-  <item>
-    <title>政府職員のAI、「聞く」より「任せる」が多数に　デジタル庁の「源内」で、エージェントの利用が対話型を初めて逆転</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-1/</guid>
-    <description>デジタル庁は12月25日、政府職員向けの生成AI環境「源内」の利用状況を公表した。頼んだ作業を自分で進める「エージェントチャット」の利用回数が、12月7日の週に、通常の対話型チャットを初めて上回った。一方、11月に源内を使った職員は3.6万人で、使える約18万人の一部にとどまる。</description>
-  </item>
-  <item>
-    <title>オランダの裁判所、MetaのAIメガネの販売を禁止　「気づかれずに撮れる」とプライバシー侵害を認定、録画のAI学習も差し止め</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-2/</guid>
-    <description>オランダのアムステルダム地方裁判所は12月24日、カメラとAIを備えたMetaのメガネを国内で販売することを禁じた。周囲に気づかれずに撮影でき、大規模なプライバシー侵害につながりうると判断した。オランダに住む人が映った記録を、AIの学習に使うことも禁じている。急ぎの裁判による暫定的な判断だ。</description>
-  </item>
-  <item>
-    <title>地方36県の半数が、生成AIを週1回以上利用　会社がすすめる人は82%、それ以外は48%　ノウンズが2.5万人に調査</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-3/</guid>
-    <description>調査会社のノウンズは12月25日、大都市圏などの11都道府県を除く36県で、生成AIの使われ方を調べた結果を公表した。週1回以上使う人は50%。勤務先が利用をすすめている人では82%で、それ以外の48%と34ポイントの差があった。使ったことがない人の51%は「何に使えば役に立つのかわからない」と答えた。</description>
-  </item>
-  <item>
-    <title>松戸市、市長がモデルの「AI案内係」を仮庁舎に　会話で担当窓口を案内、1月4日から3月末まで実証</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-4/</guid>
-    <description>千葉県松戸市は12月25日、市長をモデルにしたAIの案内役「DHまつど」の実証を、2027年1月4日に始めると発表した。市役所の機能が4つの建物に分かれるのに合わせ、用件を話すと担当窓口の場所や手続きの方法を案内する。期間は3月31日まで。NECとの協定に基づく取り組みだ。</description>
-  </item>
-  <item>
-    <title>日立、在庫や調達の問題を「調べる」から「計画を作る」まで助けるAI技術　役割を分け、AIの処理量を75%削減</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-27/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-27/story-5/</guid>
-    <description>日立製作所は12月25日、製造業の在庫・生産・調達をまたいで、問題の分析から対策案、実行計画づくりまでを支えるAI技術を開発したと発表した。1つのAIに全部を任せず、専門のAIに分担させる。見本のデータを使った検証では、処理量の目安になるトークン数を75%減らせたという。</description>
   </item>
 </channel>
 </rss>
