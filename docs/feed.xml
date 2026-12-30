@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>AIからの電話、窓口の職員が切ってよい　韓国政府が緊急の指針　名乗らない・長すぎる・暴言なら終了、命に関わる通報は先に受ける</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-1/</guid>
+    <description>韓国政府は12月30日、利用者の代わりに電話をかけてくるAIへの対応をまとめた、公共機関向けの緊急指針を発表した。AIだと名乗らない、何度もかけてくる、通話が長時間に及ぶ、暴言を吐くといった場合、相談員は通話を終えてよい。</description>
+  </item>
+  <item>
+    <title>Geminiのコード流出、Alphabetが米当局に「重大な事案」として届け出　費用や業績への影響額は書かれず</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-2/</guid>
+    <description>Googleの親会社Alphabetは12月29日付で、Geminiを置いた試験用クラウドへの侵入を、米証券取引委員会（SEC）に届け出た。使ったのは「重大なサイバーセキュリティ事案」を報告する項目だ。本誌が昨日伝えた侵入の続報になる。</description>
+  </item>
+  <item>
+    <title>心の不調が強い人ほど、1年後に生成AIへ悩みを相談　かかりつけ医のいない6,852人を追跡　東北大・岡山大</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-3/</guid>
+    <description>東北大学と岡山大学などの研究グループは、かかりつけ医がいない6,852人を1年間追った調査の結果を、12月30日に発表した。心の不調が強い人ほど、1年後に生成AIを悩みの相談や慰めに定期的に使う割合が高かった。論文は11月に公開されている。</description>
+  </item>
+  <item>
+    <title>家庭用の人型ロボット「NEO」、最初の納品を開始　相手は社員の友人・家族、遠隔操作はやめて自動だけに　1X</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-4/</guid>
+    <description>ロボット会社の1Xは12月29日、家庭用の人型ロボット「NEO」の納品を12月に始めたと発表した。最初の届け先は、予約者のうち社員の友人や家族。人が遠くから操作する「Expert Mode」は、製品の中心から外した。</description>
+  </item>
+  <item>
+    <title>100回直しても、ほかの部分が崩れにくい画像AI「Qwen-Image-3.5」　Alibabaが公開、1枚0.012ドルから</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-5/</guid>
+    <description>Alibabaは12月30日、画像を作り、続けて直せるAI「Qwen-Image-3.5」を発表した。頼んだ場所だけを変え、残りを保つ力を高めたという。同社は、100回を超える手直しでも、変えない部分を画素の単位で保てると説明している。</description>
+  </item>
+  <item>
+    <title>無料で手に入る動画AI「MAGI-2」、会社で使うなら社内の試用でも契約が必要　音つき動画を一度に作る4,820億規模</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-6/</guid>
+    <description>Sand AIは12月29日、動画と音を一度に作るAI「MAGI-2」の中身を公開した。誰でもダウンロードできるが、無料で使えるのは非営利の目的だけ。営利の会社は、社内で試すだけでも書面の契約が必要と明記している。</description>
+  </item>
+  <item>
+    <title>ネットにつながず、端末の中で文字起こし　「TinyASR」が商用でも使いやすい条件に　日本語版は約37MiB</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-7/</guid>
+    <description>声を文字にする軽いAI「TinyASR」の利用条件が12月29日、GPL-3から「Apache 2.0」に変わった。会社の製品にも組み込みやすい条件だ。スマホやパソコン、ブラウザの中だけで動き、75の言語（表記違いを含む）に対応するという。</description>
+  </item>
+  <item>
+    <title>「来年の春、日本から1週間」で船旅を探せる　ベルトラ、クルーズ検索をChatGPTとClaudeに　予約は自社サイトで</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-8/</guid>
+    <description>旅行予約サイトのベルトラは12月29日、クルーズ旅行の検索を、ChatGPTとClaudeの中で使えるようにしたと発表した。日付や船の名前が決まっていなくても、話しかけて1万件以上から探せる。予約と支払いは、AIの中では行わない。</description>
+  </item>
+  <item>
+    <title>AIが勝手に送信・契約しないよう、実行の手前で止める　「J Claw」提供開始、承認と記録を一体に　月1万円から</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-9/</guid>
+    <description>合同会社ASSETのAI事業スタジオ「A Lab」は12月29日、AIの動きを管理する仕組み「J Claw」と、それを使った業務サービス「J Claw Studio」の提供を始めた。送信や契約など、承認が必要と決めた操作は、人が認めるまで実行しない。</description>
+  </item>
+  <item>
+    <title>ロボットの練習場にもなる、動かせる仮想世界「SeedWorld」　ByteDanceが発表、まずは招待した企業だけに</title>
+    <link>https://nowonair.vercel.app/articles/2026-12-31/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-10/</guid>
+    <description>ByteDanceは12月29日、文章や画像から動かせる仮想の世界を作るAI「SeedWorld」を発表した。物の動き、カメラの位置、出来事の順番を別々に指定できる。試験版の「1.0 Preview」は、招待した企業から提供する。</description>
+  </item>
+  <item>
     <title>Google、試験用のクラウドに侵入され、Geminiの2モデルのコードを複製される　利用者データへの不正アクセスの形跡はなし</title>
     <link>https://nowonair.vercel.app/articles/2026-12-30/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-29/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-5/</guid>
     <description>貸しスペースの予約サイト「インスタベース」を運営するRebaseは12月28日、勉強での生成AIの使い方を利用者に聞いた調査を公表した。AIで学んだ人の60%が、内容を後で思い出せないと感じることがあると答えた。255人が答えた小さな調査で、全国の傾向を示すものではない。</description>
-  </item>
-  <item>
-    <title>会社に言いにくいことを、社外のAIが聞いて届ける「しょくばと」開始　3人以上の同意で名前を出さず、会社は毎月返事</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-6/</guid>
-    <description>ニュウジアは12月28日、働く人が会社に言いにくいことを社外のAIが聞く「しょくばと」を始めた。同じ内容に3人以上が同意すると、名前を出さずに会社へ届く。働く人は無料で、会社の料金は20人までなら月19,800円（税抜）からだ。</description>
-  </item>
-  <item>
-    <title>クリニックのAI電話、「聞きながら話す」方式に　相づちで止まらず、会話を続けたまま別のAIが調べもの</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-7/</guid>
-    <description>zapathは12月28日、美容・自由診療クリニック向けのサービス「ClinicHub」のAI電話に、聞くことと話すことを同時に行う方式を取り入れたと発表した。12月23日から使えるようになっている。OpenAIの音声AI「GPT-Live」を採用した。</description>
-  </item>
-  <item>
-    <title>法人税の申告書づくりを助けるAI、特許を取得　過去の申告書から対応を見つけ、答えが割れたら人が選ぶ　ROBON</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-8/</guid>
-    <description>ROBONは12月28日、「AI決算ロボット」に使っている、法人税の申告書づくりを助ける技術で特許を取ったと発表した。過去の会計データと申告書を突き合わせ、どの数字がどの欄に入るかを見つける。登録日は12月14日。</description>
-  </item>
-  <item>
-    <title>ChatGPTやClaudeに頼んで3Dの画像や動画を作れる「JANCTION Render」、両方の公式一覧に掲載　5秒の動画で約14円</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-9/</guid>
-    <description>ジャスミーラボは12月28日、3Dの画像や動画を作るサービス「JANCTION Render」が、ChatGPTとClaudeの公式の追加機能一覧に載ったと発表した。言葉で頼むとAIが3Dの場面を組み立て、同社のコンピューターが画像や動画に仕上げる。</description>
-  </item>
-  <item>
-    <title>岡山大学、デスクトップ型のAI計算機を2台導入　学内で共同利用、使い方は教員・技術職員・学生が支援</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-10/</guid>
-    <description>岡山大学は12月28日、AIの研究に使うデスクトップ型の計算機を2台導入したと発表した。NVIDIAの半導体「GB300」を載せた、HPCテック製の「HPCT WRS-GB300」。学内の多くの研究者が共同で使えるようにする。</description>
-  </item>
-  <item>
-    <title>中小企業のAI活用、国が手引きの案を公開　「狭く・小さく・早く」の4ステップと19業種の手順、1月29日まで意見募集</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-1/</guid>
-    <description>中小企業庁は12月25日、中小企業がAIを仕事に取り入れるための「中小企業AX実装ガイドライン」の案を公開し、意見の募集を始めた。初めて使う会社を想定し、業務の選び方から社内ルールのひな形までをまとめた。飲食、小売、建設、介護など19業種には、業種別の手順書も付く。</description>
-  </item>
-  <item>
-    <title>政府のAIルール、「自分で動くAI」に対応へ　戻せない操作は人の承認を求め、回数や費用にも上限　デジタル庁が改定案</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-2/</guid>
-    <description>デジタル庁は12月25日の有識者会議で、政府が生成AIを買い、使うときのガイドラインの改定方針案を示した。自分で手順を考えて動くAIエージェントを対象に加え、取り消せない操作はAIの判断だけでは実行できないようにする。全府省庁で使うAIの仕組みは305件に増えた。</description>
-  </item>
-  <item>
-    <title>Google DeepMind、Geminiに「暗号破り」を手伝わせない制限　防御や教育の利用は続けられるが、誤って断る場合も</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-3/</guid>
-    <description>Google DeepMindは12月27日、広く使われている暗号を破る目的でGeminiを使えないようにする安全対策を始めたと発表した。AIによって暗号の解読研究が急速に進み、通信や金融を守る仕組みへの危険が高まっているためだ。守る側の作業や、暗号を学ぶ使い方は続けられるとしている。</description>
-  </item>
-  <item>
-    <title>韓国の税関申告サイトに、AIを使ったとみられる不正侵入　約86万人分の情報が流出か、旅行者の名前や生年月日など</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-4/</guid>
-    <description>韓国の関税庁は12月25日、旅行者が使う税関申告サイトが、AIを使ったとみられる不正な侵入を受けたと発表した。約86万人分の個人情報が流出したと推定している。運営を担う韓国関税情報院も、情報の一部が流出したことを認め、サイト上で謝罪した。正確な規模は調査中だ。</description>
-  </item>
-  <item>
-    <title>OpenAIのAI、数学の「100万ドル問題」の証明を公開　数の世界の難問を完全な形で解いたと主張、専門家の確認はこれから</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-28/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-28/story-5/</guid>
-    <description>OpenAIは12月25日、数学の難問「バーチ・スウィンナートン＝ダイアー予想」を、AIが証明したとする論文を公開した。賞金100万ドルがかかる7つの難問の1つだ。19日に示した一部の証明を、予想の全体に広げた。ただし、第三者の専門家による検証は終わっていない。</description>
   </item>
 </channel>
 </rss>
