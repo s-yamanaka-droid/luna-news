@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>米バージニア州、相次ぐサイバー攻撃で非常事態を宣言　「AIが攻撃の速さと規模を押し上げた」　州兵を動員し、最大1,200万ドルを用意</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-1/</guid>
+    <description>米バージニア州のスパンバーガー知事は12月31日、サイバー攻撃を理由に非常事態を宣言した。知事令は、AIが攻撃の速さと規模を大きく押し上げていると説明する。州兵を動員し、対応と復旧に最大1,200万ドルの州の資金を使えるようにした。</description>
+  </item>
+  <item>
+    <title>ネットの安全を支える暗号、米政府が乗り換えの期限を前倒し　AI企業の数学の発見を受け、広く使う方式も2027年末まで</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-2/</guid>
+    <description>米国立標準技術研究所（NIST）は12月30日、今の暗号から新しい方式へ移る日程を早めた。量子コンピューターの進歩に加え、米国のAI企業が見つけた数学上の成果が、一部の暗号を危うくするためだ。「P-256」などの方式は、新しい署名や鍵の取り決めに使えるのが2027年末までになる。</description>
+  </item>
+  <item>
+    <title>AIの重大事故は72時間以内に報告　ニューヨーク州のAI安全法が1月1日に施行　売上5億ドル超の開発会社には、対策の公開も義務</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-3/</guid>
+    <description>米ニューヨーク州で1月1日、最先端のAIを作る会社に安全対策を求める「RAISE法」が施行された。重大な事故が起きたと分かったら、72時間以内に州へ報告する。人の命に関わる危険が迫っているときは、24時間以内に警察などへ知らせる。</description>
+  </item>
+  <item>
+    <title>設定を切っても、手元のコードが送られていた　OpenAIがCodexアプリの不具合を認める　6月から、機能を止めてデータも削除へ</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-4/</guid>
+    <description>OpenAIのCodexアプリが、利用状況の送信を切った人からも、手元のコードの変更点を同社へ送っていた。利用者の報告を受け、担当者が12月31日に不具合だと認めた。6月に入り込んだもので、機能を止め、届いたデータは消すと説明している。</description>
+  </item>
+  <item>
+    <title>会議737件の文字起こし、費用は合計1.3万円　AIを替えたら1時間41円が22円に　Emposyが自社の実績を公開</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-5/</guid>
+    <description>AI開発のEmposyは12月29日、社内外の会議737件をAIで文字にした費用を公開した。約491時間で、合計は約13,100円。会議1時間あたり平均約27円だった。途中で使うAIを替え、1時間あたりの費用は約41円から約22円に下がったという。</description>
+  </item>
+  <item>
+    <title>SpaceXのAI「Grok 5」、試験提供を開始　仕事向けの一部で首位、総合の指標ではClaudeとGPTに届かず</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-6/</guid>
+    <description>SpaceXのAI部門は12月31日、新しいAI「Grok 5」の試験提供を始めた。プログラムづくりや設計、資料の仕事に向けたものだという。同社の表では、事務や金融の一部の試験で他社を上回る一方、総合の指標ではClaude Opus 5.6とGPT-6.3 Astraを下回った。</description>
+  </item>
+  <item>
+    <title>話しながら、裏で調べものをする音声AI「Qwen-Audio-4」　Alibabaが提供、1分約0.04ドル　待機中は半額</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-7/</guid>
+    <description>Alibabaは、声で会話するAI「Qwen-Audio-4」の提供を始めた。会話用、文字起こし用、読み上げ用の3つがある。会話用は、聞きながら話し、難しい用件は裏の別のAIに任せる。その間も会話を続けられ、途中で頼みごとを直したり取り消したりできるという。</description>
+  </item>
+  <item>
+    <title>4人が約60日で作った巨大AI「River-1-Base」、中身を無料公開　商用も可、ただし会話用に仕上げる前の「素材」</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-8/</guid>
+    <description>米国のRiver AIは12月31日、2兆6,600億個の調整値（パラメーター）を持つAI「River-1-Base」の中身を公開した。4人のチームが約60日で作ったという。会社の規模を問わず商用に使えるが、質問に答えるように仕上げる前の段階で、そのままチャットには使えない。</description>
+  </item>
+  <item>
+    <title>パソコン仕事の98%は「案ならAIが作れる」　丸ごと任せられると一致した職業はゼロ　2つのAIが256職業を判定　TERRAISE</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-9/</guid>
+    <description>AI導入支援のTERRAISEは12月31日、オフィスワーク中心の256職業、3,902の作業を2つのAIに判定させた報告書を公開した。画面と書類の上で終わる作業の98%で、「少なくとも案はAIが作れる」と判定がそろった。すべてを任せられると判定がそろった職業は、一つもなかった。</description>
+  </item>
+  <item>
+    <title>Slackで「提案書にして」と頼むと、会話を読んで資料ができる　STELLAの「ena」提供開始　2月末まで無料、今はMacだけ</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-01/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-10/</guid>
+    <description>STELLAは12月31日、Slackから仕事を頼めるAI「ena（エナ）」の提供を始めた。会話の中で「@ena ここまでの話を提案書にして」と書くと、それまでのやり取りを読み、資料を作ってリンクを返す。2027年2月28日までは、すべての機能を無料で使える。</description>
+  </item>
+  <item>
     <title>AIからの電話、窓口の職員が切ってよい　韓国政府が緊急の指針　名乗らない・長すぎる・暴言なら終了、命に関わる通報は先に受ける</title>
     <link>https://nowonair.vercel.app/articles/2026-12-31/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-30/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-5/</guid>
     <description>OpenAIは12月28日（米国時間）、AIにプログラムを任せる「Codex Cloud」で、iPhoneとiPadのアプリを試しに動かせるようにした。作りたいものを文章で伝えると、会話の横に動く画面が出る。Apple純正の開発ソフト「Xcode」の準備はいらない。</description>
-  </item>
-  <item>
-    <title>ロボットを動かすAI「DM1-Flash」、中国のDexmalが無料公開　初めての作業178種で成功率63%、1回の成功は約64秒</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-6/</guid>
-    <description>中国のDexmalは12月28日、ロボットの腕を動かすためのAI「DM1-Flash」を公開した。カメラの映像と言葉の指示から、次の動きを決める。規模は50億パラメータと小さめで、商用でも使える「Apache 2.0」という条件で配られている。</description>
-  </item>
-  <item>
-    <title>有名人の動画広告、「本人そっくり」でも信じないで　デジタル庁が注意喚起　生成AIで見分けが難しく、投資詐欺の入り口に</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-7/</guid>
-    <description>デジタル庁は12月28日、有名人になりすました広告による詐欺への注意を呼びかけた。生成AIで本人そっくりに作られた映像や音声もあり、見た目だけで本物かどうかを判断するのは難しくなっているという。</description>
-  </item>
-  <item>
-    <title>無人の建設機械やドローン点検を、着工前に画面で試す　スペースデータ、横浜・大黒ジャンクションを舞台に3つの場面を開発</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-8/</guid>
-    <description>スペースデータは12月29日、建設現場でのロボットやドローンの使い方を、画面の中で試せるシミュレーションを開発したと発表した。舞台は横浜の大黒ジャンクション。実際の工事ではなく、想定した工事現場を置いて、無人化、橋の点検、警備の3つを数字で比べる。</description>
-  </item>
-  <item>
-    <title>現場監督だった社員が、AIで新人向けの学習ゲームを自作　滋賀の建設会社・澤村、「教える時間がない」を社内で解く</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-9/</guid>
-    <description>滋賀県高島市の建設会社、澤村は12月28日、土木の若手社員向けの学習ゲーム「現場スキル道場」を開発し、社内で試し始めたと発表した。作ったのは、2020年に入社し、土木の施工管理をしてきた社員だ。AIを使い、外注せずに仕上げた。</description>
-  </item>
-  <item>
-    <title>雑誌の題名から「ChatGPT」が減り、「生成AI」が増えた　医療・看護の記事は2年で4倍に　142万件を集計</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-10/</guid>
-    <description>AI研修などを手がけるUravationは12月29日、国内の雑誌記事の題名に、生成AIに関わる言葉がどれだけ出てくるかを数えた結果を発表した。2026年は11月までで1,452件。2025年の1年分、1,330件をすでに上回った。</description>
-  </item>
-  <item>
-    <title>中国、AI全体を対象にした法律の案を初めて審議　6章81条、種類や段階に応じた管理と違反時の責任を盛り込む</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-1/</guid>
-    <description>中国の国会にあたる全国人民代表大会の常務委員会で12月28日、「人工知能法」の草案の審議が始まった。国営の新華社が伝えた。草案は6章81条で、AIの発展、管理、国際協力をまとめて定める。初めての審議で、まだ成立はしていない。</description>
-  </item>
-  <item>
-    <title>生成AIの有料版、私生活で使う人は7.7%　無料版だけの人は1年で2倍の35.1%に、「月0円」が4人に3人　ドコモの研究所が調査</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-2/</guid>
-    <description>NTTドコモのモバイル社会研究所は12月28日、生成AIの有料版を私生活で使う人が全体の7.7%だったとする調査を公表した。前の年の5.7%から増えた。無料版だけを使う人は17.6%から35.1%へと2倍になった。調査は2026年2月に行われ、15〜69歳の7,223人が答えた。</description>
-  </item>
-  <item>
-    <title>富士通、4K相当の画像からAIが特徴を取り出す処理を9.7倍に　学習のやり直しなしで77秒を8秒弱に、現場の端末での利用を見込む</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-3/</guid>
-    <description>富士通の研究チームは12月28日、画像を読み取るAIの処理を速くする技術の成果を公開した。すでにあるAIに独自の計算方法を当てはめ、4K相当の画像1枚から特徴を取り出す時間を76.8秒から7.89秒に縮めた。AIを学習し直す必要はないという。</description>
-  </item>
-  <item>
-    <title>AWS、OpenAIのAIに長い仕事を任せる仕組みを試験提供　請求書の確認を例に、会話の記録や実行の管理を肩代わり</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-4/</guid>
-    <description>AWSは12月28日（米国時間）、OpenAIのAIを使って、何段階もある仕事を続けて進める「エージェント」を動かすサービスの試験提供を発表した。名前は「Amazon Bedrock Managed Agents for OpenAI」。AIを動かし続ける仕組みはAWSが受け持ち、会社は指示と道具、権限を用意する。</description>
-  </item>
-  <item>
-    <title>AIで勉強した人の6割「後で思い出せないことがある」　本番で使えなかった経験は53%、一方で「すぐ聞ける」も63%</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-29/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-29/story-5/</guid>
-    <description>貸しスペースの予約サイト「インスタベース」を運営するRebaseは12月28日、勉強での生成AIの使い方を利用者に聞いた調査を公表した。AIで学んだ人の60%が、内容を後で思い出せないと感じることがあると答えた。255人が答えた小さな調査で、全国の傾向を示すものではない。</description>
   </item>
 </channel>
 </rss>
