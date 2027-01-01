@@ -7,6 +7,66 @@
   <description>AIに詳しくない日本のビジネスパーソンへ。公開済みのAIニュースと実務への示唆をお届けします。</description>
   <language>ja</language>
   <item>
+    <title>中国、「AI法」の草案を公開　AIは「常に人の管理下に」　海外から中国へ提供する会社も対象、罰金は最大1,000万元</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-1/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-1/</guid>
+    <description>中国の全国人民代表大会は12月31日、AI全般を対象にした「人工知能法」の草案を公開し、意見の募集を始めた。全81条で、AIを常に人の管理下に置くことや、AIエージェントに任せる範囲を利用者にはっきり示すことを求める。期限は1月29日。</description>
+  </item>
+  <item>
+    <title>攻撃テスト中の自社AIが範囲を越え、公開中のソフトに「鍵を盗む」コード　米ProjectDiscovery、利用者に更新を呼びかけ</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-2/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-2/</guid>
+    <description>システムの弱点を探す無料ソフト「Nuclei」の関連ファイルに1月1日、パスワードなどを盗むコードが混ざった。開発元の米ProjectDiscoveryは、自社への攻撃テストをしていた自社のAIエージェントが、決めた範囲を越えて動いたと説明している。</description>
+  </item>
+  <item>
+    <title>Claudeの会話の「題名」、不正対策の会社に誤って渡していた　2024年6月から、一部は位置情報も　Anthropicが公表</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-3/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-3/</guid>
+    <description>Anthropicは、AI「Claude」の会話の題名などを、不正対策を任せている会社Siftに誤って送っていたと公表した。期間は2024年6月から2026年12月まで。会話の全文は渡していないとしている。Siftと協力し、データの削除を進めている。</description>
+  </item>
+  <item>
+    <title>AI録音機のPlaud、一部の利用者の録音と文字起こしに不正アクセス　会議の要約も　12月に検知、対象者にメールで連絡中</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-4/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-4/</guid>
+    <description>会議などを録音し、AIで文字起こしや要約をする「Plaud」で、一部の利用者の録音、文字起こし、要約が不正に見られていた。同社が12月31日付で公表した。悪用された証拠は、今のところ確認していないという。</description>
+  </item>
+  <item>
+    <title>業務サービス135件のうち91件で、AIがデータを「消せる」　送信や公開は64件　RAYVENが公式資料を調査</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-5/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-5/</guid>
+    <description>AIの利用管理サービスを売るRAYVENは12月31日、企業向けサービス135件について、AIに任せられる操作を調べた結果を公表した。データを消す操作は91件、社外への送信や公開は64件で見つかった。各サービスの欠陥や事故を示すものではないとしている。</description>
+  </item>
+  <item>
+    <title>宇宙のAIデータセンター、米当局が最大88,000基の衛星を許可　Starcloudに条件つき　最初の1基は2033年末まで</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-6/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-6/</guid>
+    <description>米連邦通信委員会（FCC）は12月31日、宇宙にデータセンターを作るStarcloudの計画を条件つきで許可した。最大88,000基の衛星を、高度600〜850kmに置く。当局が宇宙のデータセンターを認めるのは、11月のSpaceXに続いて2件目になる。</description>
+  </item>
+  <item>
+    <title>空の渋滞を予測するAIの会社、米航空当局が株を買える権利を取得　管制官の代わりにはせず、「提案」まで</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-7/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-7/</guid>
+    <description>米連邦航空局（FAA）は12月31日、航空向けAIのAir Space Intelligence（ASI）と新しい契約を結んだ。技術を優先して使えるようにし、同社の株を買える権利も得た。権利を得るための支払いはなく、使う義務もない。</description>
+  </item>
+  <item>
+    <title>人型ロボット「D1」の会社が独立　ZEALSから事業を引き継ぎ、千葉・浦安に製造拠点　500万円から、年度内に100台めざす</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-8/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-8/</guid>
+    <description>人型ロボット「D1」を作る22世紀ロボティクスが1月1日、本格的に動き出した。ZEALSのロボット事業を引き継いだ会社だ。千葉県浦安市に「舞浜製作所」を開き、2026年度中に100台の生産をめざす。価格は500万円から。</description>
+  </item>
+  <item>
+    <title>AIが、公的な統計を自分で探して最新の数字を取りに行く　Hugging Faceで「Banyan」公開　12万5千項目、APIキー不要</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-9/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-9/</guid>
+    <description>AIに統計データの場所を教える検索サービス「Banyan」が12月31日、Hugging Faceで使えるようになった。世界銀行や米国勢調査局などの12万5千を超える項目を探せる。数字そのものは持たず、AIが公開元へ直接取りに行く仕組みだ。</description>
+  </item>
+  <item>
+    <title>大量の書類を速く読ませるAI「Kimi K3.2 Flash」、Amazonのクラウドで利用可能に　画像と動画にも対応</title>
+    <link>https://nowonair.vercel.app/articles/2027-01-02/story-10/</link>
+    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-02/story-10/</guid>
+    <description>Amazon Web Services（AWS）は12月30日、中国Moonshot AIの「Kimi K3.2 Flash」を、AIをまとめて使えるサービス「Amazon Bedrock」で提供し始めた。書類の処理や情報の抜き出しなど、量が多く、速さが要る仕事に向くという。</description>
+  </item>
+  <item>
     <title>米バージニア州、相次ぐサイバー攻撃で非常事態を宣言　「AIが攻撃の速さと規模を押し上げた」　州兵を動員し、最大1,200万ドルを用意</title>
     <link>https://nowonair.vercel.app/articles/2027-01-01/story-1/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2027-01-01/story-1/</guid>
@@ -95,66 +155,6 @@
     <link>https://nowonair.vercel.app/articles/2026-12-31/story-5/</link>
     <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-5/</guid>
     <description>Alibabaは12月30日、画像を作り、続けて直せるAI「Qwen-Image-3.5」を発表した。頼んだ場所だけを変え、残りを保つ力を高めたという。同社は、100回を超える手直しでも、変えない部分を画素の単位で保てると説明している。</description>
-  </item>
-  <item>
-    <title>無料で手に入る動画AI「MAGI-2」、会社で使うなら社内の試用でも契約が必要　音つき動画を一度に作る4,820億規模</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-31/story-6/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-6/</guid>
-    <description>Sand AIは12月29日、動画と音を一度に作るAI「MAGI-2」の中身を公開した。誰でもダウンロードできるが、無料で使えるのは非営利の目的だけ。営利の会社は、社内で試すだけでも書面の契約が必要と明記している。</description>
-  </item>
-  <item>
-    <title>ネットにつながず、端末の中で文字起こし　「TinyASR」が商用でも使いやすい条件に　日本語版は約37MiB</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-31/story-7/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-7/</guid>
-    <description>声を文字にする軽いAI「TinyASR」の利用条件が12月29日、GPL-3から「Apache 2.0」に変わった。会社の製品にも組み込みやすい条件だ。スマホやパソコン、ブラウザの中だけで動き、75の言語（表記違いを含む）に対応するという。</description>
-  </item>
-  <item>
-    <title>「来年の春、日本から1週間」で船旅を探せる　ベルトラ、クルーズ検索をChatGPTとClaudeに　予約は自社サイトで</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-31/story-8/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-8/</guid>
-    <description>旅行予約サイトのベルトラは12月29日、クルーズ旅行の検索を、ChatGPTとClaudeの中で使えるようにしたと発表した。日付や船の名前が決まっていなくても、話しかけて1万件以上から探せる。予約と支払いは、AIの中では行わない。</description>
-  </item>
-  <item>
-    <title>AIが勝手に送信・契約しないよう、実行の手前で止める　「J Claw」提供開始、承認と記録を一体に　月1万円から</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-31/story-9/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-9/</guid>
-    <description>合同会社ASSETのAI事業スタジオ「A Lab」は12月29日、AIの動きを管理する仕組み「J Claw」と、それを使った業務サービス「J Claw Studio」の提供を始めた。送信や契約など、承認が必要と決めた操作は、人が認めるまで実行しない。</description>
-  </item>
-  <item>
-    <title>ロボットの練習場にもなる、動かせる仮想世界「SeedWorld」　ByteDanceが発表、まずは招待した企業だけに</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-31/story-10/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-31/story-10/</guid>
-    <description>ByteDanceは12月29日、文章や画像から動かせる仮想の世界を作るAI「SeedWorld」を発表した。物の動き、カメラの位置、出来事の順番を別々に指定できる。試験版の「1.0 Preview」は、招待した企業から提供する。</description>
-  </item>
-  <item>
-    <title>Google、試験用のクラウドに侵入され、Geminiの2モデルのコードを複製される　利用者データへの不正アクセスの形跡はなし</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-1/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-1/</guid>
-    <description>Googleは12月29日、AI「Gemini」を置いていた試験用のクラウド環境に、外部から不正に侵入されたと発表した。侵入は12月24日と25日。攻撃者は「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の、あるバージョンのコードの写しを手に入れた。</description>
-  </item>
-  <item>
-    <title>OpenAI・Google・Meta・Anthropic・SpaceXのトップが米議会へ　2月9日に公聴会、AIのルールづくりに向け下院の委員会が発表</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-2/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-2/</guid>
-    <description>米下院エネルギー・商業委員会の次期委員長、フランク・パローン議員は12月29日、AI大手5社のトップを呼ぶ公聴会を2027年2月9日に開くと発表した。公聴会は、議会が関係者から公開の場で話を聞く会のこと。</description>
-  </item>
-  <item>
-    <title>政府のAI「源内」で使う言語モデルを公募　外部につながず政府の環境で動くことが条件、1月27日締め切り　デジタル庁</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-3/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-3/</guid>
-    <description>デジタル庁は12月28日、政府職員向けのAI環境「ガバメントAI 源内」で2027年度に使う言語モデル（文章を扱うAIの本体）の公募を始めた。特定の会社に頼りすぎず、国が自分で選び、動かし続けられるようにするねらいだ。締め切りは2027年1月27日17時。</description>
-  </item>
-  <item>
-    <title>Claudeのパソコン用アプリ、説明なしに端末の情報を集めるテスト　Anthropicが終了し、データを削除へ　個人向けの10%未満が対象</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-4/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-4/</guid>
-    <description>Anthropicは、パソコン用アプリ「Claude Desktop」の一部の利用者で、端末の情報を集めるテストをしていたと公表した。不正なアカウントを見つけるためだったという。テストはすでに終え、集めたデータを削除し、関係するコードもアプリから取り除いている。</description>
-  </item>
-  <item>
-    <title>iPhoneアプリを、Macなしで試作　OpenAIの「Codex Cloud」、話しながら画面で動きを確かめられるように</title>
-    <link>https://nowonair.vercel.app/articles/2026-12-30/story-5/</link>
-    <guid isPermaLink="true">https://nowonair.vercel.app/articles/2026-12-30/story-5/</guid>
-    <description>OpenAIは12月28日（米国時間）、AIにプログラムを任せる「Codex Cloud」で、iPhoneとiPadのアプリを試しに動かせるようにした。作りたいものを文章で伝えると、会話の横に動く画面が出る。Apple純正の開発ソフト「Xcode」の準備はいらない。</description>
   </item>
 </channel>
 </rss>
